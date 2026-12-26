@@ -493,3 +493,195 @@
   archiveSnapshotPath: null
   capturedAt: "2026-12-26"
   notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-nhtrek-site
+  sourceType: company_website
+  title: "Nepal High Trek — Official Website & Registration Disclosures"
+  sourceUrl: https://www.nepalhightrek.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-magical-site
+  sourceType: company_website
+  title: "Magical Nepal — Official Website & Multi-Route Packages"
+  sourceUrl: https://www.magicalnepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-frolic-site
+  sourceType: company_website
+  title: "Frolic Adventure — Official Website & Trek Listings"
+  sourceUrl: https://www.frolicadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-hst-site
+  sourceType: company_website
+  title: "Himalayan Scenery Treks — Official Website & Company Profile"
+  sourceUrl: https://www.himalayanst.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-sublime-site
+  sourceType: company_website
+  title: "Sublime Trails — Official Website & Trekking Packages"
+  sourceUrl: https://www.sublimetrails.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-footprint-site
+  sourceType: company_website
+  title: "Footprint Adventure — Official Website & Trek Packages"
+  sourceUrl: https://www.footprintadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-access-site
+  sourceType: company_website
+  title: "Access Nepal Tour and Trekking — Official Website & Packages"
+  sourceUrl: https://www.accessnepaltour.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-htp-site
+  sourceType: company_website
+  title: "Himalayan Trekking Path — Official Website & Trek Pricing"
+  sourceUrl: https://www.himalayantrekkingpath.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-earthbound-site
+  sourceType: company_website
+  title: "Earthbound Expeditions — Official Website & Multi-Route Listings"
+  sourceUrl: https://www.enepaltrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-ecotrek-site
+  sourceType: company_website
+  title: "Eco Trek Nepal — Official Website & TAAN Listing"
+  sourceUrl: https://www.ecotrek.com.np
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-imagine-site
+  sourceType: company_website
+  title: "Imagine Nepal — Official Website & Expedition Profile"
+  sourceUrl: https://www.imagine-nepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-gat-site
+  sourceType: company_website
+  title: "Global Adventure Trekking — Official Website & Trek Pricing"
+  sourceUrl: https://www.globaladventuretrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-tth-site
+  sourceType: company_website
+  title: "Touch the Himalaya — Official Website & Manaslu Listings"
+  sourceUrl: https://www.touchthehimalaya.com.np
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-haven-site
+  sourceType: company_website
+  title: "Haven Holidays Nepal — Official Website & Trek Listings"
+  sourceUrl: https://www.havenholidaysnepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-mdelights-site
+  sourceType: company_website
+  title: "Mountain Delights Treks — Official Website & Trek Packages"
+  sourceUrl: https://www.mountaindelights.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-nthub-site
+  sourceType: company_website
+  title: "Nepal Trek Hub — Official Website & Multi-Route Pricing"
+  sourceUrl: https://www.nepaltrekhub.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-agh-site
+  sourceType: company_website
+  title: "Adventure Great Himalaya — Official Website & Trek Packages"
+  sourceUrl: https://www.adventuregreathimalaya.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-etr-site
+  sourceType: company_website
+  title: "Everest Trekking Routes — Official Website & Trek Packages"
+  sourceUrl: https://www.everesttrekkingroutes.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-atn-site
+  sourceType: company_website
+  title: "Adventure Treks Nepal — Official Website & Company Profile"
+  sourceUrl: https://www.adventuretreksnepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-trippokhara-site
+  sourceType: company_website
+  title: "Trip Pokhara — Official Website & Tiered Annapurna Pricing"
+  sourceUrl: https://www.trippokhara.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-acnz-site
+  sourceType: company_website
+  title: "Adventure Consultants — Official Website & Nepal Expeditions"
+  sourceUrl: https://www.adventureconsultants.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-tmc-site
+  sourceType: company_website
+  title: "The Mountain Company — Official Website & ATOL/ABTOT Disclosures"
+  sourceUrl: https://www.themountaincompany.co.uk
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-aai-site
+  sourceType: company_website
+  title: "Alpine Ascents International — Official Website & Nepal Programs"
+  sourceUrl: https://www.alpineascents.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-wtravel-site
+  sourceType: company_website
+  title: "Wilderness Travel — Official Website & Nepal Trekking"
+  sourceUrl: https://www.wildernesstravel.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."

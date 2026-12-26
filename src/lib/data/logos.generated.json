@@ -269,6 +269,114 @@
     "kind": "apple-touch-icon",
     "fetchedAt": "2026-12-25"
   },
+  "access-nepal": {
+    "file": "/logos/access-nepal.jpg",
+    "sourceUrl": "https://accessnepaltour.com/wp-content/uploads/2026/07/cropped-icon-180x180.jpg",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "adventure-great-himalaya": {
+    "file": "/logos/adventure-great-himalaya.webp",
+    "sourceUrl": "https://www.adventuregreathimalaya.com/wp-content/themes/greathimalaya/images/brand/icon-180.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "adventure-treks-nepal": {
+    "file": "/logos/adventure-treks-nepal.png",
+    "sourceUrl": "https://media.adventuretreksnepal.com/themes/images/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "earthbound-expeditions": {
+    "file": "/logos/earthbound-expeditions.png",
+    "sourceUrl": "https://enepaltrekking.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "everest-trekking-routes": {
+    "file": "/logos/everest-trekking-routes.webp",
+    "sourceUrl": "https://www.everesttrekkingroutes.com/wp-content/uploads/2023/11/logo.png",
+    "kind": "icon-png",
+    "fetchedAt": "2026-12-25"
+  },
+  "footprint-adventure": {
+    "file": "/logos/footprint-adventure.png",
+    "sourceUrl": "https://footprintadventure.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "frolic-adventure": {
+    "file": "/logos/frolic-adventure.png",
+    "sourceUrl": "https://frolicadventure.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "global-adventure-trekking": {
+    "file": "/logos/global-adventure-trekking.png",
+    "sourceUrl": "https://globaladventuretrekking.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "haven-holidays-nepal": {
+    "file": "/logos/haven-holidays-nepal.png",
+    "sourceUrl": "https://www.havenholidaysnepal.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "himalayan-scenery-treks": {
+    "file": "/logos/himalayan-scenery-treks.png",
+    "sourceUrl": "https://www.himalayanst.com/themes/images/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "himalayan-trekking-path": {
+    "file": "/logos/himalayan-trekking-path.png",
+    "sourceUrl": "https://www.himalayantrekkingpath.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "imagine-nepal": {
+    "file": "/logos/imagine-nepal.png",
+    "sourceUrl": "https://imagine-nepal.com/wp-content/uploads/2023/04/cropped-favicon-180x180.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "magical-nepal": {
+    "file": "/logos/magical-nepal.png",
+    "sourceUrl": "https://www.magicalnepal.com/apple-icon.png?apple-icon.40l4j2vh_sr1n.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "sublime-trails": {
+    "file": "/logos/sublime-trails.png",
+    "sourceUrl": "https://sublimetrails.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "the-mountain-company": {
+    "file": "/logos/the-mountain-company.png",
+    "sourceUrl": "https://www.themountaincompany.co.uk/templates/zenbase/images/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "touch-the-himalaya": {
+    "file": "/logos/touch-the-himalaya.png",
+    "sourceUrl": "https://touchthehimalaya.com.np/sites/kanchenjungaguides/apple-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "trip-pokhara": {
+    "file": "/logos/trip-pokhara.png",
+    "sourceUrl": "https://www.trippokhara.com/uploads/logo.png",
+    "kind": "img-logo",
+    "fetchedAt": "2026-12-25"
+  },
+  "wilderness-travel": {
+    "file": "/logos/wilderness-travel.webp",
+    "sourceUrl": "https://www.wildernesstravel.com/wp-content/uploads/2023/05/cropped-Wilderness-Travel-favicon-400x400.png",
+    "kind": "icon-png",
+    "fetchedAt": "2026-12-25"
+  },
   "_failures": {
     "3-sisters-adventure-trekking": "all candidates failed (root-apple-touch-icon:ct=text/html)",
     "green-forest-treks": "all candidates failed (root-apple-touch-icon:404)",
@@ -284,6 +392,12 @@
     "mountain-kingdoms": "all candidates failed (apple-touch-icon:too small (353 bytes), icon-svg:404, root-apple-touch-icon:404)",
     "snowy-horizon-treks": "HTML fetch failed: fetch failed",
     "alpine-club-of-himalaya": "removed: fetched Bookmundi reviews partner badge instead of brand logo",
-    "nepal-social-treks": "removed: low-res 64x56 pixelated icon"
+    "nepal-social-treks": "removed: low-res 64x56 pixelated icon",
+    "adventure-consultants": "all candidates failed (root-apple-touch-icon:404)",
+    "alpine-ascents-international": "all candidates failed (apple-touch-icon:520, icon-png:520, img-logo:520, img-logo:520)",
+    "nepal-trek-hub": "HTML fetch failed: fetch failed",
+    "eco-trek-nepal": "removed: white-text PNG wordmark (logo-white.png) invisible on light background",
+    "mountain-delights-treks": "removed: fetched third-party press badge (Holtab) instead of brand logo",
+    "nepal-high-trek": "removed: white-text SVG wordmark (logo-light.svg) invisible on light background"
   }
 }

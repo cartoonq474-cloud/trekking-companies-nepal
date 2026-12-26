@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:nepal-high-trek
+slug: nepal-high-trek
+brandName: Nepal High Trek
+legalName: "Nepal High Trek & Expedition Pvt. Ltd."
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: 2015
+hqCity: Kathmandu
+hqNeighborhood: Nayabazar
+hqCountry: NP
+officeAddress: "Nayabazar (Khusibu-16), Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.nepalhightrek.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 68
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Nepal High Trek is a Kathmandu-based operator founded in 2015, listed on the TAAN member directory and publishing starting USD pricing across Manaslu Circuit ($925+), Annapurna Circuit, and Langtang Valley treks."
+strengths:
+  - "Listed as a verified member on the TAAN directory and discloses OCR registration No. 191703/74/075"
+  - "Publishes starting USD pricing across Manaslu, Annapurna, and Langtang routes"
+limitations:
+  - "OCR registration number is company-disclosed pending direct CAMIS lookup"
+  - "Exact city hotel night count, porter weight cap, and transport mode should be confirmed in writing"
+bestSuitedFor:
+  - "Trekkers seeking a TAAN-listed direct Kathmandu operator with published Manaslu and Langtang rates"
+notIdealFor:
+  - "Travelers requiring overseas financial bonding (such as UK ATOL) or luxury lodge tiers"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-26"
+    notes: "Listed in public TAAN member directory."
+  - authorityId: ocr
+    regNumber: "191703/74/075"
+    epistemicState: company_disclosed
+    sourceId: src-nhtrek-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-nhtrek-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.nepalhightrek.com

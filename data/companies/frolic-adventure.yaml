@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:frolic-adventure
+slug: frolic-adventure
+brandName: Frolic Adventure
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: 2016
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Bhagwan Bahal, Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.frolicadventure.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Frolic Adventure is a Thamel, Kathmandu operator established in 2016, publishing USD starting rates across Annapurna Circuit ($699+), Annapurna Base Camp ($975), and Manaslu Circuit ($1,050+)."
+strengths:
+  - "Publishes starting USD pricing across Annapurna Circuit, ABC, and Manaslu Circuit"
+  - "Discloses Thamel office location and 2016 founding date on its official site"
+limitations:
+  - "OCR and TAAN registration IDs pending direct public directory lookup"
+  - "Confirm whether bus or private jeep transport and city hotel nights are bundled at starting rates"
+bestSuitedFor:
+  - "Independent trekkers comparing mid-range direct Kathmandu quotes across Annapurna and Manaslu"
+notIdealFor:
+  - "Travelers seeking luxury lodge networks or overseas consumer financial protection"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-frolic-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-frolic-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-frolic-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.frolicadventure.com

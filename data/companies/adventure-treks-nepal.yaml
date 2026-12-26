@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:adventure-treks-nepal
+slug: adventure-treks-nepal
+brandName: Adventure Treks Nepal
+legalName: "Adventure Treks Nepal P. Ltd."
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.adventuretreksnepal.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Adventure Treks Nepal is a Thamel, Kathmandu agency coordinating treks through Kathmandu and Pokhara across Annapurna, Manaslu, Langtang, and Everest, operating primarily on custom quote-driven itineraries."
+strengths:
+  - "Covers all five benchmark routes with both Kathmandu and Pokhara logistical coordination"
+  - "Longstanding guide-book and traveler-directory visibility"
+limitations:
+  - "Founding year, OCR, and TAAN membership IDs pending direct public directory lookup"
+  - "Full fixed USD rate tables not verified for benchmark matrix inclusion"
+bestSuitedFor:
+  - "Trekkers requesting customized quotes across classic Annapurna, Manaslu, or Langtang circuits"
+notIdealFor:
+  - "Travelers who only compare operators with fixed published online USD package cards"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-atn-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-atn-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-atn-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.adventuretreksnepal.com

@@ -1,0 +1,77 @@
+isFictionalPrototype: false
+id: tcn:org:the-mountain-company
+slug: the-mountain-company
+brandName: The Mountain Company
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: intl_reseller_dmc
+foundedYear: 2004
+hqCity: London
+hqNeighborhood: null
+hqCountry: GB
+officeAddress: "United Kingdom (Himalaya and Karakoram specialist since 2004)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.themountaincompany.co.uk
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: false
+smallGroupAvailable: true
+groupSizeMin: 2
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 64
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "The Mountain Company is a UK-based Himalaya specialist founded in 2004 by Roland Hunter, disclosing ATOL and ABTOT financial protection across guided Nepal treks including Everest Base Camp and Great Himalaya Trail stages."
+strengths:
+  - "Discloses both UK ATOL and ABTOT consumer financial protection for qualifying bookings"
+  - "Deep Himalaya-specific focus across classic and remote Nepal trekking itineraries"
+limitations:
+  - "Quotes primarily in GBP outside fixed online USD rate tables"
+  - "Verify active ATOL/ABTOT certificate numbers directly with CAA/ABTOT before deposit"
+bestSuitedFor:
+  - "UK and international trekkers wanting a focused British Himalaya specialist with bonding disclosures"
+notIdealFor:
+  - "Budget travelers seeking direct Kathmandu teahouse quotes"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+specializations:
+  - small-group
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-tmc-site
+    verifiedAt: "2026-12-26"
+    notes: "Verify live ATOL license on caa.co.uk prior to flight-inclusive booking."
+  - authorityId: abtot
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-tmc-site
+    verifiedAt: "2026-12-26"
+    notes: "Verify live ABTOT membership on abtot.com prior to booking."
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-tmc-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-tmc-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.themountaincompany.co.uk

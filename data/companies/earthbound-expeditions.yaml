@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:earthbound-expeditions
+slug: earthbound-expeditions
+brandName: Earthbound Expeditions
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: 1999
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.enepaltrekking.com
+budgetTier: mid_range
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Earthbound Expeditions is a Kathmandu-based Nepal operator founded in 1999, publishing USD rates for Annapurna Circuit ($1,497, 14 days), Annapurna Base Camp ($1,287, 14 days), and lodge-to-lodge comfort treks."
+strengths:
+  - "Long operating history since 1999 with published Annapurna Circuit and ABC pricing"
+  - "Offers both upgraded teahouse treks and higher-comfort lodge-to-lodge Annapurna options"
+limitations:
+  - "OCR and TAAN registration numbers pending direct public directory corroboration"
+  - "Confirm exact hotel nights, porter weight limits, and single supplements in writing"
+bestSuitedFor:
+  - "Trekkers wanting an established local Kathmandu agency for mid-range or upgraded Annapurna treks"
+notIdealFor:
+  - "Budget travelers looking for bare-bones sub-$700 Annapurna itineraries"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-earthbound-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-earthbound-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-earthbound-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.enepaltrekking.com

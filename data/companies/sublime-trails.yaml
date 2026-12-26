@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:sublime-trails
+slug: sublime-trails
+brandName: Sublime Trails
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.sublimetrails.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Sublime Trails is a Thamel, Kathmandu trekking agency publishing direct USD starting prices for Annapurna Circuit ($990, 12 days), Manaslu Circuit ($990, 13 days), and Langtang Valley ($590, 8 days)."
+strengths:
+  - "Publishes straightforward starting USD pricing across Annapurna Circuit, Manaslu, and Langtang"
+  - "Operates directly from Thamel, Kathmandu without overseas reseller overhead"
+limitations:
+  - "Founding year, OCR, and TAAN membership IDs pending public directory lookup"
+  - "Confirm daily trail meal inclusions and private vs. local bus transfers before deposit"
+bestSuitedFor:
+  - "Trekkers comparing concise 8-to-13-day overland packages out of Kathmandu"
+notIdealFor:
+  - "Travelers preferring extended multi-week itineraries or overseas financial bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-sublime-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-sublime-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-sublime-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.sublimetrails.com

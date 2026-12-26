@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:eco-trek-nepal
+slug: eco-trek-nepal
+brandName: Eco Trek Nepal
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: 1992
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "House #320, Tri-Devi Marg, Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.ecotrek.com.np
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 68
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Eco Trek Nepal is a long-running Thamel, Kathmandu trekking agency founded in 1992 and listed on the TAAN member directory, operating custom quote-only treks across Annapurna, Manaslu, Langtang, and Everest."
+strengths:
+  - "Listed as a verified member on the TAAN directory with an operating history since 1992"
+  - "Publishes a specific Thamel street address (Tri-Devi Marg) and discloses NMA and KEEP affiliations"
+limitations:
+  - "Custom quote-only pricing with no fixed online USD package matrix"
+  - "OCR registration number pending direct public CAMIS lookup"
+bestSuitedFor:
+  - "Travelers prioritizing a verified, decades-old Kathmandu operator and willing to request a custom quote"
+notIdealFor:
+  - "Trekkers looking for instant published fixed-price online checkout"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-26"
+    notes: "Listed in public TAAN member directory."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ecotrek-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-ecotrek-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.ecotrek.com.np

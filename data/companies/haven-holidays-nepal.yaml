@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:haven-holidays-nepal
+slug: haven-holidays-nepal
+brandName: Haven Holidays Nepal
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.havenholidaysnepal.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Haven Holidays Nepal is a Kathmandu-based budget operator publishing low starting USD rates across Annapurna Circuit ($595+), Annapurna Base Camp ($375+ short), Manaslu Circuit ($795+), and Langtang Valley ($355+)."
+strengths:
+  - "Publishes starting USD rates across four major overland Nepal trekking routes"
+  - "Accessible entry pricing for budget-oriented group departures"
+limitations:
+  - "Founding year, OCR, and TAAN membership IDs pending direct public directory lookup"
+  - "Lowest starting tiers leave daily trail meals and porter support to be confirmed line by line"
+bestSuitedFor:
+  - "Budget travelers comparing headline vs. estimated all-in costs on Annapurna, Manaslu, and Langtang"
+notIdealFor:
+  - "Travelers seeking all-inclusive upgraded comfort or overseas consumer bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-haven-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-haven-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-haven-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.havenholidaysnepal.com

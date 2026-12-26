@@ -378,6 +378,246 @@ export const CURATED_MATCHUPS: EditorialMatchup[] = [
     ],
     updatedAt: "2026-12-26",
   },
+  {
+    slug: "access-nepal-vs-earthbound-expeditions",
+    slugA: "access-nepal",
+    slugB: "earthbound-expeditions",
+    title: "Access Nepal vs. Earthbound Expeditions",
+    subtitle: "Two mid-range Kathmandu operators compared across upgraded Annapurna comfort and inclusions.",
+    metaDescription:
+      "Compare Access Nepal Tour and Trekking vs. Earthbound Expeditions on Annapurna Base Camp pricing, upgraded teahouse comfort, and operating history.",
+    verdictSummary:
+      "Both operators target trekkers wanting a step up in comfort from bare-bones budget Annapurna departures while still booking directly in Kathmandu. Access Nepal posts a slightly lower 11-day Annapurna Base Camp starting rate ($1,090) and covers Manaslu ($1,450) and Langtang ($1,090) online, while Earthbound Expeditions brings a longer disclosed operating history since 1999 with unhurried 14-day ABC ($1,287) and Annapurna Circuit ($1,497) itineraries.",
+    keyDifferences: [
+      "Operating history: Earthbound Expeditions discloses founding in 1999; Access Nepal's founding year is not confirmed in reviewed public snippets.",
+      "Pacing and routes: Earthbound runs unhurried 14-day Annapurna itineraries ($1,287 ABC, $1,497 Circuit); Access Nepal publishes 11-day ABC ($1,090), 14-day Manaslu ($1,450), and 10-day Langtang ($1,090).",
+      "Inclusions: Both highlight upgraded teahouse comfort, permits, and licensed guides; confirm city hotel night counts and jeep vs. bus transfers in writing.",
+      "Verify active OCR and TAAN registration numbers directly prior to paying a deposit.",
+    ],
+    chooseAIf: [
+      "You want published USD pricing across ABC, Manaslu Circuit, and Langtang Valley from one Kathmandu agency.",
+      "You prefer a shorter 11-day Annapurna Base Camp schedule with upgraded comfort.",
+      "You plan to confirm seasonal promotional vs. standard pricing in writing.",
+    ],
+    chooseBIf: [
+      "You prefer an established Kathmandu operator founded in 1999.",
+      "You want a slower 14-day Annapurna Base Camp or Annapurna Circuit itinerary.",
+      "You want to evaluate optional lodge-to-lodge comfort upgrades in the Annapurna region.",
+    ],
+    faqs: [
+      {
+        question: "Which operator is cheaper on Annapurna Base Camp: Access Nepal or Earthbound Expeditions?",
+        answer:
+          "Access Nepal's 11-day package ($1,090) starts lower than Earthbound Expeditions' 14-day itinerary ($1,287). Compare the extra three days, Kathmandu hotel nights, and transport mode when weighing total value.",
+      },
+      {
+        question: "Do both operate directly from Kathmandu?",
+        answer:
+          "Yes. Both are Kathmandu-based Nepal trekking agencies rather than overseas resellers.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "adventure-consultants-vs-alpine-ascents-international",
+    slugA: "adventure-consultants",
+    slugB: "alpine-ascents-international",
+    title: "Adventure Consultants vs. Alpine Ascents International",
+    subtitle: "Comparing two iconic international mountaineering operators active on Everest Base Camp and Manaslu.",
+    metaDescription:
+      "Adventure Consultants vs. Alpine Ascents International for Nepal trekking: compare New Zealand vs. US expedition heritage, route focus, and quote-driven pricing.",
+    verdictSummary:
+      "Both Adventure Consultants (New Zealand, est. 1991) and Alpine Ascents International (Seattle, est. 1986) rank among the world's longest-running commercial mountaineering services guiding Everest Base Camp treks and Manaslu expeditions. Both use quote-driven international pricing well above direct Kathmandu agencies, appealing to travelers who prioritize Western expedition leadership and structured safety oversight.",
+    keyDifferences: [
+      "Origins: Alpine Ascents International was founded in Seattle in 1986; Adventure Consultants was founded in New Zealand in 1991 by Rob Hall and Gary Ball.",
+      "Route coverage: Adventure Consultants lists Everest Base Camp, Manaslu, and private Annapurna treks; Alpine Ascents concentrates heavily on EBC, Island Peak, and Manaslu climbs.",
+      "Pricing transparency: Both sell bespoke/seasonal expedition pricing rather than fixed direct-local USD teahouse tables.",
+      "Always ask which licensed Nepali partner company handles local permits and employs trail staff on the ground.",
+    ],
+    chooseAIf: [
+      "You want New Zealand-led expedition heritage with private Annapurna options alongside Everest and Manaslu.",
+      "You value a global guide team with deep historical roots in commercial Himalayan expeditions.",
+      "You are comparing full-service international trek quotes including overseas customer support.",
+    ],
+    chooseBIf: [
+      "You prefer a Seattle-based US guide service with nearly four decades of operating history.",
+      "Your goal centers on Everest Base Camp, Island Peak, or a guided 8,000-meter climb such as Manaslu.",
+      "You want seamless US time-zone trip preparation and equipment counseling.",
+    ],
+    faqs: [
+      {
+        question: "Why don't Adventure Consultants and Alpine Ascents publish direct local EBC prices like Kathmandu agencies?",
+        answer:
+          "Both operate as international Western-led expedition services covering overseas guide staffing, insurance overhead, and global logistics, quoting seasonally per departure rather than direct local teahouse rates.",
+      },
+      {
+        question: "Are either required to hold TAAN membership?",
+        answer:
+          "No. TAAN membership applies to Nepali-registered trekking agencies. Overseas operators partner with licensed local agencies to file Nepal permits.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "eco-trek-nepal-vs-nepal-high-trek",
+    slugA: "eco-trek-nepal",
+    slugB: "nepal-high-trek",
+    title: "Eco Trek Nepal vs. Nepal High Trek",
+    subtitle: "Two TAAN-verified Kathmandu operators compared on founding history and published pricing.",
+    metaDescription:
+      "Compare Eco Trek Nepal vs. Nepal High Trek: both TAAN-verified in Kathmandu — contrasting 1992 quote-only heritage with 2015 published Manaslu pricing.",
+    verdictSummary:
+      "Both Eco Trek Nepal and Nepal High Trek are TAAN-verified Kathmandu-based operators covering all five major Himalayan trekking routes. Eco Trek Nepal brings over three decades of operating history (since 1992) on custom quote-only itineraries, while Nepal High Trek (founded 2015) discloses OCR Reg. No. 191703/74/075 alongside published USD starting rates including Manaslu Circuit ($925+).",
+    keyDifferences: [
+      "Operating history: Eco Trek Nepal launched in 1992 on Tri-Devi Marg, Thamel; Nepal High Trek launched in 2015 in Nayabazar, Kathmandu.",
+      "Verification status: Both are listed as verified members on the TAAN directory; Nepal High Trek also self-discloses an OCR registration number (191703/74/075).",
+      "Pricing transparency: Nepal High Trek publishes starting USD prices (such as $925+ Manaslu Circuit), whereas Eco Trek Nepal works on custom email quotes.",
+      "Request itemized daily meals, porter ratios, and jeep vs. bus transport clauses in writing from whichever quote you proceed with.",
+    ],
+    chooseAIf: [
+      "You prioritize three-plus decades of continuous Thamel operating history since 1992.",
+      "You value disclosed NMA and KEEP conservation affiliations and prefer bespoke quote planning.",
+      "You are happy requesting a tailored itinerary quote rather than browsing fixed starting tables.",
+    ],
+    chooseBIf: [
+      "You want published USD starting prices to benchmark Manaslu Circuit immediately.",
+      "You prefer a TAAN-verified operator that also publicly lists its OCR registration number.",
+      "You want a modern Kathmandu agency covering all five major routes.",
+    ],
+    faqs: [
+      {
+        question: "Are both Eco Trek Nepal and Nepal High Trek verified TAAN members?",
+        answer:
+          "Yes. Both appear on the public TAAN member directory reviewed in our public-records check.",
+      },
+      {
+        question: "Why does Eco Trek Nepal show quote-only instead of a starting USD price?",
+        answer:
+          "Eco Trek Nepal customizes quotes by season, group size, and itinerary rather than publishing a single flat USD benchmark table. We never invent placeholder prices.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "frolic-adventure-vs-magical-nepal",
+    slugA: "frolic-adventure",
+    slugB: "magical-nepal",
+    title: "Frolic Adventure vs. Magical Nepal",
+    subtitle: "Comparing two direct Kathmandu agencies across Annapurna, Manaslu, and Langtang starting rates.",
+    metaDescription:
+      "Frolic Adventure vs. Magical Nepal: compare published Annapurna Base Camp, Manaslu Circuit, Annapurna Circuit, and Langtang Valley USD rates.",
+    verdictSummary:
+      "Both Frolic Adventure and Magical Nepal publish accessible direct Kathmandu pricing across non-Everest Himalayan routes. Magical Nepal posts lower headline rates on Annapurna Base Camp ($786 vs. $975) and Manaslu Circuit ($965 vs. $1,050) and includes a published Langtang rate ($597), while Frolic Adventure discloses a 2016 founding date, Thamel office address, and publishes an Annapurna Circuit benchmark ($699+).",
+    keyDifferences: [
+      "Annapurna Base Camp: Magical Nepal starts at $786 (10 days) vs. Frolic Adventure's $975 (12 days).",
+      "Manaslu Circuit: Magical Nepal starts at $965 (14 days) vs. Frolic Adventure's $1,050 (14 days).",
+      "Disclosed details: Frolic Adventure publishes a specific Thamel office location and 2016 founding date; Magical Nepal's founding year is not verified in reviewed snippets.",
+      "Both require direct OCR/TAAN credential confirmation and written confirmation of trailhead bus vs. jeep transfers prior to deposit.",
+    ],
+    chooseAIf: [
+      "You want an Annapurna Circuit starting rate ($699+) from a Thamel agency with a disclosed 2016 founding date.",
+      "You prefer a slightly longer 12-day Annapurna Base Camp schedule.",
+      "You plan to compare written hotel and transfer line items before booking.",
+    ],
+    chooseBIf: [
+      "You want lower published entry pricing on Annapurna Base Camp ($786) and Manaslu Circuit ($965).",
+      "You are comparing a 9-day Langtang Valley package ($597) alongside Annapurna and Manaslu.",
+      "You want direct Kathmandu pricing across three major non-Everest corridors.",
+    ],
+    faqs: [
+      {
+        question: "Which operator is cheaper overall between Frolic Adventure and Magical Nepal?",
+        answer:
+          "On matching routes reviewed here (ABC and Manaslu Circuit), Magical Nepal posts lower headline USD rates. Factor in itinerary duration (10 vs. 12 days on ABC) and confirmed hotel/meal inclusions before deciding.",
+      },
+      {
+        question: "Do both cover Manaslu Restricted Area Permits?",
+        answer:
+          "Yes. Any licensed agency operating the Manaslu Circuit must file the mandatory Restricted Area Permit (RAP), MCAP, and ACAP alongside assigning a licensed guide.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "global-adventure-trekking-vs-touch-the-himalaya",
+    slugA: "global-adventure-trekking",
+    slugB: "touch-the-himalaya",
+    title: "Global Adventure Trekking vs. Touch the Himalaya",
+    subtitle: "Two value-focused Thamel operators compared head-to-head on the Manaslu Circuit.",
+    metaDescription:
+      "Compare Global Adventure Trekking vs. Touch the Himalaya on 14-day Manaslu Circuit USD rates, founding history, and regional focus.",
+    verdictSummary:
+      "Both Global Adventure Trekking and Touch the Himalaya operate out of Thamel, Kathmandu and compete tightly on 14-day Manaslu Circuit value ($893 vs. $919). Global Adventure Trekking adds nearly three decades of disclosed history (since 1998) plus published ABC ($699) and Langtang ($556) rates, while Touch the Himalaya emphasizes Manaslu and Tsum Valley as its founding home specialty.",
+    keyDifferences: [
+      "Manaslu Circuit pricing sits within $26 of each other ($893 vs. $919 for 14 days) — compare exact seasonal RAP permit tier, jeep vs. local bus transport, and city hotel nights.",
+      "Global Adventure Trekking discloses founding in 1998 on Thamel Marg and publishes additional starting rates on ABC ($699) and Langtang ($556).",
+      "Touch the Himalaya specifically highlights deep Manaslu and Tsum Valley origins led by founder Madan Neupane.",
+      "Verify live OCR/TAAN registration IDs and written single-applicant Manaslu RAP handling (zero ghost-permit surcharge) with both before deposit.",
+    ],
+    chooseAIf: [
+      "You value a disclosed 1998 founding date and slightly lower Manaslu Circuit headline pricing ($893).",
+      "You are cross-shopping ABC ($699), Manaslu ($893), and Langtang ($556) with one agency.",
+      "You plan to confirm exact bus vs. private jeep legs in writing.",
+    ],
+    chooseBIf: [
+      "You specifically want a Manaslu- and Tsum Valley-focused specialist team.",
+      "You are comparing short Manaslu (12d), classic (14–15d), or combined Tsum Valley (21d) itineraries.",
+      "You want direct Thamel communication with a regional operator.",
+    ],
+    faqs: [
+      {
+        question: "Why are Global Adventure Trekking and Touch the Himalaya priced so closely on Manaslu?",
+        answer:
+          "Both are direct Thamel operators pricing lean 14-day group itineraries around core permits, guide/porter wages, and standard teahouses. Differences typically come down to group size, transport mode, and Kathmandu hotel nights.",
+      },
+      {
+        question: "Can solo trekkers book the Manaslu Circuit with either operator?",
+        answer:
+          "Yes. Following Nepal's March 2026 reform removing the two-trekker minimum, solo travelers can join with one agency-filed RAP and a mandatory licensed guide. Confirm the solo-departure surcharge upfront.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "mountain-delights-treks-vs-trip-pokhara",
+    slugA: "mountain-delights-treks",
+    slugB: "trip-pokhara",
+    title: "Mountain Delights Treks vs. Trip Pokhara",
+    subtitle: "Comparing a Kathmandu 16-day classic operator against a Lakeside Pokhara direct agency on Annapurna.",
+    metaDescription:
+      "Compare Mountain Delights Treks (Kathmandu) vs. Trip Pokhara (Lakeside) on Annapurna Circuit and Annapurna Base Camp pricing, pacing, and departure hubs.",
+    verdictSummary:
+      "This pairing contrasts booking an Annapurna trek from Kathmandu (Mountain Delights Treks, founded 2004) versus departing directly from Lakeside, Pokhara (Trip Pokhara). Trip Pokhara publishes transparent 5-tier group-size pricing starting notably lower for 3–5 trekkers ($780 ABC / $1,100 Circuit), while Mountain Delights Treks bundles a slower, established Kathmandu-to-Kathmandu experience ($1,199 ABC / $1,349 Circuit).",
+    keyDifferences: [
+      "Departure hub: Trip Pokhara runs directly out of Lakeside, Pokhara (saving Kathmandu-to-Pokhara transit overhead); Mountain Delights Treks runs full Kathmandu-based packages.",
+      "Pricing transparency: Trip Pokhara publishes exact solo-through-10+ group-size pricing tables ($645–$1,100 ABC; $999–$1,490 Circuit).",
+      "Operating history: Mountain Delights Treks discloses founding in 2004 in Thamel; Trip Pokhara's founding year is not verified in reviewed snippets.",
+      "Verify whether Kathmandu–Pokhara tourist bus or flights are included before comparing the two bottom-line figures.",
+    ],
+    chooseAIf: [
+      "You want an established Kathmandu agency founded in 2004 handling arrival-to-departure logistics from the capital.",
+      "You prefer unhurried 16-day Annapurna Circuit and Annapurna Base Camp itineraries.",
+      "You want fewer independent transfer arrangements between Kathmandu and Pokhara.",
+    ],
+    chooseBIf: [
+      "You are already traveling to Pokhara and want lower direct Lakeside pricing.",
+      "You want clear 5-tier group-size pricing before emailing for a quote.",
+      "You are comparing a 3–5 person group on ABC ($780) or Annapurna Circuit ($1,100).",
+    ],
+    faqs: [
+      {
+        question: "Why is Trip Pokhara noticeably cheaper than Mountain Delights Treks on Annapurna Base Camp?",
+        answer:
+          "Starting directly in Lakeside, Pokhara removes Kathmandu hotel nights and inter-city transit from the base rate, and Trip Pokhara's benchmark uses its 3–5 person group tier ($780 vs. $1,100 solo).",
+      },
+      {
+        question: "Should I verify TAAN vs. TAAN Pokhara membership for these two?",
+        answer:
+          "Yes. Kathmandu operators generally affiliate with central TAAN, while Pokhara operators often join TAAN's Western Regional Chapter (TAAN Pokhara). Verify directly before deposit.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
 ];
 
 export function getMatchupBySlug(slug: string): EditorialMatchup | undefined {

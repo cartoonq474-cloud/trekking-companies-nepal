@@ -1,0 +1,66 @@
+isFictionalPrototype: false
+id: tcn:org:wilderness-travel
+slug: wilderness-travel
+brandName: Wilderness Travel
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: intl_reseller_dmc
+foundedYear: 1978
+hqCity: Berkeley
+hqNeighborhood: null
+hqCountry: US
+officeAddress: "Berkeley, California, United States"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.wildernesstravel.com
+budgetTier: luxury
+lodgeTier: true_luxury_lodge
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: false
+smallGroupAvailable: true
+groupSizeMin: 2
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Wilderness Travel is a California-based adventure travel operator founded in 1978 by Bill Abbott, offering small-group high-comfort Everest and Annapurna trekking journeys coordinated via local Nepal partners."
+strengths:
+  - "Longstanding US small-group adventure operator established in 1978"
+  - "Focuses on high-comfort lodge-supported Himalayan journeys in Everest and Annapurna"
+limitations:
+  - "Luxury international brand pricing is quote-driven and well above direct local rates"
+  - "Confirm named local Nepal partner agency and lodge list village by village before deposit"
+bestSuitedFor:
+  - "North American travelers seeking curated, high-comfort small-group Everest and Annapurna treks"
+notIdealFor:
+  - "Budget trekkers or travelers looking for Manaslu and Langtang direct local pricing"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+specializations:
+  - luxury-trekking
+  - small-group
+travelerSegments:
+  - luxury-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-wtravel-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-wtravel-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.wildernesstravel.com

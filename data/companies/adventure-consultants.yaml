@@ -1,0 +1,66 @@
+isFictionalPrototype: false
+id: tcn:org:adventure-consultants
+slug: adventure-consultants
+brandName: Adventure Consultants
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: intl_reseller_dmc
+foundedYear: 1991
+hqCity: Wanaka
+hqNeighborhood: null
+hqCountry: NZ
+officeAddress: "Lake Hawea / Wanaka, New Zealand"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.adventureconsultants.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 2
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Adventure Consultants is a New Zealand mountaineering and trekking company founded in 1991 by Rob Hall and Gary Ball, leading guided Everest Base Camp treks, private Annapurna treks, and Manaslu expeditions."
+strengths:
+  - "Over three decades of Himalayan expedition heritage led out of New Zealand since 1991"
+  - "Structured Western-led mountaineering oversight for high-altitude treks and climbs"
+limitations:
+  - "International expedition-brand pricing sits well above direct Kathmandu teahouse operators"
+  - "Confirm named local Nepali partner agency and USD land-only quote inclusions before booking"
+bestSuitedFor:
+  - "Experienced trekkers and climbers prioritizing iconic New Zealand expedition leadership"
+notIdealFor:
+  - "Budget trekkers seeking direct local Kathmandu pricing"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - manaslu-circuit
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - mountaineers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-acnz-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-acnz-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.adventureconsultants.com

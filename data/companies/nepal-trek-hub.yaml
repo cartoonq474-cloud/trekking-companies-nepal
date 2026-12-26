@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:nepal-trek-hub
+slug: nepal-trek-hub
+brandName: Nepal Trek Hub
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.nepaltrekhub.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Nepal Trek Hub is a Kathmandu-based trekking agency publishing multi-tier pricing across Annapurna Circuit ($955 standard), Manaslu Circuit ($910+ standard), and Langtang Valley ($512+ standard)."
+strengths:
+  - "Publishes budget, standard, and comfort tier comparisons showing how inclusions affect price"
+  - "Direct Kathmandu booking across major overland routes"
+limitations:
+  - "Founding year, OCR, and TAAN membership IDs pending direct public directory lookup"
+  - "Verify exact porter support, meal plan, and transport tier inside your selected quote level"
+bestSuitedFor:
+  - "Trekkers comparing tiered direct-local overland options across Annapurna, Manaslu, and Langtang"
+notIdealFor:
+  - "Buyers needing overseas consumer bonding or true luxury mountain lodges"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-nthub-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-nthub-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-nthub-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.nepaltrekhub.com

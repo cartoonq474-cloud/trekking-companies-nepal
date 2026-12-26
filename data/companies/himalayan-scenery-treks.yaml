@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:himalayan-scenery-treks
+slug: himalayan-scenery-treks
+brandName: Himalayan Scenery Treks
+legalName: null
+aliasNames:
+  - Himalayan Scenery Trek & Expedition
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: 2005
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.himalayanst.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Himalayan Scenery Treks is a Kathmandu-based operator founded in 2005 by Ramkrishna Timalsina, offering guided treks across Annapurna, Manaslu, Langtang, and Everest with custom quote-driven pricing."
+strengths:
+  - "Established operating history since 2005 with TAAN and NMA membership disclosed"
+  - "Covers all five benchmark Himalayan trekking regions"
+limitations:
+  - "TAAN and OCR registration IDs pending direct public directory lookup"
+  - "Fixed route-by-route USD price cards not confirmed for benchmark matrix inclusion"
+bestSuitedFor:
+  - "Trekkers requesting custom quotes from a long-running Kathmandu local agency"
+notIdealFor:
+  - "Travelers who only shortlist operators with published fixed online USD rate tables"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-hst-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-hst-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-hst-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.himalayanst.com

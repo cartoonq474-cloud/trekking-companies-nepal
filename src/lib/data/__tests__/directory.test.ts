@@ -12,7 +12,7 @@ describe("Directory view-model & filtering helpers", () => {
 
   it("buildDirectoryData returns all companies, 5 route counts, and accurate stats", () => {
     expect(items).toHaveLength(dataset.companies.length);
-    expect(items.length).toBeGreaterThanOrEqual(60);
+    expect(items.length).toBeGreaterThanOrEqual(80);
     expect(routeCounts).toHaveLength(5);
     for (const rc of routeCounts) {
       expect(rc.count).toBeGreaterThan(0);

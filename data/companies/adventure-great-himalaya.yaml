@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:adventure-great-himalaya
+slug: adventure-great-himalaya
+brandName: Adventure Great Himalaya
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.adventuregreathimalaya.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Adventure Great Himalaya is a Kathmandu-based operator led by Babu Karki, publishing USD starting rates across Annapurna Base Camp ($950), Manaslu Circuit ($1,250), and Langtang Valley ($585)."
+strengths:
+  - "Publishes starting USD pricing across ABC, Manaslu Circuit, and Langtang Valley"
+  - "Offers direct local quoting for both group-joining and private itineraries"
+limitations:
+  - "Founding year, OCR, and TAAN directory IDs pending direct public lookup"
+  - "Confirm exact city hotel night count, porter weight cap, and transport mode in writing"
+bestSuitedFor:
+  - "Trekkers comparing mid-range direct Kathmandu packages across ABC, Manaslu, and Langtang"
+notIdealFor:
+  - "Travelers looking for overseas ATOL protection or luxury lodge itineraries"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-agh-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-agh-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-agh-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.adventuregreathimalaya.com
