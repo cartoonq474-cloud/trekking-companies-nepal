@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.trekandadventurenepal.com
 budgetTier: mid_range
@@ -25,24 +25,25 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 58
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Trek and Adventure Nepal is a Kathmandu-based operator handling remote Kanchenjunga road and flight logistics ($1,450–$3,800+ USD market range) alongside Annapurna, Manaslu, Langtang, and Everest treks."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Trek and Adventure Nepal is a Kathmandu-based operator handling remote Kanchenjunga road and flight logistics ($1,450–$3,800+ USD market range) alongside Annapurna, Manaslu, Langtang, and Everest treks.
 strengths:
-  - "Explains trade-offs between road-transport budget vs. flight-inclusive Kanchenjunga options"
-  - "Covers all five benchmark trekking corridors plus remote eastern Nepal"
+  - Explains trade-offs between road-transport budget vs. flight-inclusive Kanchenjunga options
+  - Covers all five benchmark trekking corridors plus remote eastern Nepal
 limitations:
-  - "Custom quote-only pricing without fixed online USD benchmark cards"
-  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
+  - Custom quote-only pricing without fixed online USD benchmark cards
+  - Founding year, OCR, and TAAN membership IDs pending direct public lookup
 bestSuitedFor:
-  - "Trekkers planning customized Kanchenjunga or Annapurna departures directly in Nepal"
+  - Trekkers planning customized Kanchenjunga or Annapurna departures directly in Nepal
 notIdealFor:
-  - "Travelers looking for instant published online rate comparisons"
+  - Travelers looking for instant published online rate comparisons
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
   - annapurna-circuit
   - manaslu-circuit
   - langtang-valley
+  - kanchenjunga
 specializations:
   - small-group
   - private-trekking
@@ -55,20 +56,20 @@ credentials:
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-tan-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-tan-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-tan-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.trekandadventurenepal.com

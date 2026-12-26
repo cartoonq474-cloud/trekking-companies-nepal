@@ -18,6 +18,8 @@ export const DIRECTORY_ROUTES: DirectoryRouteMeta[] = [
   { slug: "annapurna-circuit", label: "Annapurna Circuit", shortLabel: "AC" },
   { slug: "manaslu-circuit", label: "Manaslu Circuit", shortLabel: "Manaslu" },
   { slug: "langtang-valley", label: "Langtang Valley", shortLabel: "Langtang" },
+  { slug: "upper-mustang", label: "Upper Mustang", shortLabel: "Mustang" },
+  { slug: "kanchenjunga", label: "Kanchenjunga", shortLabel: "Kanchenjunga" },
 ];
 
 export const DIRECTORY_ROUTE_MAP: Record<string, DirectoryRouteMeta> = Object.fromEntries(

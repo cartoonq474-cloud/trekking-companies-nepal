@@ -17,6 +17,8 @@ const ROUTES = [
   { slug: "annapurna-base-camp", name: "Annapurna Base Camp (ACAP)" },
   { slug: "annapurna-circuit", name: "Annapurna Circuit (ACAP)" },
   { slug: "langtang-valley", name: "Langtang Valley (Langtang NP)" },
+  { slug: "upper-mustang", name: "Upper Mustang (RAP)" },
+  { slug: "kanchenjunga", name: "Kanchenjunga (RAP)" },
 ];
 
 export function BookingChecklistClient() {
@@ -119,6 +121,40 @@ export function BookingChecklistClient() {
           prompt:
             "Confirm overland jeep vs. local bus trailhead transport (Machha Khola / Dharapani) and whether seat upgrades cost extra.",
           why: "Long mountain road days differ greatly in comfort and safety.",
+        }
+      );
+    } else if (routeSlug === "upper-mustang") {
+      list.push(
+        {
+          id: "route-mustang-rap",
+          section: "3. Route-specific rules & logistics",
+          prompt:
+            "Confirm the exact number of Upper Mustang restricted-area days included ($50/day per person; traditionally $500 10-day baseline) plus your ACAP permit.",
+          why: "Upper Mustang carries Nepal's highest statutory permit fee, so missing or understated days add $50+/day fast.",
+        },
+        {
+          id: "route-mustang-jomsom",
+          section: "3. Route-specific rules & logistics",
+          prompt:
+            "Confirm whether Pokhara–Jomsom flights are included and what the 4WD overland jeep backup costs if high winds cancel flights.",
+          why: "Jomsom flights cancel frequently in late morning winds; overland jeep backup prevents missed return flights.",
+        }
+      );
+    } else if (routeSlug === "kanchenjunga") {
+      list.push(
+        {
+          id: "route-kanchenjunga-rap",
+          section: "3. Route-specific rules & logistics",
+          prompt:
+            "Confirm Kanchenjunga RAP fees ($20/week for first 4 weeks, $25/week thereafter), KCAP permit, and whether your itinerary covers North Base Camp, South Base Camp, or both.",
+          why: "Single-base-camp vs. full North & South circuits differ sharply in duration and cost.",
+        },
+        {
+          id: "route-kanchenjunga-transit",
+          section: "3. Route-specific rules & logistics",
+          prompt:
+            "Confirm Kathmandu–Bhadrapur domestic flights versus overland jeep days, plus remote satellite/helicopter evacuation procedures for eastern Nepal.",
+          why: "Kanchenjunga is far from Kathmandu hospitals and has limited road access.",
         }
       );
     } else {

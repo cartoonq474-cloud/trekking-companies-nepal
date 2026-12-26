@@ -104,6 +104,40 @@ export const ROUTE_ALLOWANCES_2027: Record<string, RouteAllowanceTable> = {
     wmsMinDays: 7,
     wmsMinRestDays: 0,
   },
+  "upper-mustang": {
+    routeSlug: "upper-mustang",
+    domesticFlightUsd: 380, // KTM-PKR-Jomsom round-trip baseline
+    ramechhapTransferUsd: 0,
+    intlPermitUsd: 525, // $50/day x 10 restricted days + ACAP
+    saarcPermitUsd: 510,
+    dailyTrailMealsUsd: 32,
+    trailDaysOffset: 2,
+    cityHotelAllowanceUsd: 110,
+    airportTransfersUsd: 30,
+    guidePerPersonAllowanceUsd: 260,
+    porterPerPersonAllowanceUsd: 190,
+    trailExtrasEstimateUsd: 195,
+    customaryTipsEstimateUsd: 165,
+    wmsMinDays: 11,
+    wmsMinRestDays: 1,
+  },
+  "kanchenjunga": {
+    routeSlug: "kanchenjunga",
+    domesticFlightUsd: 260, // KTM-Bhadrapur round-trip baseline
+    ramechhapTransferUsd: 0,
+    intlPermitUsd: 80, // $20/week x 3 weeks + KCAP
+    saarcPermitUsd: 65,
+    dailyTrailMealsUsd: 30,
+    trailDaysOffset: 3,
+    cityHotelAllowanceUsd: 120,
+    airportTransfersUsd: 30,
+    guidePerPersonAllowanceUsd: 340,
+    porterPerPersonAllowanceUsd: 250,
+    trailExtrasEstimateUsd: 230,
+    customaryTipsEstimateUsd: 210,
+    wmsMinDays: 18,
+    wmsMinRestDays: 2,
+  },
 };
 
 export const INCLUSION_LABELS: Record<string, string> = {

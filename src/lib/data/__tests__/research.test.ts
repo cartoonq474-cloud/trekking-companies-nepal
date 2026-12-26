@@ -63,8 +63,8 @@ describe("Research analytics & open dataset exports", () => {
     expect(census.foundingRows.reduce((s, r) => s + r.count, 0)).toBe(census.totalOperators);
     expect(census.budgetRows.reduce((s, r) => s + r.count, 0)).toBe(census.totalOperators);
     expect(census.lodgeRows.reduce((s, r) => s + r.count, 0)).toBe(census.totalOperators);
-    expect(census.routeRows).toHaveLength(5);
-    expect(census.totalPackages).toBeGreaterThanOrEqual(116);
+    expect(census.routeRows).toHaveLength(7);
+    expect(census.totalPackages).toBeGreaterThanOrEqual(130);
   });
 
   it("exports valid RFC 4180 CSV and JSON datasets matching live counts", () => {

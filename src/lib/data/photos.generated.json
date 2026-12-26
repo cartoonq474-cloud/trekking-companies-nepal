@@ -76,5 +76,31 @@
     "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annapurna_I,_south_face.jpg",
     "bytes": 316397
+  },
+  "upper-mustang": {
+    "slot": "upper-mustang",
+    "src": "/images/routes/upper-mustang.jpg",
+    "width": 1200,
+    "height": 800,
+    "alt": "Eroded red cliffs and high Himalayan ridges in Upper Mustang, Nepal",
+    "title": "Mustang-Lo Manthang-11-Dachausflug-2015-gje",
+    "author": "Gerd Eichmann",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mustang-Lo_Manthang-11-Dachausflug-2015-gje.jpg",
+    "bytes": 264354
+  },
+  "kanchenjunga": {
+    "slot": "kanchenjunga",
+    "src": "/images/routes/kanchenjunga.jpg",
+    "width": 1200,
+    "height": 800,
+    "alt": "Snow-covered ridges of the Kanchenjunga massif in eastern Nepal",
+    "title": "Mt Kanchenjunga",
+    "author": "Bhattaraibinod3",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mt_Kanchenjunga.jpg",
+    "bytes": 175530
   }
 }

@@ -44,6 +44,8 @@ const ROUTE_META: Array<{ slug: string; name: string; area: string; maxAltitude:
   { slug: "annapurna-circuit", name: "Annapurna Circuit", area: "Annapurna, over Thorong La", maxAltitude: "5,416 m" },
   { slug: "manaslu-circuit", name: "Manaslu Circuit", area: "Manaslu (restricted area)", maxAltitude: "5,106 m" },
   { slug: "langtang-valley", name: "Langtang Valley", area: "Langtang", maxAltitude: "4,984 m" },
+  { slug: "upper-mustang", name: "Upper Mustang", area: "Mustang (restricted area)", maxAltitude: "4,230 m" },
+  { slug: "kanchenjunga", name: "Kanchenjunga", area: "Far East (restricted area)", maxAltitude: "5,143 m" },
 ];
 
 const ROUTE_NAME_MAP = Object.fromEntries(ROUTE_META.map((r) => [r.slug, r.name]));

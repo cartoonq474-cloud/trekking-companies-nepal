@@ -3721,3 +3721,483 @@
     customary_tips: excluded
   sourceId: src-rising-site
   verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:bchike-mustang-2027
+  companySlug: base-camp-hike
+  routeSlug: upper-mustang
+  seasonYear: "2026-2027"
+  packageName: 14-Day Upper Mustang Trek (2-Pax Rate)
+  advertisedPriceUsd: 1820
+  pricingBasis: 2pax_private
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Pair rate ($1,820; $2,046 solo). Confirm Jomsom flight vs. 4WD jeep overland option and 10-day $500 RAP fee inclusion."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-bchike-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:outfitter-mustang-2027
+  companySlug: outfitter-nepal
+  routeSlug: upper-mustang
+  seasonYear: "2026-2027"
+  packageName: 17-Day Upper Mustang Trek (Starting Rate)
+  advertisedPriceUsd: 1950
+  pricingBasis: group_per_person
+  durationDays: 17
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Confirm Pokhara–Jomsom flight weather backup (jeep option) and exact RAP day count beyond 10 days."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-outfitter-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nea-mustang-2027
+  companySlug: nepal-eco-adventure
+  routeSlug: upper-mustang
+  seasonYear: "2026-2027"
+  packageName: 16-Day Upper Mustang Trek
+  advertisedPriceUsd: 1950
+  pricingBasis: group_per_person
+  durationDays: 16
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Confirm Pokhara–Jomsom flights vs. jeep overland and RAP extension fees ($50/day past day 10)."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nea-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nhtk-mustang-2027
+  companySlug: nepal-himalayas-trekking
+  routeSlug: upper-mustang
+  seasonYear: "2026-2027"
+  packageName: 14-Day Upper Mustang Trek (Standard Package)
+  advertisedPriceUsd: 2050
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Standard rate $2,050 (jeep-supported options up to $2,390). Confirm Jomsom flight delay jeep fallback."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nht-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nht-mustang-2027
+  companySlug: nepal-hiking-team
+  routeSlug: upper-mustang
+  seasonYear: "2026-2027"
+  packageName: 16-Day Upper Mustang Trek
+  advertisedPriceUsd: 2150
+  pricingBasis: group_per_person
+  durationDays: 16
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: "1:2"
+  weatherDelayPolicyNote: "Confirm Pokhara–Jomsom flight weather rerouting terms and ACAP + Upper Mustang RAP day count."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: included
+    gear_loan: included
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nht-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:coretreks-mustang-2027
+  companySlug: coretreks
+  routeSlug: upper-mustang
+  seasonYear: "2026-2027"
+  packageName: 17-Day Upper Mustang Trek
+  advertisedPriceUsd: 2200
+  pricingBasis: group_per_person
+  durationDays: 17
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: upgraded_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Standard trek $2,200 (overland jeep variant ~$2,260). Confirm exact restricted days and Jomsom flight policy."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-coretreks-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:ath-mustang-2027
+  companySlug: ace-the-himalaya
+  routeSlug: upper-mustang
+  seasonYear: "2026-2027"
+  packageName: 16-Day Upper Mustang Drive & Trek
+  advertisedPriceUsd: 2750
+  pricingBasis: group_per_person
+  durationDays: 16
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: upgraded_teahouse
+  porterRatio: "1:2"
+  weatherDelayPolicyNote: "Overland Drive & Trek routing reduces Jomsom flight-cancellation risk; confirm exact RAP days covered."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: included
+    gear_loan: not_documented
+    drinking_water: included
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-ath-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hg-mustang-2027
+  companySlug: himalayan-glacier
+  routeSlug: upper-mustang
+  seasonYear: "2026-2027"
+  packageName: 17-Day Upper Mustang Trek
+  advertisedPriceUsd: 4540
+  pricingBasis: group_per_person
+  durationDays: 17
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: upgraded_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Full-service package listing permits, guide, accommodations, and meals; confirm domestic flights and weather backup."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hg-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:peacenepal-kanchenjunga-2027
+  companySlug: peace-nepal-treks
+  routeSlug: kanchenjunga
+  seasonYear: "2026-2027"
+  packageName: 20-Day Kanchenjunga Trek (Group-Joining Deal)
+  advertisedPriceUsd: 1575
+  pricingBasis: group_per_person
+  durationDays: 20
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Promotional group-joining rate — verify Bhadrapur flight vs. overland jeep transfer and 3-week RAP permit inclusion."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: not_documented
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-peacenepal-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:evhol-kanchenjunga-2027
+  companySlug: the-everest-holiday
+  routeSlug: kanchenjunga
+  seasonYear: "2026-2027"
+  packageName: 19-Day Kanchenjunga Base Camp Trek (Budget Flight Tier, 2–4 Pax)
+  advertisedPriceUsd: 1720
+  pricingBasis: group_per_person
+  durationDays: 19
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Road-only 21d starts ~$1,375; flight 19d budget $1,720 (standard $3,335, luxury $5,515). Confirm meals and porter support."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: not_documented
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-evhol-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:tnh-kanchenjunga-2027
+  companySlug: trek-nepal-himalayas
+  routeSlug: kanchenjunga
+  seasonYear: "2026-2027"
+  packageName: 22-Day Kanchenjunga Base Camp Trek
+  advertisedPriceUsd: 1970
+  pricingBasis: group_per_person
+  durationDays: 22
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "22-day package covering permits, Bhadrapur flight/jeep logistics, meals, guide, and porter support."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-tnh-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nhtk-kanchenjunga-2027
+  companySlug: nepal-himalayas-trekking
+  routeSlug: kanchenjunga
+  seasonYear: "2026-2027"
+  packageName: 21-Day Kanchenjunga Base Camp Trek
+  advertisedPriceUsd: 2290
+  pricingBasis: group_per_person
+  durationDays: 21
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Regular package including Kathmandu hotel with breakfast; confirm domestic flight legs and remote evacuation terms."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nht-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nht-kanchenjunga-2027
+  companySlug: nepal-hiking-team
+  routeSlug: kanchenjunga
+  seasonYear: "2026-2027"
+  packageName: 22-Day Kanchenjunga Base Camp Trek (2–4 Pax)
+  advertisedPriceUsd: 2350
+  pricingBasis: group_per_person
+  durationDays: 22
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: "1:2"
+  weatherDelayPolicyNote: "Tiered pricing ($2,850 solo, $2,350 for 2–4, $2,250 for 5–7, $2,150 for 8–10); covers Bhadrapur flight/jeep and permits."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: included
+    gear_loan: included
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nht-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:ath-kanchenjunga-2027
+  companySlug: ace-the-himalaya
+  routeSlug: kanchenjunga
+  seasonYear: "2026-2027"
+  packageName: 22-Day Kanchenjunga Base Camp Trek (2+ Pax)
+  advertisedPriceUsd: 2425
+  pricingBasis: group_per_person
+  durationDays: 22
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: "1:2"
+  weatherDelayPolicyNote: "Covers internal transport, lodging, trail meals, guide, porters, and Kanchenjunga RAP/KCAP permits."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: included
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: included
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-ath-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:mosaic-kanchenjunga-2027
+  companySlug: mosaic-adventure
+  routeSlug: kanchenjunga
+  seasonYear: "2026-2027"
+  packageName: 23-Day Kanchenjunga Circuit Trek (North & South, 2+ Pax)
+  advertisedPriceUsd: 2940
+  pricingBasis: 2pax_private
+  durationDays: 23
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Private North & South circuit including Kathmandu–Bhadrapur flights, permits, guide, porters, and teahouse lodging."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-mosaic-site
+  verifiedAt: "2026-12-26"

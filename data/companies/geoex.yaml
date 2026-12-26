@@ -11,7 +11,7 @@ foundedYear: 1982
 hqCity: San Francisco
 hqNeighborhood: null
 hqCountry: US
-officeAddress: "San Francisco, California, United States"
+officeAddress: San Francisco, California, United States
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.geoex.com
 budgetTier: luxury
@@ -26,22 +26,23 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 62
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "GeoEx (Geographic Expeditions) is a San Francisco luxury adventure operator founded in 1982 by Jo Sanders, pioneering small-group Upper Mustang, Dolpo, and Everest Himalayan journeys via local Nepal partners."
+lastFullAuditAt: 2026-12-26
+editorialSummary: GeoEx (Geographic Expeditions) is a San Francisco luxury adventure operator founded in 1982 by Jo Sanders, pioneering small-group Upper Mustang, Dolpo, and Everest Himalayan journeys via local Nepal partners.
 strengths:
-  - "Four-decade US pioneer in remote Himalayan access including Upper Mustang and Dolpo since 1982"
-  - "Curated luxury small-group departures with comprehensive pre-trip concierge support"
+  - Four-decade US pioneer in remote Himalayan access including Upper Mustang and Dolpo since 1982
+  - Curated luxury small-group departures with comprehensive pre-trip concierge support
 limitations:
-  - "Quote-driven luxury brand pricing sits well above direct Kathmandu operator rates"
-  - "Confirm named local Nepali ground partner and village-by-village lodge tiers before booking"
+  - Quote-driven luxury brand pricing sits well above direct Kathmandu operator rates
+  - Confirm named local Nepali ground partner and village-by-village lodge tiers before booking
 bestSuitedFor:
-  - "North American travelers seeking curated luxury small-group Upper Mustang and Everest journeys"
+  - North American travelers seeking curated luxury small-group Upper Mustang and Everest journeys
 notIdealFor:
-  - "Budget trekkers or independent travelers seeking direct local Kathmandu quotes"
+  - Budget trekkers or independent travelers seeking direct local Kathmandu quotes
 routeSlugs:
   - everest-base-camp
   - annapurna-circuit
   - manaslu-circuit
+  - upper-mustang
 specializations:
   - luxury-trekking
   - small-group
@@ -54,15 +55,15 @@ credentials:
     regNumber: null
     epistemicState: not_applicable
     sourceId: src-geoex-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-geoex-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.geoex.com

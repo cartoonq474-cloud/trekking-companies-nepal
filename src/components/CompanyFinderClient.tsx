@@ -41,6 +41,8 @@ const ROUTES = [
   { slug: "annapurna-circuit", label: "Annapurna Circuit" },
   { slug: "manaslu-circuit", label: "Manaslu Circuit" },
   { slug: "langtang-valley", label: "Langtang Valley" },
+  { slug: "upper-mustang", label: "Upper Mustang" },
+  { slug: "kanchenjunga", label: "Kanchenjunga" },
 ];
 
 export function CompanyFinderClient({ operators }: { operators: FinderOperator[] }) {

@@ -19,6 +19,8 @@ const ROUTE_NAMES: Record<string, string> = {
   "annapurna-circuit": "Annapurna Circuit",
   "manaslu-circuit": "Manaslu Circuit",
   "langtang-valley": "Langtang Valley",
+  "upper-mustang": "Upper Mustang",
+  "kanchenjunga": "Kanchenjunga",
 };
 
 export default function CostCalculatorPage() {

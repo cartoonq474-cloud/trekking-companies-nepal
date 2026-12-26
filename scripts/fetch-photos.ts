@@ -105,6 +105,34 @@ const SLOTS: SlotConfig[] = [
     minRatio: 1.3,
     alt: "Langtang Valley beneath snow-covered peaks in Langtang National Park",
   },
+  {
+    key: "upper-mustang",
+    outRel: "public/images/routes/upper-mustang.jpg",
+    queries: [
+      "Lo Manthang",
+      "Upper Mustang",
+      "Mustang Nepal",
+    ],
+    targetWidth: 1200,
+    fallbackWidth: 1000,
+    maxBytes: 450 * 1024,
+    minRatio: 1.3,
+    alt: "Eroded red cliffs and high Himalayan ridges in Upper Mustang, Nepal",
+  },
+  {
+    key: "kanchenjunga",
+    outRel: "public/images/routes/kanchenjunga.jpg",
+    queries: [
+      "Kangchenjunga",
+      "Kanchenjunga",
+      "Kangchenjunga sunrise",
+    ],
+    targetWidth: 1200,
+    fallbackWidth: 1000,
+    maxBytes: 450 * 1024,
+    minRatio: 1.3,
+    alt: "Snow-covered ridges of the Kanchenjunga massif in eastern Nepal",
+  },
 ];
 
 interface ExtMetaField {

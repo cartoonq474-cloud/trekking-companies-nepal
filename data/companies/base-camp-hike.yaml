@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.basecamphike.com
 budgetTier: budget
@@ -25,24 +25,25 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Base Camp Hike is a Kathmandu-based operator publishing Upper Mustang ($1,740–$2,046 USD tiered pricing) and Manaslu Circuit ($795+ starting rate) itineraries alongside major Himalayan trekking routes."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Base Camp Hike is a Kathmandu-based operator publishing Upper Mustang ($1,740–$2,046 USD tiered pricing) and Manaslu Circuit ($795+ starting rate) itineraries alongside major Himalayan trekking routes.
 strengths:
-  - "Publishes Upper Mustang group-discount scales covering Lo Manthang permits and logistics"
-  - "Offers accessible Manaslu Circuit starting pricing ($795+ USD)"
+  - Publishes Upper Mustang group-discount scales covering Lo Manthang permits and logistics
+  - Offers accessible Manaslu Circuit starting pricing ($795+ USD)
 limitations:
-  - "Founding year, OCR, and TAAN membership IDs pending direct public directory lookup"
-  - "Lower starting prices leave daily trail meals and porter inclusions to be confirmed in writing"
+  - Founding year, OCR, and TAAN membership IDs pending direct public directory lookup
+  - Lower starting prices leave daily trail meals and porter inclusions to be confirmed in writing
 bestSuitedFor:
-  - "Trekkers comparing restricted-area Upper Mustang and Manaslu Circuit starting quotes"
+  - Trekkers comparing restricted-area Upper Mustang and Manaslu Circuit starting quotes
 notIdealFor:
-  - "Travelers looking for luxury mountain lodge networks or overseas ATOL protection"
+  - Travelers looking for luxury mountain lodge networks or overseas ATOL protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
   - annapurna-circuit
   - manaslu-circuit
   - langtang-valley
+  - upper-mustang
 specializations:
   - small-group
   - private-trekking
@@ -55,20 +56,20 @@ credentials:
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-bchike-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-bchike-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-bchike-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.basecamphike.com

@@ -414,6 +414,8 @@ const MATCHUP_ROUTE_META: Record<string, { routeName: string; routeShortLabel: s
   },
   "manaslu-circuit": { routeName: "Manaslu Circuit", routeShortLabel: "Manaslu Circuit" },
   "langtang-valley": { routeName: "Langtang Valley", routeShortLabel: "Langtang Valley" },
+  "upper-mustang": { routeName: "Upper Mustang", routeShortLabel: "Upper Mustang" },
+  "kanchenjunga": { routeName: "Kanchenjunga", routeShortLabel: "Kanchenjunga" },
 };
 
 const NON_EBC_PRIORITY = [
@@ -421,6 +423,8 @@ const NON_EBC_PRIORITY = [
   "annapurna-base-camp",
   "manaslu-circuit",
   "langtang-valley",
+  "upper-mustang",
+  "kanchenjunga",
 ];
 
 /**

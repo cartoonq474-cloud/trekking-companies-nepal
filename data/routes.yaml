@@ -93,3 +93,41 @@
   saarcPermitUsd: 20
   baselineTrailExtrasUsd: 115
   allowanceVersion: 2027-v1
+
+- id: tcn:route:upper-mustang
+  slug: upper-mustang
+  name: Upper Mustang Trek
+  shortName: Upper Mustang
+  regionId: tcn:region:mustang
+  regionName: Mustang (Trans-Himalayan)
+  protectedAreaName: Annapurna Conservation Area (ACAP) & Upper Mustang Restricted Area
+  permitAuthority: Dept. of Immigration (RAP) & NTNC (ACAP)
+  typicalDays: 14
+  maxAltitudeM: 4230
+  wmsMinDays: 11
+  wmsMinRestDays: 1
+  restrictedArea: true
+  soloRapAllowed: true
+  intlPermitUsd: 525
+  saarcPermitUsd: 510
+  baselineTrailExtrasUsd: 195
+  allowanceVersion: 2027-v1
+
+- id: tcn:route:kanchenjunga
+  slug: kanchenjunga
+  name: Kanchenjunga Base Camp Trek
+  shortName: Kanchenjunga
+  regionId: tcn:region:kanchenjunga
+  regionName: Kanchenjunga (Far East Nepal)
+  protectedAreaName: Kanchenjunga Conservation Area (KCAP) & Restricted Area
+  permitAuthority: Dept. of Immigration (RAP) & KCAP
+  typicalDays: 21
+  maxAltitudeM: 5143
+  wmsMinDays: 18
+  wmsMinRestDays: 2
+  restrictedArea: true
+  soloRapAllowed: true
+  intlPermitUsd: 80
+  saarcPermitUsd: 65
+  baselineTrailExtrasUsd: 230
+  allowanceVersion: 2027-v1

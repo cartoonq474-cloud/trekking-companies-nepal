@@ -6,8 +6,8 @@ import { buildBestHubView } from "../bestHub";
 describe("Best recommendation hub helpers", () => {
   const dataset = loadDataset();
 
-  it("builds valid views for all 13 hubs with plain-English qualifying criteria", () => {
-    expect(BEST_HUBS).toHaveLength(13);
+  it("builds valid views for all 15 hubs with plain-English qualifying criteria", () => {
+    expect(BEST_HUBS).toHaveLength(15);
 
     for (const hub of BEST_HUBS) {
       const view = buildBestHubView(hub, dataset);
@@ -49,6 +49,16 @@ describe("Best recommendation hub helpers", () => {
     const manaslu = buildBestHubView(getBestHubBySlug("manaslu-circuit")!, dataset);
     expect(manaslu.routeMeta?.restrictedArea).toBe(true);
     expect(manaslu.stats.count).toBeGreaterThan(0);
+
+    const mustang = buildBestHubView(getBestHubBySlug("upper-mustang")!, dataset);
+    expect(mustang.routeMeta?.restrictedArea).toBe(true);
+    expect(mustang.stats.count).toBeGreaterThanOrEqual(10);
+    expect(mustang.stats.pricedCount).toBeGreaterThanOrEqual(6);
+
+    const kanchenjunga = buildBestHubView(getBestHubBySlug("kanchenjunga")!, dataset);
+    expect(kanchenjunga.routeMeta?.restrictedArea).toBe(true);
+    expect(kanchenjunga.stats.count).toBeGreaterThanOrEqual(10);
+    expect(kanchenjunga.stats.pricedCount).toBeGreaterThanOrEqual(6);
 
     const women = buildBestHubView(getBestHubBySlug("women-travelers")!, dataset);
     expect(women.routeMeta).toBeNull();

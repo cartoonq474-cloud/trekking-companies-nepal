@@ -3,14 +3,15 @@ id: tcn:org:world-expeditions
 slug: world-expeditions
 brandName: World Expeditions
 legalName: null
-aliasNames: ["Australian Himalayan Expeditions"]
+aliasNames:
+  - Australian Himalayan Expeditions
 profileTier: tier2_audited
 operatorRole: intl_reseller_dmc
 foundedYear: 1975
 hqCity: Sydney
 hqNeighborhood: null
 hqCountry: AU
-officeAddress: "Sydney, Australia (with regional UK & Nepal operations)"
+officeAddress: Sydney, Australia (with regional UK & Nepal operations)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://worldexpeditions.com
 budgetTier: premium
@@ -25,28 +26,30 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 76
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "World Expeditions (originally founded in 1975 as Australian Himalayan Expeditions) is a pioneering international adventure operator best known in Nepal for exclusive private eco-comfort camps alongside lodge treks across Everest and Annapurna. It discloses UK CAA ATOL License 4491 and ABTOT financial protection frameworks."
+lastFullAuditAt: 2026-12-25
+editorialSummary: World Expeditions (originally founded in 1975 as Australian Himalayan Expeditions) is a pioneering international adventure operator best known in Nepal for exclusive private eco-comfort camps alongside lodge treks across Everest and Annapurna. It discloses UK CAA ATOL License 4491 and ABTOT financial protection frameworks.
 strengths:
-  - "Operating since 1975 — pioneer of Himalayan trekking with exclusive private eco-comfort camps in Everest and Annapurna"
-  - "Explicitly discloses UK CAA ATOL License No. 4491 for flight-inclusive UK bookings"
-  - "Established international risk management and small-group departure structure"
+  - Operating since 1975 — pioneer of Himalayan trekking with exclusive private eco-comfort camps in Everest and Annapurna
+  - Explicitly discloses UK CAA ATOL License No. 4491 for flight-inclusive UK bookings
+  - Established international risk management and small-group departure structure
 limitations:
-  - "Dynamic multi-currency pricing varies sharply by departure, camp vs. lodge style, and inclusions"
-  - "Substantially higher cost tier than direct Kathmandu teahouse agencies"
-  - "Local Nepal DMC legal entity and Lukla weather-delay hotel cap not documented in reviewed pages"
+  - Dynamic multi-currency pricing varies sharply by departure, camp vs. lodge style, and inclusions
+  - Substantially higher cost tier than direct Kathmandu teahouse agencies
+  - Local Nepal DMC legal entity and Lukla weather-delay hotel cap not documented in reviewed pages
 bestSuitedFor:
-  - "International trekkers preferring private eco-comfort camps over crowded standard teahouses"
-  - "UK and Australian travelers valuing veteran 1975 Himalayan heritage and ATOL protection"
+  - International trekkers preferring private eco-comfort camps over crowded standard teahouses
+  - UK and Australian travelers valuing veteran 1975 Himalayan heritage and ATOL protection
 notIdealFor:
-  - "Budget trekkers targeting sub-$2,000 direct Nepal EBC packages"
-  - "Solo travelers seeking custom-dated private teahouse itineraries"
+  - Budget trekkers targeting sub-$2,000 direct Nepal EBC packages
+  - Solo travelers seeking custom-dated private teahouse itineraries
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
   - annapurna-circuit
   - manaslu-circuit
   - langtang-valley
+  - upper-mustang
+  - kanchenjunga
 specializations:
   - small-group
   - sustainable-tourism
@@ -56,43 +59,43 @@ travelerSegments:
 disclosedGroundPartner: null
 credentials:
   - authorityId: uk-atol
-    regNumber: "ATOL 4491"
+    regNumber: ATOL 4491
     epistemicState: company_disclosed
     sourceId: src-worldexp-site
-    verifiedAt: "2026-12-25"
-    notes: "Published ATOL number on UK website; pending direct CAA lookup archive."
+    verifiedAt: 2026-12-25
+    notes: Published ATOL number on UK website; pending direct CAA lookup archive.
   - authorityId: abtot
     regNumber: null
     epistemicState: company_disclosed
     sourceId: src-worldexp-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: taan
     regNumber: null
     epistemicState: not_applicable
     sourceId: src-worldexp-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: eco_comfort_camps
     label: Private eco-comfort camps
-    valueText: "Operates exclusive private eco-comfort camps (raised beds, heated dining areas) alongside standard lodge treks"
+    valueText: Operates exclusive private eco-comfort camps (raised beds, heated dining areas) alongside standard lodge treks
     epistemicState: company_disclosed
     confidenceLevel: high
     sourceId: src-worldexp-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: financial_protection
     label: Consumer financial bonding
-    valueText: "UK CAA ATOL 4491 (flight-inclusive) and ABTOT framework disclosed"
+    valueText: UK CAA ATOL 4491 (flight-inclusive) and ABTOT framework disclosed
     epistemicState: company_disclosed
     confidenceLevel: high
     sourceId: src-worldexp-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in reviewed public pages"
+    valueText: Not publicly documented in reviewed public pages
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-worldexp-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://worldexpeditions.com

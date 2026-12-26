@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.treknepalhimalayas.com
 budgetTier: mid_range
@@ -25,24 +25,25 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 58
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Trek Nepal Himalayas is a Kathmandu-based operator coordinating remote eastern Nepal treks including Kanchenjunga Base Camp and Circuit alongside classic Annapurna, Manaslu, and Everest routes."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Trek Nepal Himalayas is a Kathmandu-based operator coordinating remote eastern Nepal treks including Kanchenjunga Base Camp and Circuit alongside classic Annapurna, Manaslu, and Everest routes.
 strengths:
-  - "Covers remote Kanchenjunga logistics including Bhadrapur flight and restricted permit handling"
-  - "Direct Kathmandu ground operation for small-group and private departures"
+  - Covers remote Kanchenjunga logistics including Bhadrapur flight and restricted permit handling
+  - Direct Kathmandu ground operation for small-group and private departures
 limitations:
-  - "Custom quote-only pricing without fixed online USD benchmark cards"
-  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
+  - Custom quote-only pricing without fixed online USD benchmark cards
+  - Founding year, OCR, and TAAN membership IDs pending direct public lookup
 bestSuitedFor:
-  - "Experienced trekkers requesting custom quotes for Kanchenjunga or remote trails"
+  - Experienced trekkers requesting custom quotes for Kanchenjunga or remote trails
 notIdealFor:
-  - "Travelers looking for published online rate matrices or overseas consumer bonding"
+  - Travelers looking for published online rate matrices or overseas consumer bonding
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
   - annapurna-circuit
   - manaslu-circuit
   - langtang-valley
+  - kanchenjunga
 specializations:
   - small-group
   - private-trekking
@@ -55,20 +56,20 @@ credentials:
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-tnh-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-tnh-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-tnh-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.treknepalhimalayas.com

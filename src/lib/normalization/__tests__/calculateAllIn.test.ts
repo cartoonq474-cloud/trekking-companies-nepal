@@ -86,4 +86,38 @@ describe("TCN True All-In Price Normalization Engine", () => {
     expect(res.wmsAcclimatizationAligned).toBe(true);
     expect(res.saarcPermitDiffUsd).toBe(30);
   });
+
+  it("calculates Upper Mustang and Kanchenjunga restricted-area allowances accurately", () => {
+    const mustang = calculateNormalizedAllIn({
+      routeSlug: "upper-mustang",
+      advertisedPriceUsd: 1950,
+      durationDays: 14,
+      acclimatizationDays: 1,
+      inclusions: {
+        ...FULL_INCLUDED,
+        domestic_flights: "not_documented", // +$380
+        permits: "excluded", // +$525
+      },
+    });
+    expect(mustang.addedMandatoryAllowanceUsd).toBe(905);
+    expect(mustang.wmsAcclimatizationAligned).toBe(true);
+    expect(mustang.normalizedAllInUsd).toBe(2855);
+
+    const kanchenjunga = calculateNormalizedAllIn({
+      routeSlug: "kanchenjunga",
+      advertisedPriceUsd: 2290,
+      durationDays: 21,
+      acclimatizationDays: 2,
+      inclusions: {
+        ...FULL_INCLUDED,
+        permits: "not_documented", // +$80
+        trail_extras: "excluded", // +$230
+        customary_tips: "excluded", // +$210
+      },
+    });
+    expect(kanchenjunga.addedMandatoryAllowanceUsd).toBe(80);
+    expect(kanchenjunga.estimatedTrailExtrasAndTipsUsd).toBe(440);
+    expect(kanchenjunga.wmsAcclimatizationAligned).toBe(true);
+    expect(kanchenjunga.normalizedAllInUsd).toBe(2810);
+  });
 });

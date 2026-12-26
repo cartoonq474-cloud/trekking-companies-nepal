@@ -32,6 +32,8 @@ const NAV_GROUPS: NavGroup[] = [
       { label: "Annapurna Circuit", href: "/best/annapurna-circuit/", desc: "Thorong La · 5,416m" },
       { label: "Manaslu Circuit", href: "/best/manaslu-circuit/", desc: "RAP · 5,106m" },
       { label: "Langtang Valley", href: "/best/langtang-valley/", desc: "Langtang NP · 4,984m" },
+      { label: "Upper Mustang", href: "/best/upper-mustang/", desc: "RAP · 4,230m" },
+      { label: "Kanchenjunga", href: "/best/kanchenjunga/", desc: "RAP · 5,143m" },
     ],
   },
   {

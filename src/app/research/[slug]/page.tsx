@@ -704,7 +704,7 @@ export default async function ResearchStudyPage({
 
             <ResearchMetricBarBlock
               title="Canonical route coverage (operators listing each trek)"
-              subtitle="Count of audited operators offering each of the 5 core routes; notes show how many publish 2027 USD pricing."
+              subtitle="Count of audited operators offering each of the 7 canonical routes; notes show how many publish 2027 USD pricing."
               rows={censusToMetricRows(census.routeRows, "teal", `${census.totalOperators} operators`)}
               mode="count"
             />

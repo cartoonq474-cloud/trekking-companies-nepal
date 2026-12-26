@@ -12,9 +12,9 @@ import {
 describe("Homepage editorial helpers", () => {
   const dataset = loadDataset();
 
-  it("getRouteRows returns 5 routes with positive company counts", () => {
+  it("getRouteRows returns 7 routes with positive company counts", () => {
     const routes = getRouteRows(dataset);
-    expect(routes).toHaveLength(5);
+    expect(routes).toHaveLength(7);
     for (const r of routes) {
       expect(r.companyCount).toBeGreaterThan(0);
     }

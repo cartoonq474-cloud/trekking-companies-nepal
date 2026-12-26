@@ -79,6 +79,28 @@ export const ROUTE_PHOTOS: Record<string, PhotoCredit> = {
     licenseUrl: "https://creativecommons.org/licenses/by/4.0",
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Langtang_DSC_0609_copy.jpg",
   },
+  "upper-mustang": {
+    src: "/images/routes/upper-mustang.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Red monastery rooftop and prayer flags overlooking arid cliffs in Lo Manthang, Upper Mustang, Nepal",
+    title: "Mustang-Lo Manthang-11-Dachausflug-2015-gje",
+    author: "Gerd Eichmann",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Mustang-Lo_Manthang-11-Dachausflug-2015-gje.jpg",
+  },
+  "kanchenjunga": {
+    src: "/images/routes/kanchenjunga.jpg",
+    width: 1200,
+    height: 800,
+    alt: "Sunlit snow-covered massif of Kanchenjunga rising above eastern Nepal foothills",
+    title: "Mt Kanchenjunga",
+    author: "Bhattaraibinod3",
+    license: "CC0",
+    licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Mt_Kanchenjunga.jpg",
+  },
 };
 
 export const ALL_CREDITED_PHOTOS: PhotoCredit[] = [
@@ -88,4 +110,6 @@ export const ALL_CREDITED_PHOTOS: PhotoCredit[] = [
   ROUTE_PHOTOS["annapurna-circuit"],
   ROUTE_PHOTOS["manaslu-circuit"],
   ROUTE_PHOTOS["langtang-valley"],
+  ROUTE_PHOTOS["upper-mustang"],
+  ROUTE_PHOTOS["kanchenjunga"],
 ];

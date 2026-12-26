@@ -129,6 +129,60 @@ export const BEST_HUBS: BestHubConfig[] = [
     ],
   },
   {
+    slug: "upper-mustang",
+    title: "Best Upper Mustang Trekking Companies",
+    shortTitle: "Upper Mustang",
+    category: "route",
+    eyebrow: "Restricted Area Comparison · Former Kingdom of Lo (4,230m)",
+    summary:
+      "Compare local and international agencies running Upper Mustang treks across Nepal's rain-shadow Tibetan-culture desert, highlighting statutory Restricted Area Permit fees ($50/day), Jomsom flight vs. 4WD jeep backups, and all-in USD costs.",
+    qualifyingCriteria: [
+      "Active Upper Mustang itinerary and restricted-area permit handling",
+      "Clear disclosure of Upper Mustang RAP ($50/day; $500 10-day baseline) and ACAP permits",
+      "Documented Pokhara–Jomsom flight vs. overland 4WD jeep weather-backup plan",
+    ],
+    filter: (c) => c.routeSlugs.includes("upper-mustang"),
+    faqs: [
+      {
+        question: "How much is the Upper Mustang Restricted Area Permit (RAP) in 2026–2027?",
+        answer:
+          "Upper Mustang carries Nepal's highest trekking permit fee: USD $50 per person per day inside the restricted area north of Kagbeni (traditionally quoted as a $500 10-day block), plus the Annapurna Conservation Area Permit (ACAP). Always confirm whether your agency quote includes the exact number of restricted days.",
+      },
+      {
+        question: "Can solo trekkers book Upper Mustang in 2026–2027?",
+        answer:
+          "Following Nepal's policy updates removing the old 2-person minimum group rule, solo foreign trekkers can apply for a Restricted Area Permit through a government-registered Nepal trekking agency, though hiring a licensed guide remains strictly mandatory.",
+      },
+    ],
+  },
+  {
+    slug: "kanchenjunga",
+    title: "Best Kanchenjunga Trekking Companies",
+    shortTitle: "Kanchenjunga",
+    category: "route",
+    eyebrow: "Restricted Area Comparison · Far East Nepal (5,143m)",
+    summary:
+      "Evaluate operators running remote Kanchenjunga North & South Base Camp treks around the world's third-highest peak, comparing 3-week Restricted Area Permits, Bhadrapur flight vs. overland transit, and evacuation protocols.",
+    qualifyingCriteria: [
+      "Active Kanchenjunga Base Camp or full circuit itinerary",
+      "Immigration RAP ($20/week for first 4 weeks) and KCAP permit handling",
+      "Clear Bhadrapur flight vs. road transfer logistics and remote evacuation readiness",
+    ],
+    filter: (c) => c.routeSlugs.includes("kanchenjunga"),
+    faqs: [
+      {
+        question: "What permits are required for the Kanchenjunga Base Camp Trek?",
+        answer:
+          "Foreign trekkers require the Kanchenjunga Restricted Area Permit ($20/week per person for the first 4 weeks, $25/week thereafter), the Kanchenjunga Conservation Area Permit (KCAP), and a licensed guide arranged through a registered Nepal trekking agency.",
+      },
+      {
+        question: "Why do Kanchenjunga package prices vary so widely ($1,575–$3,500+)?",
+        answer:
+          "The biggest cost swings come from domestic Kathmandu–Bhadrapur flights versus 2-day overland jeep rides, full-board trail meals across 19–23 days, porter staffing, and whether the trip covers North Base Camp only or both North and South Base Camps.",
+      },
+    ],
+  },
+  {
     slug: "local-operators",
     title: "Best Local Trekking Companies in Nepal",
     shortTitle: "Local Operators",

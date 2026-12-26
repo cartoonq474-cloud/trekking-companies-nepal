@@ -42,6 +42,8 @@ const DEFAULT_DURATION: Record<string, { days: number; rest: number; quote: numb
   "annapurna-circuit": { days: 14, rest: 1, quote: 1050 },
   "manaslu-circuit": { days: 15, rest: 1, quote: 1500 },
   "langtang-valley": { days: 8, rest: 0, quote: 700 },
+  "upper-mustang": { days: 14, rest: 1, quote: 2050 },
+  "kanchenjunga": { days: 21, rest: 2, quote: 2250 },
 };
 
 const INITIAL_INCLUSIONS: InclusionMatrix = {
