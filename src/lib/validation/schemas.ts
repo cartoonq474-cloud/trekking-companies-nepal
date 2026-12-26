@@ -391,3 +391,70 @@ export function slugifyCompanyName(brandName: string, existingSlugs: Set<string>
   }
   return `${root}-${suffix}`;
 }
+
+export const BLOG_CATEGORIES = [
+  "Pricing & Costs",
+  "Verification & Safety",
+  "Industry Analysis",
+  "Permits & Routes",
+  "Seasonal Briefings",
+] as const;
+export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
+
+function isSafeCoverImageUrl(value: string): boolean {
+  if (!value) return true;
+  if (value.startsWith("/images/")) return true;
+  try {
+    const parsed = new URL(value);
+    return parsed.protocol === "https:";
+  } catch {
+    return false;
+  }
+}
+
+export const BlogPostUpsertSchema = z.object({
+  id: z.string().trim().min(3).max(64).optional(),
+  slug: z
+    .string()
+    .trim()
+    .toLowerCase()
+    .regex(/^[a-z0-9-]+$/, "Slug may only contain lowercase letters, numbers, and hyphens")
+    .min(3, "Slug must be at least 3 characters")
+    .max(90, "Slug must be 90 characters or fewer")
+    .optional()
+    .or(z.literal("")),
+  title: z.string().trim().min(5, "Title must be at least 5 characters").max(160),
+  excerpt: z.string().trim().min(20, "Excerpt must be at least 20 characters").max(360),
+  bodyMarkdown: z
+    .string()
+    .trim()
+    .min(80, "Article body must be at least 80 characters")
+    .max(25000, "Article body must be 25,000 characters or fewer"),
+  category: z.enum(BLOG_CATEGORIES),
+  authorName: z.string().trim().min(2).max(80).default("TCN Editorial Research"),
+  tags: z.array(z.string().trim().min(1).max(40)).max(8).default([]),
+  relatedRouteSlug: z
+    .string()
+    .trim()
+    .regex(/^[a-z0-9-]+$/)
+    .nullable()
+    .optional()
+    .or(z.literal("")),
+  coverImageUrl: z
+    .string()
+    .trim()
+    .refine(isSafeCoverImageUrl, "Cover image must be an /images/... path or https:// URL")
+    .nullable()
+    .optional()
+    .or(z.literal("")),
+  status: z.enum(["draft", "published"]).default("draft"),
+});
+export type BlogPostUpsertInput = z.infer<typeof BlogPostUpsertSchema>;
+
+export function estimateReadingMinutes(markdown: string): number {
+  const words = markdown
+    .replace(/[#*`>|_\-\[\]()]/g, " ")
+    .split(/\s+/)
+    .filter(Boolean).length;
+  return Math.max(1, Math.round(words / 220));
+}

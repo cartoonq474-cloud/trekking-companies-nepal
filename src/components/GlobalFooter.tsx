@@ -43,6 +43,7 @@ export function GlobalFooter() {
             <li><Link href="/research/" className="hover:text-white transition-colors">Research Center</Link></li>
             <li><Link href="/research/everest-base-camp-price-index/" className="hover:text-white transition-colors">EBC True-Cost Price Index</Link></li>
             <li><Link href="/guides/" className="hover:text-white transition-colors">Agency-Vetting Guides</Link></li>
+            <li><Link href="/blog/" className="hover:text-white transition-colors">Industry Blog</Link></li>
             <li><Link href="/verify/" className="hover:text-white transition-colors">Credential Checker</Link></li>
             <li><Link href="/verify/how-to-verify/" className="hover:text-white transition-colors">Verify a Nepal Agency</Link></li>
           </ul>

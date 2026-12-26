@@ -42,6 +42,8 @@ const INDEXABLE_ROUTES = [
   "/reviews/",
   "/write-review/",
   "/add-company/",
+  "/blog/",
+  "/blog/why-nepal-trek-quotes-cost-more-than-advertised/",
 ];
 
 const TABULAR_ROUTES = new Set([
@@ -80,12 +82,15 @@ const JSON_LD_ROUTES = new Set([
   "/guides/lukla-flight-delay-ramechhap-policy/",
   "/compare/g-adventures-vs-nepal-hiking-team/",
   "/compare/3-sisters-adventure-trekking-vs-malla-sisters/",
+  "/blog/",
+  "/blog/why-nepal-trek-quotes-cost-more-than-advertised/",
 ]);
 
 const NOINDEX_PARAM_ROUTES = [
   "/companies/?q=Everest",
   "/companies/?route=everest-base-camp",
   "/compare/?ids=nepal-hiking-team,g-adventures",
+  "/blog/?category=Pricing%20%26%20Costs",
 ];
 
 interface CheckResult {
@@ -370,6 +375,14 @@ async function runChecks() {
     "GET /api/admin/moderation/ (unauth)",
     unauthAdminRes.status === 401,
     `HTTP ${unauthAdminRes.status}`
+  );
+
+  const unauthBlogRes = await fetch(`${BASE_URL}/api/admin/blog/`, { redirect: "manual" });
+  record(
+    "API",
+    "GET /api/admin/blog/ (unauth)",
+    unauthBlogRes.status === 401,
+    `HTTP ${unauthBlogRes.status}`
   );
 }
 

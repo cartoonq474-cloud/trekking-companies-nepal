@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
+import { AdminBlogPanel } from "@/components/AdminBlogPanel";
 import {
   CheckCircle2,
   ClipboardCopy,
@@ -140,9 +141,9 @@ export function AdminModerationClient({
   const [loginError, setLoginError] = useState<string | null>(null);
   const [loggingIn, setLoggingIn] = useState(false);
 
-  const [activeTab, setActiveTab] = useState<"reviews" | "replies" | "submissions" | "corrections">(
-    "reviews"
-  );
+  const [activeTab, setActiveTab] = useState<
+    "reviews" | "replies" | "submissions" | "corrections" | "blog"
+  >("reviews");
   const [statusFilter, setStatusFilter] = useState<"pending" | "approved" | "rejected" | "all">(
     "pending"
   );
@@ -448,6 +449,17 @@ export function AdminModerationClient({
             }`}
           >
             Corrections ({corrections.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab("blog")}
+            className={`px-4 py-2 rounded-xl text-sm font-semibold border transition-colors ${
+              activeTab === "blog"
+                ? "bg-[#0C1E2E] text-white border-[#0C1E2E]"
+                : "bg-white text-slate-700 border-stone-300"
+            }`}
+          >
+            Blog Posts
           </button>
         </div>
 
@@ -954,6 +966,10 @@ export function AdminModerationClient({
             ))
           )}
         </div>
+      )}
+      {/* BLOG POSTS TAB */}
+      {activeTab === "blog" && (
+        <AdminBlogPanel onUnauthorized={() => setAuthenticated(false)} />
       )}
     </div>
   );

@@ -384,3 +384,91 @@ export function buildMatchupArticleGraph(params: {
     "@graph": graph,
   };
 }
+
+export function buildBlogHubGraph(posts: Array<{ slug: string; title: string }>) {
+  const siteUrl = getSiteUrl();
+  const url = `${siteUrl}/blog/`;
+  const orgId = `${siteUrl}/#tcn-org`;
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Blog",
+        "@id": `${url}#blog`,
+        url,
+        name: "Trekking Companies Nepal — Industry Blog & Briefings",
+        description:
+          "Data-backed articles on Nepal trekking prices, agency verification, permit regulations, and operator comparisons.",
+        publisher: { "@id": orgId },
+        isPartOf: { "@id": `${siteUrl}/#website` },
+      },
+      {
+        "@type": "ItemList",
+        "@id": `${url}#itemlist`,
+        numberOfItems: posts.length,
+        itemListElement: posts.map((post, idx) => ({
+          "@type": "ListItem",
+          position: idx + 1,
+          url: `${siteUrl}/blog/${post.slug}/`,
+          name: post.title,
+        })),
+      },
+      buildBreadcrumbNode([
+        { name: "Home", url: "/" },
+        { name: "Blog", url: "/blog/" },
+      ]),
+    ],
+  };
+}
+
+export function buildBlogPostGraph(params: {
+  slug: string;
+  title: string;
+  description: string;
+  authorName: string;
+  datePublished: string;
+  dateModified: string;
+  category: string;
+}) {
+  const siteUrl = getSiteUrl();
+  const canonicalPath = `/blog/${params.slug}/`;
+  const url = `${siteUrl}${canonicalPath}`;
+  const orgId = `${siteUrl}/#tcn-org`;
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": `${url}#post`,
+        url,
+        headline: params.title,
+        description: params.description,
+        articleSection: params.category,
+        datePublished: params.datePublished,
+        dateModified: params.dateModified,
+        author: {
+          "@type": "Organization",
+          name: params.authorName,
+          url: `${siteUrl}/about/`,
+        },
+        publisher: { "@id": orgId },
+        isPartOf: { "@id": `${siteUrl}/blog/#blog` },
+        mainEntityOfPage: { "@id": `${url}#webpage` },
+      },
+      {
+        "@type": "WebPage",
+        "@id": `${url}#webpage`,
+        url,
+        name: params.title,
+        isPartOf: { "@id": `${siteUrl}/#website` },
+      },
+      buildBreadcrumbNode([
+        { name: "Home", url: "/" },
+        { name: "Blog", url: "/blog/" },
+        { name: params.title, url: canonicalPath },
+      ]),
+    ],
+  };
+}

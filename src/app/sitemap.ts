@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { getPublishedBlogPosts } from "@/lib/data/blogData";
 import { loadDatasetWithApprovedCompanies } from "@/lib/data/liveData";
 import { BEST_HUBS } from "@/lib/data/hubs";
 import { CURATED_MATCHUPS } from "@/lib/data/matchups";
@@ -10,6 +11,7 @@ export const revalidate = 300;
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const siteUrl = getSiteUrl();
   const dataset = await loadDatasetWithApprovedCompanies();
+  const blogPosts = await getPublishedBlogPosts();
   const today = "2026-12-26";
 
   const staticPaths = [
@@ -31,6 +33,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/reviews/",
     "/write-review/",
     "/add-company/",
+    "/blog/",
     "/guides/",
     "/guides/how-to-choose-trekking-company/",
     "/guides/lukla-flight-delay-ramechhap-policy/",
@@ -61,6 +64,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
+  const blogPaths = blogPosts.map((post) => ({
+    url: `${siteUrl}/blog/${post.slug}/`,
+    lastModified: post.updatedAt.slice(0, 10),
+    changeFrequency: "monthly" as const,
+    priority: 0.75,
+  }));
+
   return [
     ...staticPaths.map((p) => ({
       url: `${siteUrl}${p}`,
@@ -70,6 +80,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })),
     ...hubPaths,
     ...matchupPaths,
+    ...blogPaths,
     ...companyPaths,
   ];
 }

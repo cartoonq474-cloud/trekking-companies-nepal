@@ -414,3 +414,22 @@ export const reviewReplies = pgTable("review_replies", {
   moderatedAt: timestamp("moderated_at"),
   createdAt: timestamp("created_at").defaultNow().notNull(),
 });
+
+/* 14. Editorial Blog & Industry Briefings (CMS managed inside /admin/moderation/) */
+export const blogPosts = pgTable("blog_posts", {
+  id: text("id").primaryKey(),
+  slug: text("slug").notNull().unique(),
+  title: text("title").notNull(),
+  excerpt: text("excerpt").notNull(),
+  bodyMarkdown: text("body_markdown").notNull(),
+  category: text("category").notNull(),
+  authorName: text("author_name").notNull().default("TCN Editorial Research"),
+  tagsJson: jsonb("tags_json").$type<string[]>().notNull().default([]),
+  relatedRouteSlug: text("related_route_slug"),
+  coverImageUrl: text("cover_image_url"),
+  readingMinutes: integer("reading_minutes").notNull().default(4),
+  status: text("status").notNull().default("draft"), // draft | published
+  publishedAt: timestamp("published_at"),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+  updatedAt: timestamp("updated_at").defaultNow().notNull(),
+});

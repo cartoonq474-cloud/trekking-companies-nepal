@@ -55,6 +55,7 @@ const NAV_GROUPS: NavGroup[] = [
       { label: "Transparency Report (2027)", href: "/research/nepal-trekking-transparency-report/", desc: "TAAN, pricing & policy audit" },
       { label: "Operator Census (2027)", href: "/research/nepal-trekking-operator-census/", desc: "HQ, decades & route coverage" },
       { label: "Agency-Vetting Guides", href: "/guides/", desc: "Ramechhap, rescue & RAP rules" },
+      { label: "Industry Blog", href: "/blog/", desc: "Pricing, permits & policy briefings" },
     ],
   },
   {
