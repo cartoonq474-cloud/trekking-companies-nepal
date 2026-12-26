@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:peaceful-nepal
+slug: peaceful-nepal
+brandName: Peaceful Nepal
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside, Pokhara, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.peacefulnepal.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 58
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Peaceful Nepal is a Lakeside, Pokhara-based trekking agency coordinating Annapurna day hikes, multi-day teahouse treks, and broader Nepal trekking routes on custom quote-only pricing."
+strengths:
+  - "Lakeside Pokhara base convenient for walk-in consultations and Annapurna departures"
+  - "Coordinates custom itineraries across all five benchmark trekking routes"
+limitations:
+  - "Custom quote-only pricing without fixed online USD benchmark cards"
+  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
+bestSuitedFor:
+  - "Travelers based in Pokhara wanting a direct local quote for Annapurna or multi-region treks"
+notIdealFor:
+  - "Trekkers who only compare operators with published fixed USD rate tables"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-peaceful-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-peaceful-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-peaceful-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.peacefulnepal.com

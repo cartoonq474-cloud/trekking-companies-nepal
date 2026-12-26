@@ -1,0 +1,71 @@
+isFictionalPrototype: false
+id: tcn:org:breathe-nepal-trekking
+slug: breathe-nepal-trekking
+brandName: Breathe Nepal Trekking
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Hallan Chowk, Lakeside, Pokhara, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.breathenepaltrekking.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Breathe Nepal Trekking is a Lakeside, Pokhara operator based at Hallan Chowk, publishing accessible private Annapurna Base Camp ($560–$680 USD for 8 days) and Mardi Himal packages departing directly from Pokhara."
+strengths:
+  - "Direct Lakeside Pokhara base eliminates Kathmandu transit overhead on Annapurna treks"
+  - "Publishes accessible 8-day Annapurna Base Camp package pricing with trail meals included"
+limitations:
+  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
+  - "Confirm porter support, single-room supplements, and local jeep transfers in writing"
+bestSuitedFor:
+  - "Budget and private trekkers departing directly from Pokhara for Annapurna Base Camp"
+notIdealFor:
+  - "Travelers seeking Everest Base Camp departures or overseas financial bonding"
+routeSlugs:
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-breathe-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-breathe-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-breathe-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.breathenepaltrekking.com

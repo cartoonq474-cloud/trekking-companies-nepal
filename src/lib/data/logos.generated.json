@@ -377,6 +377,96 @@
     "kind": "icon-png",
     "fetchedAt": "2026-12-25"
   },
+  "breathe-nepal-trekking": {
+    "file": "/logos/breathe-nepal-trekking.webp",
+    "sourceUrl": "https://irp.cdn-website.com/ca5742e6/dms3rep/multi/opt/Breathe+Nepal+Trekking-91w.png",
+    "kind": "img-logo",
+    "fetchedAt": "2026-12-25"
+  },
+  "eastern-light-trek": {
+    "file": "/logos/eastern-light-trek.png",
+    "sourceUrl": "https://easternlighttrek.com/images/app/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "himalayan-recreation": {
+    "file": "/logos/himalayan-recreation.png",
+    "sourceUrl": "https://media.himalayanrecreation.com/themes/images/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "lhasso-adventure": {
+    "file": "/logos/lhasso-adventure.png",
+    "sourceUrl": "https://lhassoadventure.com/wp-content/uploads/2024/04/logo__lhaaso.png",
+    "kind": "icon-png",
+    "fetchedAt": "2026-12-25"
+  },
+  "mission-summit-treks": {
+    "file": "/logos/mission-summit-treks.webp",
+    "sourceUrl": "https://pub-0931b79e3b66402083573d0335bbded3.r2.dev/apple-icon.webp?v=2",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "mountain-hike-nepal": {
+    "file": "/logos/mountain-hike-nepal.png",
+    "sourceUrl": "https://mountain-hike.com/wp-content/uploads/2026/08/cropped-siteiconlogo-180x180.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "nature-excursion": {
+    "file": "/logos/nature-excursion.png",
+    "sourceUrl": "https://natureexcursion.com/themes/images/apple-touch-icon.png?v=2",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "nepal-gateway-trekking": {
+    "file": "/logos/nepal-gateway-trekking.png",
+    "sourceUrl": "https://nepalgatewaytrekking.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "nepal-hiking-adventure": {
+    "file": "/logos/nepal-hiking-adventure.png",
+    "sourceUrl": "https://nepalhikingadventure.com/wp-content/themes/hikingadventure/img/fav180.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "nepal-himalayas-trekking": {
+    "file": "/logos/nepal-himalayas-trekking.png",
+    "sourceUrl": "https://www.nepalhimalayastrekking.com/public/uploads/logo-light.png",
+    "kind": "img-logo",
+    "fetchedAt": "2026-12-25"
+  },
+  "peace-nepal-treks": {
+    "file": "/logos/peace-nepal-treks.png",
+    "sourceUrl": "https://www.peacenepaltreks.com/uploads/cropped-favicon-2-180x180.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "peaceful-nepal": {
+    "file": "/logos/peaceful-nepal.svg",
+    "sourceUrl": "https://peacefulnepal.com/logo.svg",
+    "kind": "img-logo",
+    "fetchedAt": "2026-12-25"
+  },
+  "rising-adventure": {
+    "file": "/logos/rising-adventure.png",
+    "sourceUrl": "https://risingadventure.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "shikhar-adventure": {
+    "file": "/logos/shikhar-adventure.png",
+    "sourceUrl": "https://shikharadventure.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "trek-nepal-himalayas": {
+    "file": "/logos/trek-nepal-himalayas.png",
+    "sourceUrl": "https://www.treknepalhimalayas.com/wp-content/uploads/2026/11/trek-nepal-himalayas-icon-1-300x300.png",
+    "kind": "icon-png",
+    "fetchedAt": "2026-12-25"
+  },
   "_failures": {
     "3-sisters-adventure-trekking": "all candidates failed (root-apple-touch-icon:ct=text/html)",
     "green-forest-treks": "all candidates failed (root-apple-touch-icon:404)",
@@ -398,6 +488,13 @@
     "nepal-trek-hub": "HTML fetch failed: fetch failed",
     "eco-trek-nepal": "removed: white-text PNG wordmark (logo-white.png) invisible on light background",
     "mountain-delights-treks": "removed: fetched third-party press badge (Holtab) instead of brand logo",
-    "nepal-high-trek": "removed: white-text SVG wordmark (logo-light.svg) invisible on light background"
+    "nepal-high-trek": "removed: white-text SVG wordmark (logo-light.svg) invisible on light background",
+    "base-camp-hike": "HTML fetch failed: fetch failed",
+    "trek-and-adventure-nepal": "HTML fetch failed: fetch failed",
+    "upper-path-treks": "all candidates failed (apple-touch-icon:unsupported/invalid image (image/vnd.microsoft.icon), root-apple-touch-icon:404)",
+    "geoex": "removed: off-white SVG wordmark (logo-white-1.svg, #F3F0E7) invisible on light background",
+    "nepal-mountain-trekkers": "removed: wide wordmark top-aligned inside 180x180 square with ~70% empty bottom whitespace",
+    "the-everest-holiday": "removed: faint pastel-blue mark with very low contrast on light background",
+    "the-nepal-trekking-company": "removed: wordmark cropped mid-word on both left and right edges"
   }
 }

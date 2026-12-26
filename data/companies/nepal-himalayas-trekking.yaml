@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:nepal-himalayas-trekking
+slug: nepal-himalayas-trekking
+brandName: Nepal Himalayas Trekking
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: 2012
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.nepalhimalayastrekking.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Nepal Himalayas Trekking is a Thamel, Kathmandu operator active since 2012 under lead guide Prakash Lamsal, specializing in Upper Mustang ($2,050–$2,090+ USD) and Kanchenjunga North & South Base Camp treks."
+strengths:
+  - "Discloses 2012 operating history and lead-guide leadership in Thamel, Kathmandu"
+  - "Covers both Upper Mustang and extended 20–22 day Kanchenjunga itineraries"
+limitations:
+  - "OCR and TAAN registration IDs pending direct public directory lookup"
+  - "Fixed USD benchmark tables for core matrix routes not confirmed"
+bestSuitedFor:
+  - "Trekkers comparing established Kathmandu specialists for Upper Mustang or Kanchenjunga"
+notIdealFor:
+  - "Travelers looking for instant fixed-price online checkout or luxury lodges"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+  - remote-expeditions
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.nepalhimalayastrekking.com

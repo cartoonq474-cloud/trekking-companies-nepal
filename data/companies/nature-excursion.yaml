@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:nature-excursion
+slug: nature-excursion
+brandName: Nature Excursion
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.natureexcursion.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Nature Excursion is a Thamel, Kathmandu trekking agency run by the Gurung brothers, specializing in Upper Mustang ($1,750+ USD), cultural ridge treks, and restricted-area Himalayan itineraries."
+strengths:
+  - "Discloses TAAN membership and focuses on small-group cultural and Upper Mustang treks"
+  - "Direct family-led Thamel operation with experience handling restricted-area permits"
+limitations:
+  - "TAAN and OCR registration IDs pending direct public directory lookup"
+  - "Full fixed USD rate tables across non-Mustang routes not verified for benchmark matrix"
+bestSuitedFor:
+  - "Trekkers seeking a small-group Kathmandu specialist for Upper Mustang and cultural routes"
+notIdealFor:
+  - "Travelers looking for instant published online USD checkout or luxury lodges"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+  - remote-expeditions
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-natureexc-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-natureexc-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-natureexc-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.natureexcursion.com

@@ -3368,3 +3368,356 @@
     customary_tips: excluded
   sourceId: src-etr-site
   verifiedAt: "2026-12-26"
+
+
+- isFictionalPrototype: false
+  id: tcn:pkg:breathe-abc-2027
+  companySlug: breathe-nepal-trekking
+  routeSlug: annapurna-base-camp
+  seasonYear: "2026-2027"
+  packageName: 8-Day Annapurna Base Camp Private Trek (Pokhara Direct)
+  advertisedPriceUsd: 560
+  pricingBasis: group_per_person
+  durationDays: 8
+  acclimatizationDays: 0
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Direct Pokhara departure ($560–$680 range); excludes Kathmandu–Pokhara transit and hotel nights."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: not_documented
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-breathe-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:upperpath-ac-2027
+  companySlug: upper-path-treks
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 12-Day Annapurna Circuit Trek (Starting Rate)
+  advertisedPriceUsd: 1490
+  pricingBasis: group_per_person
+  durationDays: 12
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Lakeside Pokhara operator; confirm exact meal, porter, and private jeep inclusions in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-upperpath-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:shikhar-ac-2027
+  companySlug: shikhar-adventure
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 12-Day Annapurna Circuit Trek (Pokhara Direct Starting Rate)
+  advertisedPriceUsd: 625
+  pricingBasis: group_per_person
+  durationDays: 12
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Low Pokhara-direct starting rate — confirm trail meals, porter support, and bus vs. jeep transfers."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: not_documented
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-shikhar-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:bchike-manaslu-2027
+  companySlug: base-camp-hike
+  routeSlug: manaslu-circuit
+  seasonYear: "2026-2027"
+  packageName: 14-Day Manaslu Circuit Trek (Starting Rate)
+  advertisedPriceUsd: 795
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Starting rate; confirm seasonal RAP permit fee tier, daily trail meals, porter support, and overland jeep/bus mode."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: not_documented
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-bchike-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nhadv-ac-2027
+  companySlug: nepal-hiking-adventure
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 14-Day Annapurna Circuit Trek (Starting Rate)
+  advertisedPriceUsd: 1060
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Verify seasonal promotional pricing vs. standard rate and transport mode in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nhadv-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nhadv-manaslu-2027
+  companySlug: nepal-hiking-adventure
+  routeSlug: manaslu-circuit
+  seasonYear: "2026-2027"
+  packageName: 17-Day Manaslu Circuit Trek (Extended Pacing)
+  advertisedPriceUsd: 1399
+  pricingBasis: group_per_person
+  durationDays: 17
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Extended 17-day schedule; verify seasonal RAP fee tier and jeep vs. bus overland transfers."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nhadv-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nhadv-langtang-2027
+  companySlug: nepal-hiking-adventure
+  routeSlug: langtang-valley
+  seasonYear: "2026-2027"
+  packageName: 12-Day Langtang Valley Trek (Extended Pacing)
+  advertisedPriceUsd: 1099
+  pricingBasis: group_per_person
+  durationDays: 12
+  acclimatizationDays: 0
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Verify seasonal promotional pricing vs. standard rate and Syabrubesi transport mode."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nhadv-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hrec-ac-2027
+  companySlug: himalayan-recreation
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 14-Day Annapurna Circuit Trek (Starting Rate)
+  advertisedPriceUsd: 699
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Starting rate; confirm daily trail meals, porter support, and overland jeep vs. bus mode."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: not_documented
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hrec-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hrec-manaslu-2027
+  companySlug: himalayan-recreation
+  routeSlug: manaslu-circuit
+  seasonYear: "2026-2027"
+  packageName: 12-Day Manaslu Circuit Trek (Starting Rate)
+  advertisedPriceUsd: 999
+  pricingBasis: group_per_person
+  durationDays: 12
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Tiered group pricing ($999–$1,399 USD); confirm single-applicant RAP filing and jeep vs. bus transfers."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hrec-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hrec-langtang-2027
+  companySlug: himalayan-recreation
+  routeSlug: langtang-valley
+  seasonYear: "2026-2027"
+  packageName: 8-Day Langtang Valley Trek (Group Rate)
+  advertisedPriceUsd: 599
+  pricingBasis: group_per_person
+  durationDays: 8
+  acclimatizationDays: 0
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Group tier ($599 for 6–10 pax up to $899 solo); confirm private jeep vs. public bus transport."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hrec-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:rising-manaslu-2027
+  companySlug: rising-adventure
+  routeSlug: manaslu-circuit
+  seasonYear: "2026-2027"
+  packageName: 14-Day Manaslu Circuit Trek (Group Rate)
+  advertisedPriceUsd: 1100
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Promotional/group rate ($1,050–$1,450+ range); confirm seasonal RAP fee tier and jeep vs. bus transfers."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-rising-site
+  verifiedAt: "2026-12-26"

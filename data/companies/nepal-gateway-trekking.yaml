@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:nepal-gateway-trekking
+slug: nepal-gateway-trekking
+brandName: Nepal Gateway Trekking
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.nepalgatewaytrekking.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: false
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 58
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Nepal Gateway Trekking is a Kathmandu-based operator specializing in remote restricted-area treks including Kanchenjunga Base Camp ($2,140–$3,500 USD), Upper Mustang, and Manaslu Circuit."
+strengths:
+  - "Publishes detailed Kanchenjunga flight, permit, and logistics guidance for far-eastern Nepal"
+  - "Covers remote restricted regions alongside classic Himalayan corridors"
+limitations:
+  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
+  - "Fixed USD package pricing for benchmark matrix routes not confirmed"
+bestSuitedFor:
+  - "Experienced trekkers planning Kanchenjunga or Upper Mustang remote-area trips"
+notIdealFor:
+  - "First-time trekkers wanting instant published online USD rate comparisons"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - remote-expeditions
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ngateway-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ngateway-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-ngateway-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.nepalgatewaytrekking.com

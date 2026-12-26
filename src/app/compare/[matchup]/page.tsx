@@ -9,6 +9,7 @@ import {
   COMPARISON_GROUPS,
   COMPARISON_ROWS,
   getLowestPricedSlug,
+  pickMatchupDisplayRoute,
   toComparisonItem,
   type ComparisonItem,
   type ComparisonRowSpec,
@@ -133,7 +134,7 @@ export default async function EditorialMatchupPage({
   const itemA = toComparisonItem(compA);
   const itemB = toComparisonItem(compB);
   const lowestSlug = getLowestPricedSlug([itemA, itemB]);
-  const maxBarUsd = Math.max(itemA.allInEbcUsd ?? 0, itemB.allInEbcUsd ?? 0, 1);
+  const displayRoute = pickMatchupDisplayRoute(compA, compB);
   const companyMap = new Map(dataset.companies.map((c) => [c.slug, c]));
   const otherMatchups = CURATED_MATCHUPS.filter((m) => m.slug !== matchup.slug);
 
@@ -212,19 +213,19 @@ export default async function EditorialMatchupPage({
           className="-mt-12 relative z-10 grid grid-cols-1 md:grid-cols-2 gap-4"
         >
           {[
-            { comp: compA, item: itemA },
-            { comp: compB, item: itemB },
-          ].map(({ comp, item }) => {
-            const isLowest = lowestSlug === item.slug;
-            const hasPrice =
-              item.advertisedEbcUsd !== null &&
-              item.addedEbcUsd !== null &&
-              item.allInEbcUsd !== null;
+            { comp: compA, item: itemA, pkg: displayRoute.pkgA },
+            { comp: compB, item: itemB, pkg: displayRoute.pkgB },
+          ].map(({ comp, item, pkg }) => {
+            const isLowest = displayRoute.lowestSlug === comp.slug;
+            const hasPrice = pkg !== null;
+            const advertisedUsd = pkg ? pkg.normalization.advertisedPriceUsd : 0;
+            const allInUsd = pkg ? pkg.normalization.normalizedAllInUsd : 0;
+            const addedUsd = hasPrice ? Math.max(0, allInUsd - advertisedUsd) : 0;
             const basePct = hasPrice
-              ? Math.max(8, Math.round((item.advertisedEbcUsd! / maxBarUsd) * 100))
+              ? Math.max(8, Math.round((advertisedUsd / displayRoute.maxBarUsd) * 100))
               : 0;
             const addedPct = hasPrice
-              ? Math.round((item.addedEbcUsd! / maxBarUsd) * 100)
+              ? Math.round((addedUsd / displayRoute.maxBarUsd) * 100)
               : 0;
 
             return (
@@ -266,43 +267,43 @@ export default async function EditorialMatchupPage({
                     </span>
                   </div>
 
-                  {/* Stacked EBC Price Bar or honest quote-only box */}
+                  {/* Stacked Route Price Bar or honest quote-only box */}
                   {hasPrice ? (
                     <div className="bg-[#FAF8F5] border border-stone-200/80 rounded-xl p-4 space-y-2.5">
                       <div className="flex items-baseline justify-between gap-2">
                         <span className="text-xs font-medium text-stone-600">
-                          Estimated all-in EBC
+                          Estimated all-in {displayRoute.routeShortLabel}
                         </span>
                         <span
                           className={`font-heading font-bold text-xl tabular-nums ${
                             isLowest ? "text-[#0D6E6E]" : "text-[#0C1E2E]"
                           }`}
                         >
-                          ~{formatUsd(item.allInEbcUsd!)}
+                          ~{formatUsd(allInUsd)}
                         </span>
                       </div>
                       <div className="w-full h-3 rounded-full bg-stone-200/80 overflow-hidden flex">
                         <div
                           className="h-full bg-[#0C1E2E]"
                           style={{ width: `${basePct}%` }}
-                          title={`Advertised base: ${formatUsd(item.advertisedEbcUsd!)}`}
+                          title={`Advertised base: ${formatUsd(advertisedUsd)}`}
                         />
                         {addedPct > 0 && (
                           <div
                             className="h-full bg-[#C85A32]"
                             style={{ width: `${addedPct}%` }}
-                            title={`Typical added costs: +${formatUsd(item.addedEbcUsd!)}`}
+                            title={`Typical added costs: +${formatUsd(addedUsd)}`}
                           />
                         )}
                       </div>
                       <div className="flex flex-wrap items-center justify-between gap-2 text-xs tabular-nums">
                         <span className="inline-flex items-center gap-1.5 text-stone-700">
                           <span className="w-2.5 h-2.5 rounded-sm bg-[#0C1E2E]" aria-hidden="true" />
-                          Advertised {formatUsd(item.advertisedEbcUsd!)}
+                          Advertised {formatUsd(advertisedUsd)}
                         </span>
                         <span className="inline-flex items-center gap-1.5 text-[#9A3D1D] font-medium">
                           <span className="w-2.5 h-2.5 rounded-sm bg-[#C85A32]" aria-hidden="true" />
-                          +{formatUsd(item.addedEbcUsd!)} typical extras
+                          +{formatUsd(addedUsd)} typical extras
                         </span>
                       </div>
                     </div>
@@ -312,8 +313,8 @@ export default async function EditorialMatchupPage({
                         Prices on request
                       </div>
                       <p className="text-xs text-stone-600 leading-relaxed">
-                        Custom quote-only pricing. No fixed Everest Base Camp USD rate is published
-                        online.
+                        Custom quote-only pricing. No fixed {displayRoute.routeName} USD rate is
+                        published online.
                       </p>
                     </div>
                   )}

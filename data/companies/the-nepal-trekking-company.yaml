@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:the-nepal-trekking-company
+slug: the-nepal-trekking-company
+brandName: The Nepal Trekking Company
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.thenepaltrekkingcompany.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: false
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 58
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "The Nepal Trekking Company is a Kathmandu-headquartered operator specializing in cultural heritage routes across Upper Mustang (former Kingdom of Lo), Manaslu Circuit, and classic Nepal treks."
+strengths:
+  - "Focused expertise on Upper Mustang and restricted-area heritage itineraries"
+  - "Direct Kathmandu agency offering private custom departures"
+limitations:
+  - "Custom quote-only pricing without fixed online USD benchmark tables"
+  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
+bestSuitedFor:
+  - "Travelers arranging private Upper Mustang or Manaslu cultural treks directly in Nepal"
+notIdealFor:
+  - "Budget group-join trekkers comparing fixed low-cost online USD rate cards"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - remote-expeditions
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-tntc-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-tntc-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-tntc-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.thenepaltrekkingcompany.com

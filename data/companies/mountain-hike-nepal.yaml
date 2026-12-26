@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:mountain-hike-nepal
+slug: mountain-hike-nepal
+brandName: Mountain Hike Nepal
+legalName: null
+aliasNames:
+  - Mountain Hike
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside, Pokhara, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.mountain-hike.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 58
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Mountain Hike Nepal is a Lakeside, Pokhara trekking operator organizing Annapurna Base Camp, Annapurna Circuit, and multi-region Nepal treks on custom quote-only pricing."
+strengths:
+  - "Direct Lakeside Pokhara base covering all five benchmark Nepal trekking corridors"
+  - "Flexible private and small-group Annapurna departures straight from Pokhara"
+limitations:
+  - "Custom quote-only pricing without fixed online USD benchmark cards"
+  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
+bestSuitedFor:
+  - "Trekkers in Pokhara requesting direct local quotes for classic Annapurna routes"
+notIdealFor:
+  - "Travelers looking for published online rate comparisons or overseas financial bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-mtnhike-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-mtnhike-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mtnhike-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.mountain-hike.com

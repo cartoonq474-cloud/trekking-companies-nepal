@@ -1,0 +1,71 @@
+isFictionalPrototype: false
+id: tcn:org:lhasso-adventure
+slug: lhasso-adventure
+brandName: Lhasso Adventure
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside, Pokhara, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.lhassoadventure.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 58
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Lhasso Adventure is a Lakeside, Pokhara operator focusing on Annapurna Base Camp, Annapurna Circuit, and Manaslu Circuit itineraries departing out of Pokhara with custom quote-driven pricing."
+strengths:
+  - "Direct Pokhara Lakeside operational base serving Annapurna region treks"
+  - "Offers tailored private and small-group quotes with ACAP permit handling"
+limitations:
+  - "Custom quote-only pricing with no fixed online USD package matrix"
+  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
+bestSuitedFor:
+  - "Trekkers looking to compare multiple Lakeside Pokhara quotes for Annapurna itineraries"
+notIdealFor:
+  - "Travelers seeking luxury lodge tiers or overseas ATOL protection"
+routeSlugs:
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-lhasso-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-lhasso-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-lhasso-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.lhassoadventure.com

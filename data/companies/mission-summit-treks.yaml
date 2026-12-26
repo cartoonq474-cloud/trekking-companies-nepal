@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:mission-summit-treks
+slug: mission-summit-treks
+brandName: Mission Summit Treks
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.missionsummittreks.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 58
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Mission Summit Treks is a Kathmandu-based trekking agency covering Manaslu Circuit, combined Manaslu–Tsum Valley itineraries, and high-altitude Himalayan routes on custom quote-only pricing."
+strengths:
+  - "Handles combined Manaslu and Tsum Valley restricted-area logistics directly from Kathmandu"
+  - "Covers all five benchmark Nepal trekking corridors"
+limitations:
+  - "Custom quote-only pricing without fixed online USD benchmark cards"
+  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
+bestSuitedFor:
+  - "Trekkers requesting customized Manaslu and high-altitude Nepal quotes"
+notIdealFor:
+  - "Travelers comparing fixed online USD rate tables or luxury lodges"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+  - remote-expeditions
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-msummit-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-msummit-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-msummit-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.missionsummittreks.com

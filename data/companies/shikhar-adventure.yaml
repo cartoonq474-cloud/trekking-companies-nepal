@@ -1,0 +1,72 @@
+isFictionalPrototype: false
+id: tcn:org:shikhar-adventure
+slug: shikhar-adventure
+brandName: Shikhar Adventure
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside, Pokhara, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.shikharadventure.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Shikhar Adventure is a Lakeside, Pokhara operator publishing low starting USD pricing for Annapurna Circuit departures out of Pokhara ($625+ USD for 12 days) alongside Annapurna Base Camp, Manaslu, and Langtang trips."
+strengths:
+  - "Publishes accessible starting USD pricing for Annapurna Circuit departing from Pokhara"
+  - "Lakeside base cuts inter-city Kathmandu transit overhead on Annapurna treks"
+limitations:
+  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
+  - "Lower starting price leaves daily trail meals and porter support to be confirmed in writing"
+bestSuitedFor:
+  - "Budget trekkers comparing Pokhara-direct Annapurna Circuit starting rates"
+notIdealFor:
+  - "Travelers seeking all-inclusive luxury lodges or overseas consumer financial protection"
+routeSlugs:
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-shikhar-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-shikhar-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-shikhar-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.shikharadventure.com

@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:upper-path-treks
+slug: upper-path-treks
+brandName: Upper Path Treks
+legalName: null
+aliasNames:
+  - Upper Path Treks And Tours
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside, Pokhara, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://upperpathtreks.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Upper Path Treks is a locally owned Lakeside, Pokhara operator offering Annapurna Base Camp, Annapurna Circuit ($1,490+ USD for 12 days), Manaslu Circuit, and Everest Base Camp treks."
+strengths:
+  - "Direct Lakeside Pokhara base coordinating regional Annapurna and Himalayan departures"
+  - "Publishes starting USD pricing for its 12-day Annapurna Circuit package"
+limitations:
+  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
+  - "Verify exact trail meals, porter ratio, and Kathmandu–Pokhara transport mode before deposit"
+bestSuitedFor:
+  - "Trekkers starting in Pokhara who want a mid-range local Annapurna Circuit operator"
+notIdealFor:
+  - "Budget backpackers seeking sub-$800 Annapurna Circuit starting rates"
+routeSlugs:
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - everest-base-camp
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-upperpath-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-upperpath-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-upperpath-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://upperpathtreks.com

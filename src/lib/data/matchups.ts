@@ -618,6 +618,206 @@ export const CURATED_MATCHUPS: EditorialMatchup[] = [
     ],
     updatedAt: "2026-12-26",
   },
+  {
+    slug: "breathe-nepal-trekking-vs-trip-pokhara",
+    slugA: "breathe-nepal-trekking",
+    slugB: "trip-pokhara",
+    title: "Breathe Nepal Trekking vs. Trip Pokhara",
+    subtitle: "Two Lakeside, Pokhara direct operators compared head-to-head on Annapurna Base Camp value.",
+    metaDescription:
+      "Compare Breathe Nepal Trekking vs. Trip Pokhara: both based in Lakeside, Pokhara — 8-day meal-inclusive ABC ($560) vs. 12-day tiered group pricing ($780).",
+    verdictSummary:
+      "Both Breathe Nepal Trekking and Trip Pokhara operate directly from Lakeside, Pokhara, cutting Kathmandu-to-Pokhara transit overhead on Annapurna Base Camp treks. Breathe Nepal Trekking publishes a shorter 8-day private ABC rate ($560 USD) with trail meals bundled, while Trip Pokhara publishes a longer 12-day itinerary with clear 5-tier group pricing ($645–$1,100 USD, $780 for 3–5 pax).",
+    keyDifferences: [
+      "Duration and pacing: Breathe Nepal Trekking runs an 8-day Pokhara-direct ABC schedule ($560); Trip Pokhara lists a 12-day itinerary ($780 at the 3–5 pax tier).",
+      "Meal bundling: Breathe Nepal Trekking explicitly discloses three daily trail meals included in its reviewed ABC package; confirm Trip Pokhara's meal line item in writing.",
+      "Pricing transparency: Trip Pokhara publishes solo through 10+ group-size pricing tiers upfront; Breathe Nepal quotes $65–$85 per day across standard multi-day treks.",
+      "Both are pending direct TAAN Pokhara and OCR directory verification — confirm live credentials before paying a deposit.",
+    ],
+    chooseAIf: [
+      "You want an efficient 8-day private Annapurna Base Camp trek straight from Hallan Chowk, Lakeside.",
+      "You prefer trail meals bundled upfront in a lower $560 starting rate.",
+      "You are comparing Mardi Himal or short foothill treks alongside ABC.",
+    ],
+    chooseBIf: [
+      "You prefer a longer 12-day Annapurna Base Camp schedule.",
+      "You want published 5-tier group-size pricing across both ABC and Annapurna Circuit.",
+      "You are traveling in a group of 6–10+ looking for volume discounts ($645–$680).",
+    ],
+    faqs: [
+      {
+        question: "Why are both operators cheaper on Annapurna Base Camp than many Kathmandu agencies?",
+        answer:
+          "Starting and finishing directly in Lakeside, Pokhara removes Kathmandu hotel nights and inter-city flights or tourist buses from the base rate.",
+      },
+      {
+        question: "Do both require a licensed guide on Annapurna Base Camp?",
+        answer:
+          "Yes. Nepal enforces mandatory licensed-guide rules inside the Annapurna Conservation Area (ACAP).",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "geoex-vs-wilderness-travel",
+    slugA: "geoex",
+    slugB: "wilderness-travel",
+    title: "GeoEx vs. Wilderness Travel",
+    subtitle: "Comparing two pioneering California-based luxury Himalayan tour operators side by side.",
+    metaDescription:
+      "GeoEx vs. Wilderness Travel for Nepal trekking: compare San Francisco (1982) vs. Berkeley (1978) heritage, Upper Mustang focus, and luxury lodge positioning.",
+    verdictSummary:
+      "Both GeoEx (San Francisco, est. 1982) and Wilderness Travel (Berkeley, est. 1978) are long-running US luxury adventure operators coordinating small-group Nepal journeys through local partners. Wilderness Travel focuses heavily on curated Everest and Annapurna luxury lodge trips, while GeoEx built its reputation pioneering remote restricted-area Himalayan access including Upper Mustang and Dolpo.",
+    keyDifferences: [
+      "Origins: Wilderness Travel launched in Berkeley in 1978; GeoEx (formerly InnerAsia) launched in San Francisco in 1982.",
+      "Route focus: GeoEx emphasizes remote restricted regions (Upper Mustang, Dolpo) alongside Everest; Wilderness Travel focuses on classic Everest and Annapurna high-comfort itineraries.",
+      "Both use quote-driven international luxury pricing outside fixed direct-Kathmandu USD tables.",
+      "Always ask which licensed Nepali ground operator manages permits and employs your trail crew on the ground.",
+    ],
+    chooseAIf: [
+      "Upper Mustang, Dolpo, or remote cultural access is a central goal of your trip.",
+      "You want four decades of San Francisco-based concierge trip planning in restricted regions.",
+      "You prefer small-group luxury Himalayan expeditions.",
+    ],
+    chooseBIf: [
+      "You want classic Everest or Annapurna high-comfort lodge-supported small-group treks.",
+      "You value a US operator founded in 1978 with broad seven-continent repeat-traveler recognition.",
+      "You are comparing multiple luxury US adventure departures side by side.",
+    ],
+    faqs: [
+      {
+        question: "Do GeoEx and Wilderness Travel publish direct local EBC prices?",
+        answer:
+          "No. Both quote seasonal luxury small-group departures including US operations, curated lodges, and concierge logistics.",
+      },
+      {
+        question: "Are either required to hold TAAN membership in Nepal?",
+        answer:
+          "No. TAAN covers Nepali-registered trekking companies. Both overseas operators partner with local licensed Nepali agencies to file permits.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "himalayan-recreation-vs-nepal-hiking-adventure",
+    slugA: "himalayan-recreation",
+    slugB: "nepal-hiking-adventure",
+    title: "Himalayan Recreation vs. Nepal Hiking Adventure",
+    subtitle: "Two multi-route Kathmandu operators compared across Annapurna Circuit, Manaslu, and Langtang.",
+    metaDescription:
+      "Compare Himalayan Recreation vs. Nepal Hiking Adventure across published Annapurna Circuit, Manaslu Circuit, and Langtang Valley USD rates and pacing.",
+    verdictSummary:
+      "Both operators publish upfront USD pricing across Annapurna Circuit, Manaslu Circuit, and Langtang Valley out of Kathmandu. Himalayan Recreation delivers leaner, shorter starting prices ($699 AC, $999 12-day Manaslu, $599 8-day Langtang), while Nepal Hiking Adventure runs noticeably longer, slower itineraries ($1,060 AC, $1,399 17-day Manaslu, $1,099 12-day Langtang) alongside remote Kanchenjunga options.",
+    keyDifferences: [
+      "Pacing and duration: Nepal Hiking Adventure schedules extra days on Manaslu (17 vs. 12 days) and Langtang (12 vs. 8 days); Himalayan Recreation focuses on tighter, lower-cost itineraries.",
+      "Headline pricing: Himalayan Recreation starts $361 lower on AC, $400 lower on Manaslu, and $500 lower on Langtang.",
+      "Remote coverage: Nepal Hiking Adventure also covers Kanchenjunga treks in far-eastern Nepal.",
+      "Confirm daily trail meal bundling, porter ratios, and OCR/TAAN registration IDs directly before sending a deposit.",
+    ],
+    chooseAIf: [
+      "You want tighter schedules and lower published USD starting rates across AC, Manaslu, and Langtang.",
+      "You prefer clear solo-to-group tiered pricing tables.",
+      "You are comparing budget-friendly direct Kathmandu operators.",
+    ],
+    chooseBIf: [
+      "You prefer longer, unhurried itineraries (17-day Manaslu or 12-day Langtang).",
+      "You want the option to discuss remote routes such as Kanchenjunga with the same agency.",
+      "You plan to confirm promotional discounts against full standard quotes.",
+    ],
+    faqs: [
+      {
+        question: "Why is Nepal Hiking Adventure priced higher on Manaslu and Langtang?",
+        answer:
+          "Its reviewed packages are 4 to 5 days longer than Himalayan Recreation's concise departures, adding extra lodge nights, meals, and guide/porter days.",
+      },
+      {
+        question: "Do both include mandatory guide service on Manaslu Circuit?",
+        answer:
+          "Yes. Nepal requires a government-licensed guide and agency-filed Restricted Area Permit on Manaslu Circuit.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "nature-excursion-vs-nepal-himalayas-trekking",
+    slugA: "nature-excursion",
+    slugB: "nepal-himalayas-trekking",
+    title: "Nature Excursion vs. Nepal Himalayas Trekking",
+    subtitle: "Two Thamel, Kathmandu Upper Mustang specialists compared on positioning and remote logistics.",
+    metaDescription:
+      "Compare Nature Excursion vs. Nepal Himalayas Trekking in Thamel, Kathmandu: Upper Mustang permit handling, family/guide leadership, and custom quoting.",
+    verdictSummary:
+      "Both Nature Excursion and Nepal Himalayas Trekking operate out of Thamel, Kathmandu and specialize in restricted-area Upper Mustang itineraries (quote-driven, typical market starts around $1,750 vs. $2,050+ USD depending on flights vs. jeeps). Nature Excursion discloses TAAN membership and focuses on small-group cultural routes, while Nepal Himalayas Trekking highlights a 2012 operating history extending into Kanchenjunga.",
+    keyDifferences: [
+      "Leadership & disclosures: Nature Excursion is led by the Gurung brothers and discloses TAAN membership; Nepal Himalayas Trekking is led by Prakash Lamsal and discloses founding in 2012.",
+      "Upper Mustang pricing factor: On both, the mandatory $50/day Restricted Area Permit ($500 for 10 days) makes up a major slice of any quote.",
+      "Remote reach: Nepal Himalayas Trekking also highlights extended 20–22 day Kanchenjunga North & South Base Camp treks.",
+      "Request itemized Jomsom flights vs. overland jeep legs and exact ACAP/RAP fee breakdowns before booking.",
+    ],
+    chooseAIf: [
+      "You prioritize a TAAN-disclosed small-group operator specializing in Upper Mustang and cultural ridge treks.",
+      "You want direct family-run Thamel communication.",
+      "You plan to compare written flight vs. jeep options on Mustang.",
+    ],
+    chooseBIf: [
+      "You want a Thamel agency with a disclosed 2012 history covering both Upper Mustang and Kanchenjunga.",
+      "You prefer working directly with a lead-guide-managed local team.",
+      "You want quote comparisons for longer 20+ day eastern Nepal treks.",
+    ],
+    faqs: [
+      {
+        question: "Why do Upper Mustang treks cost more than Annapurna or Langtang?",
+        answer:
+          "Nepal classifies Upper Mustang as a restricted region with a government permit fee of $50 USD per person per day ($500 for the first 10 days), on top of ACAP fees and Jomsom flight or jeep logistics.",
+      },
+      {
+        question: "Why don't fixed USD benchmark bars appear at the top of this comparison?",
+        answer:
+          "Neither operator publishes standardized fixed USD rate cards across our five core benchmark routes, so we display honest quote-on-request pricing instead of inventing placeholder figures.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "shikhar-adventure-vs-upper-path-treks",
+    slugA: "shikhar-adventure",
+    slugB: "upper-path-treks",
+    title: "Shikhar Adventure vs. Upper Path Treks",
+    subtitle: "Comparing two Lakeside, Pokhara operators head-to-head on 12-day Annapurna Circuit pricing.",
+    metaDescription:
+      "Shikhar Adventure vs. Upper Path Treks: compare two Lakeside, Pokhara direct operators on 12-day Annapurna Circuit USD rates ($625 vs. $1,490).",
+    verdictSummary:
+      "Both Shikhar Adventure and Upper Path Treks run out of Lakeside, Pokhara with 12-day Annapurna Circuit listings. Their headline prices diverge sharply ($625 vs. $1,490 USD), making written inclusion verification essential before booking — budget starting rates often exclude daily trail meals, porters, or private jeep transfers.",
+    keyDifferences: [
+      "Headline gap: Shikhar Adventure posts a $625 starting rate vs. Upper Path Treks' $1,490 (a $865 gap on the same 12-day route length).",
+      "Inclusion verification: Confirm daily trail meals, porter support, Kathmandu–Pokhara transfers, and private jeep vs. public bus legs line by line.",
+      "Both are direct Lakeside, Pokhara operators; confirm active TAAN Pokhara and OCR registrations before paying a deposit.",
+      "Compare the estimated all-in total rather than headline USD alone to avoid unexpected trail expenses.",
+    ],
+    chooseAIf: [
+      "You are budgeting tightly and willing to confirm whether meals, porters, and jeeps cost extra.",
+      "You want direct Pokhara starting pricing for Annapurna Circuit and Langtang trips.",
+      "You plan to itemize every excluded trail expense beforehand.",
+    ],
+    chooseBIf: [
+      "You are evaluating a mid-range Pokhara-based Annapurna Circuit package with broader service scope.",
+      "You want to request a detailed breakdown comparing included hotels, private transfers, and guide support.",
+      "You also want an agency covering Everest Base Camp alongside Annapurna.",
+    ],
+    faqs: [
+      {
+        question: "Why is there an $865 gap between two 12-day Annapurna Circuit quotes in Pokhara?",
+        answer:
+          "Lower starting prices frequently exclude daily trail meals, porter support, city hotel nights, or private jeep transport. Check the estimated all-in bar above and request written inclusions from both operators.",
+      },
+      {
+        question: "Can both operators handle ACAP permits in Pokhara?",
+        answer:
+          "Yes. Registered Nepal trekking agencies arrange the Annapurna Conservation Area Permit (ACAP) and licensed guide through Kathmandu or Pokhara.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
 ];
 
 export function getMatchupBySlug(slug: string): EditorialMatchup | undefined {

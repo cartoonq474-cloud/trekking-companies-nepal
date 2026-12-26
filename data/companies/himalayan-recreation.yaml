@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:himalayan-recreation
+slug: himalayan-recreation
+brandName: Himalayan Recreation
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.himalayanrecreation.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Himalayan Recreation is a Kathmandu-based operator publishing tiered group USD pricing across Annapurna Circuit ($699+), Manaslu Circuit ($999–$1,399), and Langtang Valley ($599–$899)."
+strengths:
+  - "Publishes clear solo-to-group pricing tiers across Manaslu Circuit and Langtang Valley"
+  - "Direct Kathmandu booking across all five major Himalayan routes"
+limitations:
+  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
+  - "Verify exact trail meals, porter ratio, and bus vs. private jeep inclusions in writing"
+bestSuitedFor:
+  - "Value-conscious trekkers comparing tiered group rates across Annapurna, Manaslu, and Langtang"
+notIdealFor:
+  - "Luxury lodge travelers or buyers requiring overseas consumer bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-hrec-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-hrec-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-hrec-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.himalayanrecreation.com

@@ -1,6 +1,6 @@
 import type { InclusionStatus } from "@/lib/validation/schemas";
 import { formatUsd } from "@/lib/utils";
-import type { EnrichedCompany } from "./repository";
+import type { EnrichedCompany, EnrichedPackage } from "./repository";
 import {
   formatCountryName,
   formatFemaleGuideSummary,
@@ -393,4 +393,102 @@ export function getLowestPricedSlug(items: ComparisonItem[]): string | null {
 
   const tied = priced.filter((item) => item.allInEbcUsd === minUsd);
   return tied.length === 1 ? tied[0].slug : null;
+}
+
+export interface MatchupDisplayRoute {
+  routeSlug: string;
+  routeName: string;
+  routeShortLabel: string;
+  pkgA: EnrichedPackage | null;
+  pkgB: EnrichedPackage | null;
+  lowestSlug: string | null;
+  maxBarUsd: number;
+}
+
+const MATCHUP_ROUTE_META: Record<string, { routeName: string; routeShortLabel: string }> = {
+  "everest-base-camp": { routeName: "Everest Base Camp", routeShortLabel: "EBC" },
+  "annapurna-circuit": { routeName: "Annapurna Circuit", routeShortLabel: "Annapurna Circuit" },
+  "annapurna-base-camp": {
+    routeName: "Annapurna Base Camp",
+    routeShortLabel: "Annapurna Base Camp",
+  },
+  "manaslu-circuit": { routeName: "Manaslu Circuit", routeShortLabel: "Manaslu Circuit" },
+  "langtang-valley": { routeName: "Langtang Valley", routeShortLabel: "Langtang Valley" },
+};
+
+const NON_EBC_PRIORITY = [
+  "annapurna-circuit",
+  "annapurna-base-camp",
+  "manaslu-circuit",
+  "langtang-valley",
+];
+
+/**
+ * Picks the most useful benchmark route to showcase in matchup snapshot cards:
+ * 1. Shared Everest Base Camp packages
+ * 2. First shared non-EBC route (AC -> ABC -> Manaslu -> Langtang)
+ * 3. Either operator's EBC package
+ * 4. First non-EBC route where either operator publishes a package
+ * 5. Fallback EBC empty state (both quote-only)
+ */
+export function pickMatchupDisplayRoute(
+  compA: EnrichedCompany,
+  compB: EnrichedCompany
+): MatchupDisplayRoute {
+  const findPkg = (comp: EnrichedCompany, slug: string): EnrichedPackage | null =>
+    comp.packages.find((p) => p.routeSlug === slug) ?? null;
+
+  const buildResult = (
+    slug: string,
+    pkgA: EnrichedPackage | null,
+    pkgB: EnrichedPackage | null
+  ): MatchupDisplayRoute => {
+    const meta = MATCHUP_ROUTE_META[slug] ?? { routeName: slug, routeShortLabel: slug };
+    let lowestSlug: string | null = null;
+    if (pkgA && pkgB) {
+      const aUsd = pkgA.normalization.normalizedAllInUsd;
+      const bUsd = pkgB.normalization.normalizedAllInUsd;
+      if (aUsd < bUsd) lowestSlug = compA.slug;
+      else if (bUsd < aUsd) lowestSlug = compB.slug;
+    }
+    const maxBarUsd = Math.max(
+      pkgA?.normalization.normalizedAllInUsd ?? 0,
+      pkgB?.normalization.normalizedAllInUsd ?? 0,
+      1
+    );
+    return {
+      routeSlug: slug,
+      routeName: meta.routeName,
+      routeShortLabel: meta.routeShortLabel,
+      pkgA,
+      pkgB,
+      lowestSlug,
+      maxBarUsd,
+    };
+  };
+
+  // 1. Both have EBC
+  const ebcA = findPkg(compA, "everest-base-camp");
+  const ebcB = findPkg(compB, "everest-base-camp");
+  if (ebcA && ebcB) return buildResult("everest-base-camp", ebcA, ebcB);
+
+  // 2. Shared non-EBC route
+  for (const slug of NON_EBC_PRIORITY) {
+    const pkgA = findPkg(compA, slug);
+    const pkgB = findPkg(compB, slug);
+    if (pkgA && pkgB) return buildResult(slug, pkgA, pkgB);
+  }
+
+  // 3. Either has EBC
+  if (ebcA || ebcB) return buildResult("everest-base-camp", ebcA, ebcB);
+
+  // 4. First non-EBC route where either has a package
+  for (const slug of NON_EBC_PRIORITY) {
+    const pkgA = findPkg(compA, slug);
+    const pkgB = findPkg(compB, slug);
+    if (pkgA || pkgB) return buildResult(slug, pkgA, pkgB);
+  }
+
+  // 5. Neither publishes any benchmark package
+  return buildResult("everest-base-camp", null, null);
 }

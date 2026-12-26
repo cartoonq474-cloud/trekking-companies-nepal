@@ -685,3 +685,179 @@
   archiveSnapshotPath: null
   capturedAt: "2026-12-26"
   notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-breathe-site
+  sourceType: company_website
+  title: "Breathe Nepal Trekking — Official Website & Pokhara Trek Listings"
+  sourceUrl: https://www.breathenepaltrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-upperpath-site
+  sourceType: company_website
+  title: "Upper Path Treks — Official Website & Annapurna Listings"
+  sourceUrl: https://upperpathtreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-easternlight-site
+  sourceType: company_website
+  title: "Eastern Light Trek — Official Website & Pokhara Profile"
+  sourceUrl: https://easternlighttrek.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-peaceful-site
+  sourceType: company_website
+  title: "Peaceful Nepal — Official Website & Pokhara Trekking Profile"
+  sourceUrl: https://www.peacefulnepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-lhasso-site
+  sourceType: company_website
+  title: "Lhasso Adventure — Official Website & Pokhara Trekking Profile"
+  sourceUrl: https://www.lhassoadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-mtnhike-site
+  sourceType: company_website
+  title: "Mountain Hike Nepal — Official Website & Pokhara Trekking Profile"
+  sourceUrl: https://www.mountain-hike.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-shikhar-site
+  sourceType: company_website
+  title: "Shikhar Adventure — Official Website & Annapurna Listings"
+  sourceUrl: https://www.shikharadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-bchike-site
+  sourceType: company_website
+  title: "Base Camp Hike — Official Website & Mustang/Manaslu Pricing"
+  sourceUrl: https://www.basecamphike.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-natureexc-site
+  sourceType: company_website
+  title: "Nature Excursion — Official Website & Upper Mustang Profile"
+  sourceUrl: https://www.natureexcursion.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-tntc-site
+  sourceType: company_website
+  title: "The Nepal Trekking Company — Official Website & Restricted Routes"
+  sourceUrl: https://www.thenepaltrekkingcompany.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-nmt-site
+  sourceType: company_website
+  title: "Nepal Mountain Trekkers — Official Website & Mustang Profile"
+  sourceUrl: https://www.nepalmountaintrekkers.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-ngateway-site
+  sourceType: company_website
+  title: "Nepal Gateway Trekking — Official Website & Kanchenjunga Listings"
+  sourceUrl: https://www.nepalgatewaytrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-peacenepal-site
+  sourceType: company_website
+  title: "Peace Nepal Treks — Official Website & Kanchenjunga Listings"
+  sourceUrl: https://www.peacenepaltreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-nht-site
+  sourceType: company_website
+  title: "Nepal Himalayas Trekking — Official Website & Mustang/Kanchenjunga Profile"
+  sourceUrl: https://www.nepalhimalayastrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-tnh-site
+  sourceType: company_website
+  title: "Trek Nepal Himalayas — Official Website & Kanchenjunga Profile"
+  sourceUrl: https://www.treknepalhimalayas.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-nhadv-site
+  sourceType: company_website
+  title: "Nepal Hiking Adventure — Official Website & Multi-Route Pricing"
+  sourceUrl: https://www.nepalhikingadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-tan-site
+  sourceType: company_website
+  title: "Trek and Adventure Nepal — Official Website & Kanchenjunga Profile"
+  sourceUrl: https://www.trekandadventurenepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-hrec-site
+  sourceType: company_website
+  title: "Himalayan Recreation — Official Website & Multi-Route Pricing"
+  sourceUrl: https://www.himalayanrecreation.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-rising-site
+  sourceType: company_website
+  title: "Rising Adventure — Official Website & Manaslu Pricing"
+  sourceUrl: https://www.risingadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-evhol-site
+  sourceType: company_website
+  title: "The Everest Holiday — Official Website & Kanchenjunga Profile"
+  sourceUrl: https://www.theeverestholiday.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-msummit-site
+  sourceType: company_website
+  title: "Mission Summit Treks — Official Website & Manaslu Profile"
+  sourceUrl: https://www.missionsummittreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-geoex-site
+  sourceType: company_website
+  title: "GeoEx — Official Website & Himalayan Expeditions"
+  sourceUrl: https://www.geoex.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."

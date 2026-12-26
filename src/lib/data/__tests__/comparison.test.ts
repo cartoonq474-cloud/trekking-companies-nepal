@@ -4,6 +4,7 @@ import {
   COMPARISON_GROUPS,
   COMPARISON_ROWS,
   getLowestPricedSlug,
+  pickMatchupDisplayRoute,
   toComparisonItem,
 } from "../comparison";
 
@@ -67,5 +68,30 @@ describe("Comparison view-model & row specs", () => {
 
     const tiedClone = { ...nht, slug: "tied-clone" };
     expect(getLowestPricedSlug([nht, tiedClone])).toBeNull();
+  });
+
+  it("pickMatchupDisplayRoute selects EBC, shared non-EBC routes, or clean quote-only fallback", () => {
+    const nht = bySlug.get("nepal-hiking-team")!;
+    const gAdv = bySlug.get("g-adventures")!;
+    const ebcResult = pickMatchupDisplayRoute(nht, gAdv);
+    expect(ebcResult.routeSlug).toBe("everest-base-camp");
+    expect(ebcResult.pkgA).not.toBeNull();
+    expect(ebcResult.pkgB).not.toBeNull();
+    expect(ebcResult.lowestSlug).toBe("nepal-hiking-team");
+
+    const md = bySlug.get("mountain-delights-treks")!;
+    const tp = bySlug.get("trip-pokhara")!;
+    const acResult = pickMatchupDisplayRoute(md, tp);
+    expect(acResult.routeSlug).toBe("annapurna-circuit");
+    expect(acResult.pkgA).not.toBeNull();
+    expect(acResult.pkgB).not.toBeNull();
+    expect(acResult.lowestSlug).not.toBeNull();
+
+    const threeSisters = bySlug.get("3-sisters-adventure-trekking")!;
+    const mallaSisters = bySlug.get("malla-sisters")!;
+    const quoteResult = pickMatchupDisplayRoute(threeSisters, mallaSisters);
+    expect(quoteResult.pkgA).toBeNull();
+    expect(quoteResult.pkgB).toBeNull();
+    expect(quoteResult.lowestSlug).toBeNull();
   });
 });
