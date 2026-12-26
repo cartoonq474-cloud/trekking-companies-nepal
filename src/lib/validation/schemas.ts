@@ -307,12 +307,64 @@ export const CompanySubmissionSchema = z.object({
 });
 export type CompanySubmissionInput = z.infer<typeof CompanySubmissionSchema>;
 
+export const ReviewReplySubmitSchema = z.object({
+  reviewId: z.string().trim().min(3, "Valid review ID is required").max(64),
+  responderName: z.string().trim().min(2, "Your name is required").max(80),
+  responderRole: z.string().trim().min(2, "Your title or role is required").max(80),
+  responderEmail: z.string().trim().email("Please enter a valid company email address"),
+  replyBody: z
+    .string()
+    .trim()
+    .min(20, "Official response must be at least 20 characters")
+    .max(1500, "Official response must be 1,500 characters or fewer"),
+  verificationNote: z.string().trim().max(400).optional(),
+  agreedRepresentative: z.literal(true, {
+    errorMap: () => ({
+      message: "Please confirm you are an authorized representative of this company",
+    }),
+  }),
+  websiteHoneypot: z.string().max(0).optional(),
+});
+export type ReviewReplySubmitInput = z.infer<typeof ReviewReplySubmitSchema>;
+
+const FREE_WEBMAIL_DOMAINS = new Set([
+  "gmail.com",
+  "yahoo.com",
+  "outlook.com",
+  "hotmail.com",
+  "icloud.com",
+  "protonmail.com",
+  "proton.me",
+  "live.com",
+]);
+
+export function doesEmailMatchCompanyDomain(
+  email: string,
+  websiteUrl: string | null | undefined
+): boolean {
+  if (!email || !websiteUrl) return false;
+  const atIdx = email.lastIndexOf("@");
+  if (atIdx === -1) return false;
+  const emailHost = email.slice(atIdx + 1).trim().toLowerCase().replace(/^www\./, "");
+  if (!emailHost || FREE_WEBMAIL_DOMAINS.has(emailHost)) return false;
+
+  try {
+    const parsed = new URL(websiteUrl);
+    const siteHost = parsed.hostname.trim().toLowerCase().replace(/^www\./, "");
+    if (!siteHost) return false;
+    return emailHost === siteHost || emailHost.endsWith(`.${siteHost}`);
+  } catch {
+    return false;
+  }
+}
+
 export const ModerationActionSchema = z.object({
-  entityType: z.enum(["review", "company_submission", "correction"]),
+  entityType: z.enum(["review", "company_submission", "correction", "review_reply"]),
   id: z.string().trim().min(3).max(64),
   action: z.enum(["approve", "reject"]),
   bookingVerified: z.boolean().optional(),
   operatorReply: z.string().trim().max(1500).optional(),
+  editedReplyBody: z.string().trim().max(1500).optional(),
   verifiedRegistrations: z.boolean().optional(),
   moderatorNote: z.string().trim().max(1000).optional(),
 });

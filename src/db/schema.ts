@@ -345,6 +345,9 @@ export const travelerReviews = pgTable("traveler_reviews", {
   bookingVerified: boolean("booking_verified").notNull().default(false),
   helpfulCount: integer("helpful_count").notNull().default(0),
   operatorReply: text("operator_reply"),
+  operatorReplyAuthor: text("operator_reply_author"),
+  operatorReplyRole: text("operator_reply_role"),
+  operatorRepliedAt: timestamp("operator_replied_at"),
   status: text("status").notNull().default("pending"), // pending | approved | rejected
   moderatorNote: text("moderator_note"),
   moderatedAt: timestamp("moderated_at"),
@@ -393,3 +396,21 @@ export const companySubmissions = pgTable(
   },
   (table) => [uniqueIndex("company_submissions_slug_idx").on(table.slug)]
 );
+
+/* 13. Moderated Official Operator Review Replies (strictly pending until quality-rater approval) */
+export const reviewReplies = pgTable("review_replies", {
+  id: text("id").primaryKey(),
+  reviewId: text("review_id").notNull(),
+  companySlug: text("company_slug"),
+  companyName: text("company_name").notNull(),
+  responderName: text("responder_name").notNull(),
+  responderRole: text("responder_role").notNull(),
+  responderEmail: text("responder_email").notNull(),
+  domainMatchesWebsite: boolean("domain_matches_website").notNull().default(false),
+  replyBody: text("reply_body").notNull(),
+  verificationNote: text("verification_note"),
+  status: text("status").notNull().default("pending"), // pending | approved | rejected
+  moderatorNote: text("moderator_note"),
+  moderatedAt: timestamp("moderated_at"),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+});

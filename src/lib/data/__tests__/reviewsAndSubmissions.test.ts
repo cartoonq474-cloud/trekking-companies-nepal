@@ -13,6 +13,8 @@ import {
 } from "@/lib/security/adminAuth";
 import {
   CompanySubmissionSchema,
+  doesEmailMatchCompanyDomain,
+  ReviewReplySubmitSchema,
   slugifyCompanyName,
   TravelerReviewSubmitSchema,
 } from "@/lib/validation/schemas";
@@ -188,6 +190,9 @@ describe("Traveler reviews & company submissions validation", () => {
         bookingVerified: true,
         helpfulCount: 2,
         operatorReply: null,
+        operatorReplyAuthor: null,
+        operatorReplyRole: null,
+        operatorRepliedAt: null,
         createdAt: "2026-12-26T00:00:00.000Z",
       },
       {
@@ -215,6 +220,9 @@ describe("Traveler reviews & company submissions validation", () => {
         bookingVerified: false,
         helpfulCount: 0,
         operatorReply: null,
+        operatorReplyAuthor: null,
+        operatorReplyRole: null,
+        operatorRepliedAt: null,
         createdAt: "2026-12-25T00:00:00.000Z",
       },
     ];
@@ -267,5 +275,50 @@ describe("Traveler reviews & company submissions validation", () => {
     expect(verifyAdminSessionToken(token, secret, nowMs + 1000)).toBe(true);
     expect(verifyAdminSessionToken(`${token.slice(0, -1)}0`, secret, nowMs + 1000)).toBe(false);
     expect(verifyAdminSessionToken(token, secret, nowMs + 13 * 60 * 60 * 1000)).toBe(false);
+  });
+
+  it("validates official operator review reply submissions and matches company domains", () => {
+    const valid = ReviewReplySubmitSchema.safeParse({
+      reviewId: "TCN-REV-1234ABCD",
+      responderName: "Hari Gurung",
+      responderRole: "Managing Director",
+      responderEmail: "info@accessnepaltour.com",
+      replyBody: "Thank you for trekking with our team! We appreciate your detailed note on Namche pacing.",
+      agreedRepresentative: true,
+    });
+    expect(valid.success).toBe(true);
+
+    const tooShort = ReviewReplySubmitSchema.safeParse({
+      reviewId: "TCN-REV-1234ABCD",
+      responderName: "Hari",
+      responderRole: "Director",
+      responderEmail: "info@accessnepaltour.com",
+      replyBody: "Thanks!",
+      agreedRepresentative: true,
+    });
+    expect(tooShort.success).toBe(false);
+
+    const noConsent = ReviewReplySubmitSchema.safeParse({
+      reviewId: "TCN-REV-1234ABCD",
+      responderName: "Hari Gurung",
+      responderRole: "Director",
+      responderEmail: "info@accessnepaltour.com",
+      replyBody: "Thank you for your thoughtful feedback about our Everest Base Camp trek team.",
+      agreedRepresentative: false,
+    });
+    expect(noConsent.success).toBe(false);
+
+    expect(
+      doesEmailMatchCompanyDomain("info@accessnepaltour.com", "https://www.accessnepaltour.com/")
+    ).toBe(true);
+    expect(
+      doesEmailMatchCompanyDomain("team@ops.accessnepaltour.com", "https://accessnepaltour.com")
+    ).toBe(true);
+    expect(
+      doesEmailMatchCompanyDomain("accessnepal@gmail.com", "https://accessnepaltour.com/")
+    ).toBe(false);
+    expect(
+      doesEmailMatchCompanyDomain("info@otheragency.com", "https://accessnepaltour.com/")
+    ).toBe(false);
   });
 });

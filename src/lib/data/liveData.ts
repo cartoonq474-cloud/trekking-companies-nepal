@@ -40,6 +40,9 @@ export interface PublicTravelerReview {
   bookingVerified: boolean;
   helpfulCount: number;
   operatorReply: string | null;
+  operatorReplyAuthor: string | null;
+  operatorReplyRole: string | null;
+  operatorRepliedAt: string | null;
   createdAt: string;
 }
 
@@ -362,6 +365,12 @@ function mapReviewRowToPublic(row: typeof travelerReviews.$inferSelect): PublicT
     bookingVerified: row.bookingVerified,
     helpfulCount: row.helpfulCount,
     operatorReply: row.operatorReply,
+    operatorReplyAuthor: row.operatorReplyAuthor ?? null,
+    operatorReplyRole: row.operatorReplyRole ?? null,
+    operatorRepliedAt:
+      row.operatorRepliedAt instanceof Date && !Number.isNaN(row.operatorRepliedAt.getTime())
+        ? row.operatorRepliedAt.toISOString()
+        : null,
     createdAt: (row.createdAt instanceof Date ? row.createdAt : new Date()).toISOString(),
   };
 }

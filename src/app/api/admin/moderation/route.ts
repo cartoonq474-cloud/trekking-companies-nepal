@@ -2,7 +2,12 @@ import { NextResponse } from "next/server";
 import { revalidatePath } from "next/cache";
 import { desc, eq } from "drizzle-orm";
 import { getDb } from "@/db";
-import { companySubmissions, correctionRequests, travelerReviews } from "@/db/schema";
+import {
+  companySubmissions,
+  correctionRequests,
+  reviewReplies,
+  travelerReviews,
+} from "@/db/schema";
 import { loadDataset } from "@/lib/data/repository";
 import { isAdminRequestAuthenticated } from "@/lib/security/adminAuth";
 import { ModerationActionSchema, slugifyCompanyName } from "@/lib/validation/schemas";
@@ -22,11 +27,24 @@ export async function GET(request: Request) {
   const statusFilter = url.searchParams.get("status") ?? "pending";
 
   try {
-    const [allReviews, allSubmissions, allCorrections] = await Promise.all([
+    const [allReviews, allSubmissions, allCorrections, allReplies] = await Promise.all([
       db.select().from(travelerReviews).orderBy(desc(travelerReviews.createdAt)),
       db.select().from(companySubmissions).orderBy(desc(companySubmissions.createdAt)),
       db.select().from(correctionRequests).orderBy(desc(correctionRequests.createdAt)),
+      db.select().from(reviewReplies).orderBy(desc(reviewReplies.createdAt)),
     ]);
+
+    const reviewById = new Map(allReviews.map((r) => [r.id, r]));
+    const enrichedReplies = allReplies.map((rep) => {
+      const target = reviewById.get(rep.reviewId);
+      return {
+        ...rep,
+        reviewTitle: target?.title ?? null,
+        reviewRating: target?.overallRating ?? null,
+        reviewRouteName: target?.routeName ?? null,
+        reviewBodySnippet: target?.body ? target.body.slice(0, 220) : null,
+      };
+    });
 
     const matchStatus = (value: string) => {
       if (statusFilter === "all") return true;
@@ -40,12 +58,15 @@ export async function GET(request: Request) {
           pendingReviews: allReviews.filter((r) => r.status === "pending").length,
           pendingSubmissions: allSubmissions.filter((s) => s.status === "pending").length,
           pendingCorrections: allCorrections.filter((c) => c.status === "pending").length,
+          pendingReplies: allReplies.filter((rep) => rep.status === "pending").length,
           approvedReviews: allReviews.filter((r) => r.status === "approved").length,
           approvedSubmissions: allSubmissions.filter((s) => s.status === "approved").length,
+          approvedReplies: allReplies.filter((rep) => rep.status === "approved").length,
         },
         reviews: allReviews.filter((r) => matchStatus(r.status)),
         submissions: allSubmissions.filter((s) => matchStatus(s.status)),
         corrections: allCorrections.filter((c) => matchStatus(c.status)),
+        replies: enrichedReplies.filter((rep) => matchStatus(rep.status)),
       },
       { status: 200 }
     );
@@ -87,13 +108,15 @@ export async function POST(request: Request) {
   try {
     if (entityType === "review") {
       const nextStatus = action === "approve" ? "approved" : "rejected";
+      const cleanReply = parsed.data.operatorReply?.trim() || null;
       const updated = await db
         .update(travelerReviews)
         .set({
           status: nextStatus,
           bookingVerified:
             action === "approve" ? Boolean(parsed.data.bookingVerified) : false,
-          operatorReply: parsed.data.operatorReply?.trim() || null,
+          operatorReply: cleanReply,
+          ...(cleanReply ? { operatorRepliedAt: now } : {}),
           moderatorNote: moderatorNote?.trim() || null,
           moderatedAt: now,
         })
@@ -181,6 +204,77 @@ export async function POST(request: Request) {
         });
 
       return NextResponse.json({ ok: true, item: updated[0] }, { status: 200 });
+    }
+
+    if (entityType === "review_reply") {
+      const existingRows = await db
+        .select()
+        .from(reviewReplies)
+        .where(eq(reviewReplies.id, id))
+        .limit(1);
+      const replyRow = existingRows[0];
+      if (!replyRow) {
+        return NextResponse.json({ error: "Operator reply not found" }, { status: 404 });
+      }
+
+      if (action === "approve") {
+        const finalText = parsed.data.editedReplyBody?.trim() || replyRow.replyBody;
+        if (finalText.length < 20) {
+          return NextResponse.json(
+            { error: "Reply body must be at least 20 characters before publishing." },
+            { status: 400 }
+          );
+        }
+
+        const updatedReply = await db
+          .update(reviewReplies)
+          .set({
+            status: "approved",
+            replyBody: finalText,
+            moderatorNote: moderatorNote?.trim() || null,
+            moderatedAt: now,
+          })
+          .where(eq(reviewReplies.id, id))
+          .returning({
+            id: reviewReplies.id,
+            reviewId: reviewReplies.reviewId,
+            companySlug: reviewReplies.companySlug,
+            status: reviewReplies.status,
+          });
+
+        await db
+          .update(travelerReviews)
+          .set({
+            operatorReply: finalText,
+            operatorReplyAuthor: replyRow.responderName,
+            operatorReplyRole: replyRow.responderRole,
+            operatorRepliedAt: now,
+          })
+          .where(eq(travelerReviews.id, replyRow.reviewId));
+
+        revalidatePath("/reviews/");
+        if (replyRow.companySlug) {
+          revalidatePath(`/companies/${replyRow.companySlug}/`);
+        }
+
+        return NextResponse.json({ ok: true, item: updatedReply[0] }, { status: 200 });
+      }
+
+      const updatedReply = await db
+        .update(reviewReplies)
+        .set({
+          status: "rejected",
+          moderatorNote: moderatorNote?.trim() || null,
+          moderatedAt: now,
+        })
+        .where(eq(reviewReplies.id, id))
+        .returning({
+          id: reviewReplies.id,
+          reviewId: reviewReplies.reviewId,
+          status: reviewReplies.status,
+        });
+
+      return NextResponse.json({ ok: true, item: updatedReply[0] }, { status: 200 });
     }
 
     // correction

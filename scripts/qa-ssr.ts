@@ -338,6 +338,31 @@ async function runChecks() {
     `HTTP ${hpAddRes.status}`
   );
 
+  // Operator reply API contract
+  const badReplyRes = await fetch(`${BASE_URL}/api/reviews/reply/`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ reviewId: "x" }),
+  });
+  record(
+    "API",
+    "POST /api/reviews/reply/ (invalid)",
+    badReplyRes.status === 400,
+    `HTTP ${badReplyRes.status}`
+  );
+
+  const hpReplyRes = await fetch(`${BASE_URL}/api/reviews/reply/`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ reviewId: "TCN-REV-1234", websiteHoneypot: "https://spam.example" }),
+  });
+  record(
+    "API",
+    "POST /api/reviews/reply/ (honeypot)",
+    hpReplyRes.status === 200,
+    `HTTP ${hpReplyRes.status}`
+  );
+
   // Admin API must reject unauthenticated requests
   const unauthAdminRes = await fetch(`${BASE_URL}/api/admin/moderation/`, { redirect: "manual" });
   record(

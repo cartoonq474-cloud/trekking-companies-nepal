@@ -77,12 +77,34 @@ interface AdminCorrectionRow {
   createdAt: string;
 }
 
+interface AdminReplyRow {
+  id: string;
+  reviewId: string;
+  companySlug: string | null;
+  companyName: string;
+  responderName: string;
+  responderRole: string;
+  responderEmail: string;
+  domainMatchesWebsite: boolean;
+  replyBody: string;
+  verificationNote: string | null;
+  status: string;
+  moderatorNote: string | null;
+  createdAt: string;
+  reviewTitle: string | null;
+  reviewRating: number | null;
+  reviewRouteName: string | null;
+  reviewBodySnippet: string | null;
+}
+
 interface ModerationCounts {
   pendingReviews: number;
   pendingSubmissions: number;
   pendingCorrections: number;
+  pendingReplies: number;
   approvedReviews: number;
   approvedSubmissions: number;
+  approvedReplies: number;
 }
 
 function buildYamlDraft(sub: AdminSubmissionRow): string {
@@ -118,7 +140,9 @@ export function AdminModerationClient({
   const [loginError, setLoginError] = useState<string | null>(null);
   const [loggingIn, setLoggingIn] = useState(false);
 
-  const [activeTab, setActiveTab] = useState<"reviews" | "submissions" | "corrections">("reviews");
+  const [activeTab, setActiveTab] = useState<"reviews" | "replies" | "submissions" | "corrections">(
+    "reviews"
+  );
   const [statusFilter, setStatusFilter] = useState<"pending" | "approved" | "rejected" | "all">(
     "pending"
   );
@@ -130,17 +154,21 @@ export function AdminModerationClient({
     pendingReviews: 0,
     pendingSubmissions: 0,
     pendingCorrections: 0,
+    pendingReplies: 0,
     approvedReviews: 0,
     approvedSubmissions: 0,
+    approvedReplies: 0,
   });
   const [reviews, setReviews] = useState<AdminReviewRow[]>([]);
   const [submissions, setSubmissions] = useState<AdminSubmissionRow[]>([]);
   const [corrections, setCorrections] = useState<AdminCorrectionRow[]>([]);
+  const [replies, setReplies] = useState<AdminReplyRow[]>([]);
 
   // Per-item moderator controls
   const [bookingChecked, setBookingChecked] = useState<Record<string, boolean>>({});
   const [regVerifiedChecked, setRegVerifiedChecked] = useState<Record<string, boolean>>({});
   const [replyDrafts, setReplyDrafts] = useState<Record<string, string>>({});
+  const [editedReplyDrafts, setEditedReplyDrafts] = useState<Record<string, string>>({});
   const [noteDrafts, setNoteDrafts] = useState<Record<string, string>>({});
   const [busyId, setBusyId] = useState<string | null>(null);
 
@@ -160,6 +188,7 @@ export function AdminModerationClient({
         reviews?: AdminReviewRow[];
         submissions?: AdminSubmissionRow[];
         corrections?: AdminCorrectionRow[];
+        replies?: AdminReplyRow[];
         error?: string;
       };
       if (!res.ok) {
@@ -170,6 +199,7 @@ export function AdminModerationClient({
       setReviews(data.reviews ?? []);
       setSubmissions(data.submissions ?? []);
       setCorrections(data.corrections ?? []);
+      setReplies(data.replies ?? []);
     } catch {
       setErrorMsg("Network error loading moderation queue.");
     } finally {
@@ -213,10 +243,11 @@ export function AdminModerationClient({
     setReviews([]);
     setSubmissions([]);
     setCorrections([]);
+    setReplies([]);
   }
 
   async function runAction(params: {
-    entityType: "review" | "company_submission" | "correction";
+    entityType: "review" | "company_submission" | "correction" | "review_reply";
     id: string;
     action: "approve" | "reject";
   }) {
@@ -234,6 +265,7 @@ export function AdminModerationClient({
           bookingVerified: bookingChecked[params.id] ?? false,
           verifiedRegistrations: regVerifiedChecked[params.id] ?? false,
           operatorReply: replyDrafts[params.id] ?? undefined,
+          editedReplyBody: editedReplyDrafts[params.id] ?? undefined,
           moderatorNote: noteDrafts[params.id] ?? undefined,
         }),
       });
@@ -332,11 +364,17 @@ export function AdminModerationClient({
   return (
     <div className="space-y-6">
       {/* KPI bar + controls */}
-      <div className="grid grid-cols-2 lg:grid-cols-5 gap-3">
+      <div className="grid grid-cols-2 lg:grid-cols-6 gap-3">
         <div className="bg-white rounded-xl border border-stone-200 p-4">
           <div className="text-xs text-slate-500">Pending reviews</div>
           <div className="font-heading font-bold text-2xl text-[#0C1E2E] tabular-nums">
             {counts.pendingReviews}
+          </div>
+        </div>
+        <div className="bg-white rounded-xl border border-stone-200 p-4">
+          <div className="text-xs text-slate-500">Pending replies</div>
+          <div className="font-heading font-bold text-2xl text-[#0C1E2E] tabular-nums">
+            {counts.pendingReplies}
           </div>
         </div>
         <div className="bg-white rounded-xl border border-stone-200 p-4">
@@ -358,9 +396,9 @@ export function AdminModerationClient({
           </div>
         </div>
         <div className="bg-white rounded-xl border border-emerald-200 p-4">
-          <div className="text-xs text-emerald-700">Live DB listings</div>
+          <div className="text-xs text-emerald-700">Approved replies</div>
           <div className="font-heading font-bold text-2xl text-emerald-800 tabular-nums">
-            {counts.approvedSubmissions}
+            {counts.approvedReplies}
           </div>
         </div>
       </div>
@@ -377,6 +415,17 @@ export function AdminModerationClient({
             }`}
           >
             Reviews ({reviews.length})
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab("replies")}
+            className={`px-4 py-2 rounded-xl text-sm font-semibold border transition-colors ${
+              activeTab === "replies"
+                ? "bg-[#0C1E2E] text-white border-[#0C1E2E]"
+                : "bg-white text-slate-700 border-stone-300"
+            }`}
+          >
+            Operator Replies ({replies.length})
           </button>
           <button
             type="button"
@@ -557,6 +606,139 @@ export function AdminModerationClient({
                       Reject
                     </button>
                   </div>
+                </div>
+              </div>
+            ))
+          )}
+        </div>
+      )}
+
+      {/* OPERATOR REPLIES TAB */}
+      {activeTab === "replies" && (
+        <div className="space-y-4">
+          {replies.length === 0 ? (
+            <div className="bg-white rounded-2xl border border-stone-200 p-8 text-center text-sm text-slate-500">
+              No operator replies in this status view.
+            </div>
+          ) : (
+            replies.map((rep) => (
+              <div
+                key={rep.id}
+                className="bg-white rounded-2xl border border-stone-200 p-5 sm:p-6 space-y-4 shadow-[0_1px_2px_rgba(12,30,46,0.05)]"
+              >
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="font-mono text-xs bg-stone-100 px-2 py-0.5 rounded text-slate-700">
+                        {rep.id}
+                      </span>
+                      <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">
+                        {rep.status}
+                      </span>
+                      {rep.domainMatchesWebsite ? (
+                        <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200">
+                          Company domain match ✓
+                        </span>
+                      ) : (
+                        <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-200">
+                          External email — verify manually
+                        </span>
+                      )}
+                    </div>
+                    <h3 className="font-heading font-bold text-lg text-[#0C1E2E] mt-1">
+                      Reply for {rep.companyName}
+                    </h3>
+                    <div className="text-xs text-slate-500">
+                      Responder: <strong>{rep.responderName}</strong> ({rep.responderRole}) ·
+                      Private email: <strong>{rep.responderEmail}</strong>
+                    </div>
+                  </div>
+
+                  {rep.companySlug && (
+                    <Link
+                      href={`/companies/${rep.companySlug}/#reviews`}
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-[#0D6E6E] hover:underline"
+                    >
+                      View profile
+                      <ExternalLink className="w-3 h-3" />
+                    </Link>
+                  )}
+                </div>
+
+                {/* Target review context */}
+                <div className="bg-[#FAF8F5] border border-stone-200 rounded-xl p-3.5 text-xs text-slate-700 space-y-1">
+                  <div className="font-semibold text-[#0C1E2E]">
+                    Target review ({rep.reviewId})
+                    {rep.reviewRouteName ? ` · ${rep.reviewRouteName}` : ""}
+                    {rep.reviewRating ? ` · ${rep.reviewRating}/5` : ""}
+                  </div>
+                  {rep.reviewTitle && <div className="font-medium">{rep.reviewTitle}</div>}
+                  {rep.reviewBodySnippet && (
+                    <p className="text-slate-600">
+                      {rep.reviewBodySnippet}
+                      {rep.reviewBodySnippet.length >= 220 ? "…" : ""}
+                    </p>
+                  )}
+                </div>
+
+                {rep.verificationNote && (
+                  <div className="bg-teal-50 border border-teal-200 rounded-xl px-4 py-2.5 text-xs text-teal-950">
+                    <strong>Private verification note:</strong> {rep.verificationNote}
+                  </div>
+                )}
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
+                  <div className="space-y-1.5">
+                    <label className="block text-xs font-semibold text-slate-600">
+                      Official reply text (editable before publishing)
+                    </label>
+                    <textarea
+                      rows={4}
+                      value={editedReplyDrafts[rep.id] ?? rep.replyBody}
+                      onChange={(e) =>
+                        setEditedReplyDrafts((prev) => ({ ...prev, [rep.id]: e.target.value }))
+                      }
+                      className="w-full px-3 py-2 rounded-lg border border-stone-300 text-xs"
+                    />
+                  </div>
+                  <div className="space-y-1.5">
+                    <label className="block text-xs font-semibold text-slate-600">
+                      Internal moderator note (private)
+                    </label>
+                    <textarea
+                      rows={4}
+                      value={noteDrafts[rep.id] ?? rep.moderatorNote ?? ""}
+                      onChange={(e) =>
+                        setNoteDrafts((prev) => ({ ...prev, [rep.id]: e.target.value }))
+                      }
+                      className="w-full px-3 py-2 rounded-lg border border-stone-300 text-xs"
+                    />
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-end gap-2">
+                  <button
+                    type="button"
+                    disabled={busyId === rep.id}
+                    onClick={() =>
+                      runAction({ entityType: "review_reply", id: rep.id, action: "approve" })
+                    }
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold"
+                  >
+                    <CheckCircle2 className="w-4 h-4" />
+                    Approve &amp; Publish Reply
+                  </button>
+                  <button
+                    type="button"
+                    disabled={busyId === rep.id}
+                    onClick={() =>
+                      runAction({ entityType: "review_reply", id: rep.id, action: "reject" })
+                    }
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white border border-red-300 text-red-700 hover:bg-red-50 text-xs font-semibold"
+                  >
+                    <XCircle className="w-4 h-4" />
+                    Reject
+                  </button>
                 </div>
               </div>
             ))
