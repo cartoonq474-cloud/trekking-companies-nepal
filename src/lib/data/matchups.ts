@@ -218,6 +218,166 @@ export const CURATED_MATCHUPS: EditorialMatchup[] = [
     ],
     updatedAt: "2026-12-25",
   },
+  {
+    slug: "alpine-club-of-himalaya-vs-high-camp-adventure",
+    slugA: "alpine-club-of-himalaya",
+    slugB: "high-camp-adventure",
+    title: "Alpine Club of Himalaya vs. High Camp Adventure",
+    subtitle: "Two direct Kathmandu agencies compared across Manaslu, Annapurna, and Langtang starting rates.",
+    metaDescription:
+      "Compare Alpine Club of Himalaya vs. High Camp Adventure across published Manaslu Circuit, Annapurna, and Langtang USD pricing, inclusions, and written booking checks.",
+    verdictSummary:
+      "Both operators publish direct Kathmandu pricing across non-Everest routes including Manaslu Circuit and Langtang Valley. High Camp Adventure posts noticeably lower headline starting rates ($399 Langtang, $899 Annapurna Circuit, $1,199 Manaslu group midpoint), while Alpine Club of Himalaya lists higher upfront rates that explicitly bundle daily trail meals and porter support on reviewed itineraries.",
+    keyDifferences: [
+      "Headline pricing gap: High Camp Adventure undercuts on starting rates across Manaslu and Langtang, but several budget tiers leave daily trail meals or porters unconfirmed in reviewed snippets.",
+      "Bundled inclusions: Alpine Club of Himalaya lists daily trail meals and porter support as included across its Manaslu ($1,449+) and Langtang ($899) packages.",
+      "Manaslu RAP reform: Both require a licensed guide and agency-filed Restricted Area Permit — confirm single-applicant March 2026 filing with zero extra ghost-permit fee.",
+      "Registry corroboration: Neither operator currently has an independently matched OCR or TAAN directory number in our public review, so check credentials directly before deposit.",
+    ],
+    chooseAIf: [
+      "You want more inclusions bundled upfront on Manaslu Circuit, Annapurna Base Camp, or Langtang Valley.",
+      "You prefer comparing published mid-range rates rather than piecing together meal and porter add-ons.",
+      "You plan to confirm OCR/TAAN numbers and exact transport mode in writing before sending a deposit.",
+    ],
+    chooseBIf: [
+      "You are comparing lower-cost starting quotes on Annapurna Circuit, Manaslu Circuit, or Langtang Valley.",
+      "You are willing to ask line by line whether trail meals, porters, and private jeeps cost extra.",
+      "You are comfortable joining a larger group departure to unlock lower per-person pricing.",
+    ],
+    faqs: [
+      {
+        question: "Why is High Camp Adventure's Langtang starting price so much lower than Alpine Club of Himalaya's?",
+        answer:
+          "Lower starting prices on short routes frequently exclude daily trail meals, porter support, or private jeep transfers. Always compare the estimated all-in total rather than headline USD alone.",
+      },
+      {
+        question: "Do both require a licensed guide on Manaslu Circuit?",
+        answer:
+          "Yes. Nepal's March 2026 reform removed the two-trekker minimum for Manaslu Restricted Area Permits, but hiring a government-licensed guide via a registered agency remains mandatory.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "coretreks-vs-swotah-travel",
+    slugA: "coretreks",
+    slugB: "swotah-travel",
+    title: "CoreTreks vs. Swotah Travel",
+    subtitle: "Comparing two digitally transparent Kathmandu agencies on Annapurna Circuit pacing and pricing.",
+    metaDescription:
+      "CoreTreks vs. Swotah Travel: compare extended 16-day vs. 14-day Annapurna Circuit pricing, group vs. private rate clarity, and inclusions.",
+    verdictSummary:
+      "Both CoreTreks and Swotah Travel serve travelers booking directly with Kathmandu operators who prefer clear online USD pricing. CoreTreks stands out for its extended 16-day Annapurna Circuit itinerary ($1,628), while Swotah Travel publishes lower 14-day group rates ($1,230) alongside clear private-departure upgrades ($1,790).",
+    keyDifferences: [
+      "Annapurna Circuit pacing: CoreTreks runs an extended 16-day itinerary ($1,628), whereas Swotah Travel runs a classic 14-day group itinerary ($1,230).",
+      "Group vs. private clarity: Swotah Travel displays both group and private pricing side by side for Everest Base Camp ($1,620 / $2,150) and Annapurna Circuit ($1,230 / $1,790).",
+      "Inclusions: Both include permits, trail meals, airport transfers, licensed guides, and porter support on reviewed listings; confirm city hotel night counts and porter weight limits in writing.",
+      "Direct verification: Confirm active OCR and TAAN directory listings directly before transferring a deposit.",
+    ],
+    chooseAIf: [
+      "You prefer a slower, extended 16-day Annapurna Circuit schedule with extra trail days.",
+      "You want direct Kathmandu pricing with upgraded teahouse options.",
+      "You plan to request exact hotel lists and transport mode (bus vs. jeep) upfront.",
+    ],
+    chooseBIf: [
+      "You want side-by-side published group vs. private rates across EBC and Annapurna Circuit.",
+      "You prefer a lower-priced 14-day Annapurna Circuit group departure ($1,230).",
+      "You value clear digital quoting for comparing solo or small-group Nepal treks.",
+    ],
+    faqs: [
+      {
+        question: "Which operator is cheaper for the Annapurna Circuit: CoreTreks or Swotah Travel?",
+        answer:
+          "On group departures, Swotah Travel's 14-day package ($1,230) starts roughly $398 lower than CoreTreks' extended 16-day itinerary ($1,628). Factor in the two extra days and private-trip upgrades when comparing.",
+      },
+      {
+        question: "Are both direct Nepal trekking operators?",
+        answer:
+          "Yes. Both operate directly from Kathmandu rather than acting as overseas resellers.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "himalayan-glacier-vs-luxury-holidays-nepal",
+    slugA: "himalayan-glacier",
+    slugB: "luxury-holidays-nepal",
+    title: "Himalayan Glacier vs. Luxury Holidays Nepal",
+    subtitle: "Comparing two Kathmandu high-comfort Everest Base Camp operators on pricing and lodge tiers.",
+    metaDescription:
+      "Compare Himalayan Glacier vs. Luxury Holidays Nepal on Everest Base Camp: published luxury lodge pricing, helicopter options, and village-by-village lodging checks.",
+    verdictSummary:
+      "Both operators publish upfront USD pricing for travelers wanting more comfort than basic teahouses on Everest Base Camp. Himalayan Glacier publishes a lower upgraded-teahouse entry tier ($2,499 base), while Luxury Holidays Nepal focuses on true luxury lodge and helicopter-assisted packages starting around $4,000.",
+    keyDifferences: [
+      "Price positioning: Himalayan Glacier's reviewed EBC package sits below true-luxury helicopter tiers, whereas Luxury Holidays Nepal starts at $4,000+ with optional helicopter returns.",
+      "Lodge tier clarity: Always request exact lodge property names village by village (Lukla, Monjo, Namche, Dingboche, Lobuche, Gorakshep) because luxury lodges do not operate at the highest camps.",
+      "Weather-delay risk: High-comfort lodges and Kathmandu 5-star hotels carry much higher nightly rates — confirm delay-night caps in writing.",
+      "Both are direct Kathmandu operators; verify OCR/TAAN IDs and insurer-first rescue protocols before paying large luxury deposits.",
+    ],
+    chooseAIf: [
+      "You want a lower total USD spend while still stepping up from basic teahouse comfort.",
+      "You prefer comparing itemized EBC inclusions alongside long-running Kathmandu peers.",
+      "You do not need a private helicopter return included in your baseline quote.",
+    ],
+    chooseBIf: [
+      "You are budgeting $4,000+ for true luxury mountain lodges and private helicopter options.",
+      "You want bespoke, private high-comfort itineraries across Khumbu and Annapurna.",
+      "You plan to confirm exact attached-bathroom lodge properties in writing before booking.",
+    ],
+    faqs: [
+      {
+        question: "Why does Luxury Holidays Nepal start noticeably higher than Himalayan Glacier?",
+        answer:
+          "Its reviewed Everest Base Camp tier targets true luxury lodges and helicopter-supported departures rather than upgraded standard teahouses.",
+      },
+      {
+        question: "Are there luxury attached-bath lodges at Gorakshep or Everest Base Camp?",
+        answer:
+          "No. Luxury mountain lodges operate mainly at lower and mid-altitude Khumbu villages (such as Lukla, Monjo, and Namche). Higher stops above ~4,000m remain simpler teahouses.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
+  {
+    slug: "kandoo-adventures-vs-mountain-kingdoms",
+    slugA: "kandoo-adventures",
+    slugB: "mountain-kingdoms",
+    title: "Kandoo Adventures vs. Mountain Kingdoms",
+    subtitle: "Two UK-based Himalayan specialists compared on owned Nepal ops vs. local partner delivery.",
+    metaDescription:
+      "Kandoo Adventures vs. Mountain Kingdoms for Nepal trekking: compare own Kathmandu ground team vs. UK ATOL-protected local partner model.",
+    verdictSummary:
+      "Both Kandoo Adventures and Mountain Kingdoms are UK-based adventure trekking specialists quoting Nepal departures outside fixed USD EBC rate cards. Their operational models differ: Kandoo Adventures discloses operating its own dedicated Kathmandu ground team (since 2012), while Mountain Kingdoms discloses UK ATOL protection for flight-inclusive holidays executed with local Nepal partners.",
+    keyDifferences: [
+      "Ground delivery model: Kandoo Adventures states it runs its own Kathmandu operations team; Mountain Kingdoms operates with local Nepali ground partners.",
+      "Financial protection: Mountain Kingdoms explicitly discloses UK ATOL bonding for flight-inclusive bookings; verify active CAA/ABTA/ABTOT certificates directly with either operator before paying.",
+      "Pricing transparency: Both publish quote-driven / GBP-oriented pricing rather than fixed online USD EBC rate tables.",
+      "Typical budgets sit higher than direct Kathmandu agencies due to UK staffing, consumer protection, and overseas customer support.",
+    ],
+    chooseAIf: [
+      "You prefer a UK-based trekking specialist that discloses running its own Kathmandu ground team.",
+      "You want direct oversight from booking desk through local guide employment.",
+      "You plan to confirm current UK financial-protection certificate details prior to deposit.",
+    ],
+    chooseBIf: [
+      "UK ATOL-protected flight-inclusive Himalayan holidays are a primary requirement.",
+      "You value a long-established British Himalayan specialist handling UK flights and land logistics together.",
+      "You want written confirmation of the named local Nepali partner running your trek on the ground.",
+    ],
+    faqs: [
+      {
+        question: "Why don't Kandoo Adventures and Mountain Kingdoms show fixed USD EBC prices here?",
+        answer:
+          "Both quote primarily in GBP / quote-driven tiers depending on flight inclusions and departure date. We never invent placeholder USD prices — run written quotes through our Trek Cost Calculator.",
+      },
+      {
+        question: "What is the practical difference between 'own Nepal team' and 'local partner'?",
+        answer:
+          "An owned Nepal office directly manages guide hiring and ground logistics, while a local partner model relies on an independent licensed Nepali trekking company. Always ask who legally employs your guide.",
+      },
+    ],
+    updatedAt: "2026-12-26",
+  },
 ];
 
 export function getMatchupBySlug(slug: string): EditorialMatchup | undefined {

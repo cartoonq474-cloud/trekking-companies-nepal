@@ -1,0 +1,75 @@
+isFictionalPrototype: false
+id: tcn:org:seven-summit-treks
+slug: seven-summit-treks
+brandName: Seven Summit Treks
+legalName: null
+aliasNames:
+  - SST
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (public street address not listed in audited snippet)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.sevensummittreks.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 16
+heliSupportStatus: company_disclosed
+pricingTransparency: quote_only
+completenessPct: 68
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Seven Summit Treks is one of Nepal's largest commercial mountaineering and expedition operators, listed on the TAAN member directory and headquartered in Kathmandu with custom quote-only pricing across 8,000-meter climbs and major Himalayan treks."
+strengths:
+  - "Listed as a verified member on the TAAN active directory"
+  - "Extensive high-altitude logistics capacity for 8,000m climbs and remote expeditions"
+limitations:
+  - "Quote-only pricing with no standardized fixed online USD EBC package table"
+  - "High-volume expedition focus may feel less intimate for standard teahouse trekkers"
+bestSuitedFor:
+  - "Experienced trekkers and climbers comparing Nepal's major expedition logistics providers"
+notIdealFor:
+  - "Budget teahouse trekkers wanting instant published online USD rate comparisons"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - helicopter-supported
+travelerSegments:
+  - mountaineers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-26"
+    notes: "Listed in public TAAN member search results."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-sst-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-sst-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.sevensummittreks.com

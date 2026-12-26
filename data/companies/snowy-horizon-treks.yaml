@@ -1,0 +1,75 @@
+isFictionalPrototype: false
+id: tcn:org:snowy-horizon-treks
+slug: snowy-horizon-treks
+brandName: Snowy Horizon Treks
+legalName: null
+aliasNames:
+  - Snowy Horizon Treks & Expedition
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Thamel / Balaju, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.snowyhorizon.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: quote_only
+completenessPct: 66
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Snowy Horizon Treks is a Kathmandu-based mountaineering and trekking company listed as a verified TAAN member, organizing major Himalayan expeditions, base camp treks, and customized adventure itineraries."
+strengths:
+  - "Listed as a verified member on the TAAN active directory"
+  - "Handles both high-altitude expedition support and standard base-camp trekking"
+limitations:
+  - "Uses custom quote-only pricing rather than fixed online USD package cards"
+  - "OCR ID, porter weight policy, and weather-delay night caps need written confirmation"
+bestSuitedFor:
+  - "Experienced trekkers and climbers requesting bespoke Nepal expedition quotes"
+notIdealFor:
+  - "Travelers preferring instant published online USD cost comparisons"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - mountaineers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-26"
+    notes: "Listed in public TAAN member search results."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-sht-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-sht-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.snowyhorizon.com

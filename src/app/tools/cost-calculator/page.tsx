@@ -9,7 +9,7 @@ import { formatUsd, getSiteUrl } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Nepal Trek Cost Calculator — Estimate Your True All-In Price",
   description:
-    "Interactive 14-point Nepal trekking cost calculator. Enter any agency quote, toggle included vs. excluded items (Ramechhap, meals, tips, permits), and benchmark against 40 real operators.",
+    "Interactive 14-point Nepal trekking cost calculator. Enter any agency quote, toggle included vs. excluded items (Ramechhap, meals, tips, permits), and benchmark against real operators.",
   alternates: { canonical: "/tools/cost-calculator/" },
 };
 

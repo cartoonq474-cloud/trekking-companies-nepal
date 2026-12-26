@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:satori-adventures
+slug: satori-adventures
+brandName: Satori Adventures
+legalName: null
+aliasNames:
+  - Satori Adventures Nepal
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Naya Bazaar
+hqCountry: NP
+officeAddress: "Naya Bazaar, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.satoriadventuresnepal.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Satori Adventures is a Naya Bazaar, Kathmandu-based mountaineering and trekking agency offering technical expeditions, peak climbing, and classic Himalayan treks with quote-based pricing and stated TAAN affiliation."
+strengths:
+  - "Publishes a Kathmandu neighborhood location (Naya Bazaar) and stated TAAN affiliation"
+  - "Handles both technical peak climbs and conventional teahouse treks"
+limitations:
+  - "Quote-only pricing without fixed online benchmark package cards"
+  - "TAAN directory number and OCR ID pending independent verification"
+bestSuitedFor:
+  - "Trekkers and aspiring peak climbers requesting custom itineraries from Kathmandu"
+notIdealFor:
+  - "Travelers looking for instant published online USD package comparisons"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - mountaineers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-satori-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-satori-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-satori-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.satoriadventuresnepal.com

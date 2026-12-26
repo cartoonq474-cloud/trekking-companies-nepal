@@ -1,0 +1,72 @@
+isFictionalPrototype: false
+id: tcn:org:8k-expeditions
+slug: 8k-expeditions
+brandName: 8K Expeditions
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://8kexpeditions.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: quote_only
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "8K Expeditions is a Kathmandu-based mountaineering and adventure operator focused on high-altitude Himalayan peaks, peak climbing, and customized trekking departures with quote-based pricing and stated TAAN affiliation."
+strengths:
+  - "Strong focus on technical Himalayan expeditions, climbing peaks, and high-altitude support"
+  - "Discloses TAAN affiliation on its official website"
+limitations:
+  - "No standardized fixed USD teahouse package pricing published in reviewed pages"
+  - "TAAN directory number and OCR registration ID pending independent lookup"
+bestSuitedFor:
+  - "Climbers and high-altitude trekkers requesting custom expedition or base-camp support quotes"
+notIdealFor:
+  - "Travelers looking for budget published group rates on shorter teahouse treks"
+routeSlugs:
+  - everest-base-camp
+  - manaslu-circuit
+  - annapurna-base-camp
+  - langtang-valley
+specializations:
+  - private-trekking
+  - helicopter-supported
+travelerSegments:
+  - mountaineers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-8k-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-8k-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-8k-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://8kexpeditions.com

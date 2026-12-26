@@ -7,7 +7,7 @@ export function PrototypeBanner() {
       role="status"
     >
       <div className="tcn-container">
-        Checked 25 December 2026 from public sources. Spot a mistake?{" "}
+        Checked 26 December 2026 from public sources. Spot a mistake?{" "}
         <Link href="/editorial/corrections/" className="underline hover:text-slateBrand">
           Tell us
         </Link>

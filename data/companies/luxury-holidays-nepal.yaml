@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:luxury-holidays-nepal
+slug: luxury-holidays-nepal
+brandName: Luxury Holidays Nepal
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.luxuryholidaynepal.com
+budgetTier: luxury
+lodgeTier: true_luxury_lodge
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: false
+groupSizeMin: 1
+groupSizeMax: 8
+heliSupportStatus: company_disclosed
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Luxury Holidays Nepal is a Kathmandu-based luxury specialist publishing starting USD rates for high-comfort mountain lodge and private helicopter-assisted Everest Base Camp ($4,000+ USD) and Annapurna treks ($2,100–$7,500 USD)."
+strengths:
+  - "Publishes starting USD pricing for luxury lodge and helicopter-assisted itineraries"
+  - "Offers private, tailored Khumbu and Annapurna high-comfort packages"
+limitations:
+  - "Exact lodge property names village by village above 4,000m must be confirmed in writing"
+  - "OCR and TAAN registry numbers pending direct public directory lookup"
+bestSuitedFor:
+  - "Luxury and private travelers comparing direct-local Everest lodge and helicopter options"
+notIdealFor:
+  - "Budget trekkers or solo travelers seeking low-cost group departures"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+specializations:
+  - luxury-trekking
+  - private-trekking
+  - helicopter-supported
+travelerSegments:
+  - luxury-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-lhn-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-lhn-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-lhn-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.luxuryholidaynepal.com

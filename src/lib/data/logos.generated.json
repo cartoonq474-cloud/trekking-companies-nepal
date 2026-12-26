@@ -173,6 +173,102 @@
     "kind": "apple-touch-icon",
     "fetchedAt": "2026-12-25"
   },
+  "8k-expeditions": {
+    "file": "/logos/8k-expeditions.png",
+    "sourceUrl": "https://8kexpeditions.com/favicon.ico/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "breeze-adventure": {
+    "file": "/logos/breeze-adventure.png",
+    "sourceUrl": "https://media.breezeadventure.com/themes/images/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "coretreks": {
+    "file": "/logos/coretreks.png",
+    "sourceUrl": "https://www.coretreks.com/wp-content/uploads/2024/07/cropped-favicon-180x180.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "high-camp-adventure": {
+    "file": "/logos/high-camp-adventure.png",
+    "sourceUrl": "https://highcampadventure.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "himalayan-masters": {
+    "file": "/logos/himalayan-masters.svg",
+    "sourceUrl": "https://himalayan-masters.com/wp-content/themes/himalayan-masters/images/favicon.svg",
+    "kind": "icon-svg",
+    "fetchedAt": "2026-12-25"
+  },
+  "himalayan-social-journey": {
+    "file": "/logos/himalayan-social-journey.svg",
+    "sourceUrl": "https://hsj.com.np/api/favicon?id=2487",
+    "kind": "icon-svg",
+    "fetchedAt": "2026-12-25"
+  },
+  "kailash-himalaya-trek": {
+    "file": "/logos/kailash-himalaya-trek.webp",
+    "sourceUrl": "https://www.kailashhimalaya.com/storage/logos/37kKxd638u1EsPKMUhSwLW9kBpqTO74LCRQqcaVV.webp",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "kandoo-adventures": {
+    "file": "/logos/kandoo-adventures.png",
+    "sourceUrl": "https://www.kandooadventures.com/front/ico/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "luxury-holidays-nepal": {
+    "file": "/logos/luxury-holidays-nepal.png",
+    "sourceUrl": "https://luxuryholidaynepal.com/apple-icon.png?apple-icon.3t3ho0nv3t1uf.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "nepal-mother-house-treks": {
+    "file": "/logos/nepal-mother-house-treks.png",
+    "sourceUrl": "https://nepalmotherhousetreks.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "peregrine-treks": {
+    "file": "/logos/peregrine-treks.webp",
+    "sourceUrl": "https://peregrinetreks.com/wp-content/uploads/2024/10/cropped-peregrine-favicon-204x204.webp",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "rugged-trails-nepal": {
+    "file": "/logos/rugged-trails-nepal.png",
+    "sourceUrl": "https://ruggedtrailsnepal.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "satori-adventures": {
+    "file": "/logos/satori-adventures.png",
+    "sourceUrl": "https://www.satoriadventuresnepal.com/public/uploads/satori-favicon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "seven-summit-treks": {
+    "file": "/logos/seven-summit-treks.svg",
+    "sourceUrl": "https://www.sevensummittreks.com/themes-assets/images/new-logo.svg",
+    "kind": "img-logo",
+    "fetchedAt": "2026-12-25"
+  },
+  "swotah-travel": {
+    "file": "/logos/swotah-travel.webp",
+    "sourceUrl": "https://www.swotahtravel.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
+  "welcome-nepal-treks": {
+    "file": "/logos/welcome-nepal-treks.png",
+    "sourceUrl": "https://welcomenepaltreks.com/apple-touch-icon.png",
+    "kind": "apple-touch-icon",
+    "fetchedAt": "2026-12-25"
+  },
   "_failures": {
     "3-sisters-adventure-trekking": "all candidates failed (root-apple-touch-icon:ct=text/html)",
     "green-forest-treks": "all candidates failed (root-apple-touch-icon:404)",
@@ -184,6 +280,10 @@
     "world-expeditions": "all candidates failed (root-apple-touch-icon:404)",
     "explore-worldwide": "removed: fetched ABTOT partner badge instead of brand logo",
     "g-adventures": "removed: white-text SVG wordmark invisible on light background",
-    "magic-himalaya-treks": "removed: low-res pixelated favicon"
+    "magic-himalaya-treks": "removed: low-res pixelated favicon",
+    "mountain-kingdoms": "all candidates failed (apple-touch-icon:too small (353 bytes), icon-svg:404, root-apple-touch-icon:404)",
+    "snowy-horizon-treks": "HTML fetch failed: fetch failed",
+    "alpine-club-of-himalaya": "removed: fetched Bookmundi reviews partner badge instead of brand logo",
+    "nepal-social-treks": "removed: low-res 64x56 pixelated icon"
   }
 }

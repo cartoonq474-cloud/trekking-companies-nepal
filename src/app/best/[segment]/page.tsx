@@ -215,7 +215,7 @@ export default async function BestSegmentHubPage({
                 How companies qualify for this list
               </h2>
               <span className="text-xs text-slate-500">
-                Checked 25 December 2026 from public sources · Nobody pays to be listed or ranked
+                Checked 26 December 2026 from public sources · Nobody pays to be listed or ranked
               </span>
             </div>
             <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-slate-700 leading-relaxed">

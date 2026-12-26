@@ -32,7 +32,7 @@ export async function generateMetadata({
   return {
     title: "Nepal Trekking Company Credential Checker",
     description:
-      "Search 40 Nepal and international trekking operators to inspect TAAN, TAAN Gandaki, NMA, OCR, NRB FX, UK CAA ATOL, ABTA, ABTOT, and B-Corp statuses with primary registry links.",
+      "Search Nepal and international trekking operators to inspect TAAN, TAAN Gandaki, NMA, OCR, NRB FX, UK CAA ATOL, ABTA, ABTOT, and B-Corp statuses with primary registry links.",
     alternates: { canonical: "/verify/" },
     robots: hasParams ? { index: false, follow: true } : { index: true, follow: true },
   };

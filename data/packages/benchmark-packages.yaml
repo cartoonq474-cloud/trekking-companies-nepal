@@ -1415,3 +1415,611 @@
     customary_tips: excluded
   sourceId: src-explore-site
   verifiedAt: "2026-12-25"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hsj-ebc-2027
+  companySlug: himalayan-social-journey
+  routeSlug: everest-base-camp
+  seasonYear: "2026-2027"
+  packageName: 14-Day Standard Everest Base Camp Trek
+  advertisedPriceUsd: 1295
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: "1:2"
+  weatherDelayPolicyNote: "Not publicly documented in reviewed snippets — confirm Lukla/Ramechhap delay nights in writing before deposit."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: not_documented
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hsj-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:wnt-ebc-2027
+  companySlug: welcome-nepal-treks
+  routeSlug: everest-base-camp
+  seasonYear: "2026-2027"
+  packageName: 14-Day Everest Base Camp Trek (Published Range Midpoint)
+  advertisedPriceUsd: 1350
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Not publicly documented in reviewed snippets — request written confirmation of weather-delay hotel liability."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: not_documented
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-wnt-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nst-ebc-2027
+  companySlug: nepal-social-treks
+  routeSlug: everest-base-camp
+  seasonYear: "2026-2027"
+  packageName: 14-Day Everest Base Camp Standard Trek
+  advertisedPriceUsd: 1550
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Not publicly documented in reviewed snippets — confirm Ramechhap transfer & extra-night caps in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: not_documented
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nst-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:breeze-ebc-2027
+  companySlug: breeze-adventure
+  routeSlug: everest-base-camp
+  seasonYear: "2026-2027"
+  packageName: 14-Day Classic Everest Base Camp Trek
+  advertisedPriceUsd: 1350
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Standard package starts around $1,300+; luxury helicopter options listed separately ($3,500–$5,200). Confirm delay terms in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: not_documented
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-breeze-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:lhn-ebc-2027
+  companySlug: luxury-holidays-nepal
+  routeSlug: everest-base-camp
+  seasonYear: "2026-2027"
+  packageName: 14-Day Luxury Everest Base Camp Trek (Starting Rate)
+  advertisedPriceUsd: 4000
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: true_luxury_lodge
+  porterRatio: null
+  weatherDelayPolicyNote: "Luxury packages vary sharply with helicopter return and lodge tier — verify exact property names & delay nights in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: not_documented
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-lhn-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:swotah-ebc-2027
+  companySlug: swotah-travel
+  routeSlug: everest-base-camp
+  seasonYear: "2026-2027"
+  packageName: 14-Day Everest Base Camp Trek (Group Departure)
+  advertisedPriceUsd: 1620
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: upgraded_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Publishes separate group ($1,620) and private ($2,150) tiers. Verify Ramechhap transfer and weather-delay night caps in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: not_documented
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-swotah-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:peregrine-ebc-2027
+  companySlug: peregrine-treks
+  routeSlug: everest-base-camp
+  seasonYear: "2026-2027"
+  packageName: 15-Day Everest Base Camp Trek (Published Range Midpoint)
+  advertisedPriceUsd: 1450
+  pricingBasis: group_per_person
+  durationDays: 15
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Not publicly documented in reviewed snippets — confirm Lukla/Ramechhap transfer and extra night policy prior to booking."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: not_documented
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-peregrine-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nmht-ebc-2027
+  companySlug: nepal-mother-house-treks
+  routeSlug: everest-base-camp
+  seasonYear: "2026-2027"
+  packageName: 14-Day Everest Base Camp Trek (Starting Rate)
+  advertisedPriceUsd: 1500
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 2
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Not publicly documented in reviewed snippets — confirm Ramechhap transfer & weather-delay liability before deposit."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: not_documented
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nmht-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hm-ac-2027
+  companySlug: himalayan-masters
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 14-Day Annapurna Circuit Trek
+  advertisedPriceUsd: 995
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Overland trailhead route; verify jeep vs. bus upgrade costs and hotel nights in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hm-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:coretreks-ac-2027
+  companySlug: coretreks
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 16-Day Annapurna Circuit Extended Trek
+  advertisedPriceUsd: 1628
+  pricingBasis: group_per_person
+  durationDays: 16
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: upgraded_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Overland route; confirm exact Pokhara/Kathmandu hotel nights and transport mode prior to deposit."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-coretreks-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:swotah-ac-2027
+  companySlug: swotah-travel
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 14-Day Annapurna Circuit Trek (Group Departure)
+  advertisedPriceUsd: 1230
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Publishes group ($1,230) and private ($1,790) departures — confirm transport and city hotel inclusions."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: included
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-swotah-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hca-ac-2027
+  companySlug: high-camp-adventure
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 15-Day Annapurna Circuit Trek (Starting Rate)
+  advertisedPriceUsd: 899
+  pricingBasis: group_per_person
+  durationDays: 15
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Starting rate; verify seasonal jeep/bus options and exact trail meal inclusion before booking."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hca-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nmht-ac-2027
+  companySlug: nepal-mother-house-treks
+  routeSlug: annapurna-circuit
+  seasonYear: "2026-2027"
+  packageName: 14-Day Annapurna Circuit Trek (Starting Rate)
+  advertisedPriceUsd: 715
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Budget starting rate; confirm whether daily trail meals, jeep legs, and Pokhara hotels are extra."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nmht-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:ach-abc-2027
+  companySlug: alpine-club-of-himalaya
+  routeSlug: annapurna-base-camp
+  seasonYear: "2026-2027"
+  packageName: 11-Day Annapurna Base Camp Trek (Starting Rate)
+  advertisedPriceUsd: 1199
+  pricingBasis: group_per_person
+  durationDays: 11
+  acclimatizationDays: 0
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Confirm Pokhara round-trip transport (tourist bus vs. flight) and city hotel nights in writing."
+  inclusions:
+    domestic_flights: not_documented
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-ach-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:ach-manaslu-2027
+  companySlug: alpine-club-of-himalaya
+  routeSlug: manaslu-circuit
+  seasonYear: "2026-2027"
+  packageName: 13-Day Manaslu Circuit Trek (Starting Rate)
+  advertisedPriceUsd: 1449
+  pricingBasis: group_per_person
+  durationDays: 13
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Confirm single-applicant March 2026 RAP permit filing and overland jeep vs. bus trailhead transport."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-ach-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hca-manaslu-2027
+  companySlug: high-camp-adventure
+  routeSlug: manaslu-circuit
+  seasonYear: "2026-2027"
+  packageName: 14-Day Manaslu Circuit Trek (Group Midpoint $1,099–$1,399)
+  advertisedPriceUsd: 1199
+  pricingBasis: group_per_person
+  durationDays: 14
+  acclimatizationDays: 1
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Group-size tiers run from $1,099 (larger group) to $1,399 (solo); verify seasonal RAP fee tier in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hca-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:ach-langtang-2027
+  companySlug: alpine-club-of-himalaya
+  routeSlug: langtang-valley
+  seasonYear: "2026-2027"
+  packageName: 10-Day Langtang Valley Trek
+  advertisedPriceUsd: 899
+  pricingBasis: group_per_person
+  durationDays: 10
+  acclimatizationDays: 0
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Overland drive to Syabrubesi; verify private jeep vs. public bus inclusion prior to deposit."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: included
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: included
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-ach-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:hca-langtang-2027
+  companySlug: high-camp-adventure
+  routeSlug: langtang-valley
+  seasonYear: "2026-2027"
+  packageName: 10-Day Langtang Valley Trek (Starting Rate)
+  advertisedPriceUsd: 399
+  pricingBasis: group_per_person
+  durationDays: 10
+  acclimatizationDays: 0
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Low starting price — confirm explicitly whether daily trail meals, porter support, and private transport are excluded."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: not_documented
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-hca-site
+  verifiedAt: "2026-12-26"
+
+- isFictionalPrototype: false
+  id: tcn:pkg:nmht-langtang-2027
+  companySlug: nepal-mother-house-treks
+  routeSlug: langtang-valley
+  seasonYear: "2026-2027"
+  packageName: 9-Day Langtang Valley Trek (Starting Rate)
+  advertisedPriceUsd: 450
+  pricingBasis: group_per_person
+  durationDays: 9
+  acclimatizationDays: 0
+  singleSupplementUsd: null
+  lodgeTier: standard_teahouse
+  porterRatio: null
+  weatherDelayPolicyNote: "Budget starting rate — confirm trail meal inclusion, porter support, and Syabrubesi transport mode in writing."
+  inclusions:
+    domestic_flights: included
+    ramechhap_transfer: included
+    weather_delay_coverage: not_documented
+    permits: included
+    trail_meals: not_documented
+    kathmandu_hotel: not_documented
+    airport_transfers: not_documented
+    licensed_guide: included
+    porter_support: not_documented
+    staff_insurance: not_documented
+    gear_loan: not_documented
+    drinking_water: not_documented
+    trail_extras: excluded
+    customary_tips: excluded
+  sourceId: src-nmht-site
+  verifiedAt: "2026-12-26"

@@ -1,0 +1,75 @@
+isFictionalPrototype: false
+id: tcn:org:swotah-travel
+slug: swotah-travel
+brandName: Swotah Travel
+legalName: null
+aliasNames:
+  - Swotah Travel and Adventure
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.swotahtravel.com
+budgetTier: mid_range
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_itemized
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Swotah Travel is a Kathmandu-based direct Nepal trekking operator publishing clear side-by-side group and private departure pricing for both Everest Base Camp ($1,620 group / $2,150 private) and Annapurna Circuit ($1,230 group / $1,790 private)."
+strengths:
+  - "Publishes separate group vs. private USD pricing across EBC and Annapurna Circuit"
+  - "Strong digital booking clarity for direct Kathmandu operator comparison"
+limitations:
+  - "OCR and TAAN registration IDs pending direct public directory lookup"
+  - "Exact Ramechhap transfer and weather-delay night policies require written confirmation"
+bestSuitedFor:
+  - "Trekkers deciding between joining a small group vs. booking privately with the same local agency"
+notIdealFor:
+  - "Travelers seeking UK ATOL or Western home-country package insolvency protection"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-swotah-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-swotah-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-swotah-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.swotahtravel.com

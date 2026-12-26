@@ -14,7 +14,7 @@ import { getSiteUrl } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "Nepal Trekking Company Finder — Match Operators to Your Trek",
   description:
-    "Match your route, budget, operator ownership preference, and traveler requirements against 40 real Nepal trekking companies using transparent rules — zero paid placements.",
+    "Match your route, budget, operator ownership preference, and traveler requirements against real Nepal trekking companies using transparent rules — zero paid placements.",
   alternates: { canonical: "/tools/company-finder/" },
 };
 

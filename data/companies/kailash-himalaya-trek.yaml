@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:kailash-himalaya-trek
+slug: kailash-himalaya-trek
+brandName: Kailash Himalaya Trek
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Bag Bazzar
+hqCountry: NP
+officeAddress: "Bag Bazzar / Jawalakhel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.kailashhimalaya.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 66
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Kailash Himalaya Trek is a long-standing Kathmandu trekking and adventure agency verified on the TAAN member directory, specializing in Nepal trekking, cultural tours, and cross-border Tibet (Kailash Mansarovar) and Bhutan trips."
+strengths:
+  - "Listed as a verified member on the TAAN active directory"
+  - "Broad regional footprint across Nepal, Tibet (Kailash), and Bhutan"
+limitations:
+  - "Quote-only pricing without fixed online USD EBC package rates"
+  - "Porter load limit and Lukla weather-delay liability require written confirmation"
+bestSuitedFor:
+  - "Travelers combining classic Nepal trekking with Tibet or Bhutan overland extensions"
+notIdealFor:
+  - "Budget trekkers wanting instant published online USD rate tables"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-26"
+    notes: "Listed in public TAAN member search results."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-kht-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-kht-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.kailashhimalaya.com

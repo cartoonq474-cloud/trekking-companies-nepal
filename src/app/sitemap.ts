@@ -7,7 +7,7 @@ import { getSiteUrl } from "@/lib/utils";
 export default function sitemap(): MetadataRoute.Sitemap {
   const siteUrl = getSiteUrl();
   const dataset = loadDataset();
-  const today = "2026-12-25";
+  const today = "2026-12-26";
 
   const staticPaths = [
     "/",

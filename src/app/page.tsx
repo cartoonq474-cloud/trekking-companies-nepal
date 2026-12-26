@@ -298,7 +298,7 @@ export default function HomePage() {
           </div>
         </div>
         <p className="text-xs text-slate-500 mt-3 text-center sm:text-right">
-          Last checked 25 December 2026 from public sources ·{" "}
+          Last checked 26 December 2026 from public sources ·{" "}
           <Link href="/methodology/" className="text-tealBrand hover:underline">
             How we check
           </Link>

@@ -333,3 +333,163 @@
   archiveSnapshotPath: null
   capturedAt: "2026-12-25"
   notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-hsj-site
+  sourceType: company_website
+  title: "Himalayan Social Journey — Official Website & EBC Package Page"
+  sourceUrl: https://www.hsj.com.np
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-wnt-site
+  sourceType: company_website
+  title: "Welcome Nepal Treks — Official Website & EBC Listing"
+  sourceUrl: https://www.welcomenepaltreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-nst-site
+  sourceType: company_website
+  title: "Nepal Social Treks — Official Website & EBC Listing"
+  sourceUrl: https://www.nepalsocialtreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-breeze-site
+  sourceType: company_website
+  title: "Breeze Adventure — Official Website & Everest Packages"
+  sourceUrl: https://www.breezeadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-hm-site
+  sourceType: company_website
+  title: "Himalayan Masters — Official Website & Annapurna Circuit Listing"
+  sourceUrl: https://www.himalayan-masters.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-lhn-site
+  sourceType: company_website
+  title: "Luxury Holidays Nepal — Official Website & Luxury Trek Packages"
+  sourceUrl: https://www.luxuryholidaynepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-coretreks-site
+  sourceType: company_website
+  title: "CoreTreks — Official Website & Annapurna Circuit Listing"
+  sourceUrl: https://www.coretreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-swotah-site
+  sourceType: company_website
+  title: "Swotah Travel — Official Website & Nepal Trek Packages"
+  sourceUrl: https://www.swotahtravel.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-sst-site
+  sourceType: company_website
+  title: "Seven Summit Treks — Official Website & TAAN Listing"
+  sourceUrl: https://www.sevensummittreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-8k-site
+  sourceType: company_website
+  title: "8K Expeditions — Official Website & Expedition Profile"
+  sourceUrl: https://8kexpeditions.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-satori-site
+  sourceType: company_website
+  title: "Satori Adventures — Official Website & Expedition Profile"
+  sourceUrl: https://www.satoriadventuresnepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-kht-site
+  sourceType: company_website
+  title: "Kailash Himalaya Trek — Official Website & TAAN Listing"
+  sourceUrl: https://www.kailashhimalaya.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-sht-site
+  sourceType: company_website
+  title: "Snowy Horizon Treks — Official Website & TAAN Listing"
+  sourceUrl: https://www.snowyhorizon.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-ach-site
+  sourceType: company_website
+  title: "Alpine Club of Himalaya — Official Website & Multi-Route Listings"
+  sourceUrl: https://alpineclubofhimalaya.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-hca-site
+  sourceType: company_website
+  title: "High Camp Adventure — Official Website & Trekking Packages"
+  sourceUrl: https://www.highcampadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-peregrine-site
+  sourceType: company_website
+  title: "Peregrine Treks & Expedition — Official Website & Trek Packages"
+  sourceUrl: https://peregrinetreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-rtn-site
+  sourceType: company_website
+  title: "Rugged Trails Nepal — Official Website & Trek Listings"
+  sourceUrl: https://www.ruggedtrailsnepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-nmht-site
+  sourceType: company_website
+  title: "Nepal Mother House Treks — Official Website & Multi-Route Packages"
+  sourceUrl: https://www.nepalmotherhousetreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-kandoo-site
+  sourceType: company_website
+  title: "Kandoo Adventures — Official Website & Nepal Operations"
+  sourceUrl: https://www.kandooadventures.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-mk-site
+  sourceType: company_website
+  title: "Mountain Kingdoms — Official Website & UK ATOL Disclosures"
+  sourceUrl: https://www.mountainkingdoms.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Public internet & registry desk review (2026-12-26)."

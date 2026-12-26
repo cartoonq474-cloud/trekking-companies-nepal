@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:mountain-kingdoms
+slug: mountain-kingdoms
+brandName: Mountain Kingdoms
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: intl_reseller_dmc
+foundedYear: null
+hqCity: Gloucestershire
+hqNeighborhood: null
+hqCountry: GB
+officeAddress: "Gloucestershire, United Kingdom"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.mountainkingdoms.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 2
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Mountain Kingdoms is a UK-based Himalayan trekking specialist offering ATOL-protected flight-inclusive and land-only Nepal trips executed alongside local Nepali ground partners, typically priced around $2,500–$4,500+ USD equivalent."
+strengths:
+  - "Discloses UK ATOL protection for flight-inclusive departures"
+  - "Long-standing British specialist focused on Himalayan trekking itineraries"
+limitations:
+  - "Priced primarily in GBP with higher international brand overhead than direct Kathmandu agencies"
+  - "ATOL certificate number and named Nepal ground partner pending direct verification"
+bestSuitedFor:
+  - "UK and European travelers prioritizing ATOL-protected flight-inclusive Nepal holidays"
+notIdealFor:
+  - "Price-sensitive travelers booking land-only directly from Kathmandu"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+disclosedGroundPartner: "Local Nepal ground partners (name not disclosed in reviewed snippets)"
+credentials:
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-mk-site
+    verifiedAt: "2026-12-26"
+    notes: "ATOL protection disclosed on website; confirm live CAA number before deposit."
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-mk-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mk-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.mountainkingdoms.com

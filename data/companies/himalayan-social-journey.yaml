@@ -1,0 +1,82 @@
+isFictionalPrototype: false
+id: tcn:org:himalayan-social-journey
+slug: himalayan-social-journey
+brandName: Himalayan Social Journey
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.hsj.com.np
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: published_summary
+completenessPct: 58
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Himalayan Social Journey is a Kathmandu-based direct Nepal trekking operator publishing accessible group-joining Everest Base Camp pricing starting from $1,295 USD for a 14-day itinerary, alongside luxury and helicopter add-on departures."
+strengths:
+  - "Publishes accessible direct-local 14-day Everest Base Camp starting pricing ($1,295 USD)"
+  - "Offers standard teahouse, luxury lodge, and helicopter-supported EBC variations"
+limitations:
+  - "OCR CAMIS corporate registration ID and TAAN directory number not yet matched publicly"
+  - "Ramechhap transfer and weather-delay extra night liability should be confirmed in writing"
+bestSuitedFor:
+  - "Budget and value-focused trekkers comparing direct Kathmandu Everest Base Camp quotes"
+notIdealFor:
+  - "Travelers requiring UK ATOL or overseas package insolvency bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - budget-travelers
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-hsj-site
+    verifiedAt: "2026-12-26"
+    notes: "Pending direct TAAN member directory lookup."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-hsj-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-hsj-site
+    verifiedAt: "2026-12-26"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented — confirm extra night costs in writing before deposit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-hsj-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.hsj.com.np

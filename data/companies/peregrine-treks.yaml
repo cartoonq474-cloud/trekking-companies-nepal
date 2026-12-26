@@ -1,0 +1,79 @@
+isFictionalPrototype: false
+id: tcn:org:peregrine-treks
+slug: peregrine-treks
+brandName: Peregrine Treks
+legalName: null
+aliasNames:
+  - Peregrine Treks & Expedition
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://peregrinetreks.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 60
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Peregrine Treks & Expedition is a Kathmandu-based direct Nepal operator offering 15-day Everest Base Camp departures typically priced between $1,200 and $1,600+ USD alongside shorter Annapurna treks, disclosing TAAN and NMA affiliations."
+strengths:
+  - "Discloses Nepal Government, NTB, TAAN, and NMA affiliations on its public site"
+  - "Offers broad catalog spanning short Annapurna treks to classic 15-day EBC itineraries"
+limitations:
+  - "TAAN directory listing number and OCR registration ID pending public portal corroboration"
+  - "Weather-delay hotel liability and porter weight cap require written confirmation"
+bestSuitedFor:
+  - "Mid-range trekkers comparing direct Kathmandu 15-day Everest Base Camp itineraries"
+notIdealFor:
+  - "Travelers requiring UK ATOL or home-country insolvency protection"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-peregrine-site
+    verifiedAt: "2026-12-26"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-peregrine-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-peregrine-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-peregrine-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://peregrinetreks.com

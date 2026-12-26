@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:alpine-club-of-himalaya
+slug: alpine-club-of-himalaya
+brandName: Alpine Club of Himalaya
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://alpineclubofhimalaya.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_itemized
+completenessPct: 64
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Alpine Club of Himalaya is a Kathmandu-based operator publishing direct multi-route USD pricing across Annapurna Base Camp ($1,199+), Manaslu Circuit ($1,449+), and Langtang Valley ($899) alongside classic Khumbu itineraries."
+strengths:
+  - "Publishes direct USD pricing across Annapurna, Manaslu, and Langtang itineraries"
+  - "Clear starting rate ranges for group vs. smaller departure tiers"
+limitations:
+  - "OCR and TAAN member IDs pending direct public directory corroboration"
+  - "Transport mode and porter weight limits should be confirmed in writing"
+bestSuitedFor:
+  - "Mid-range trekkers comparing published Manaslu, Annapurna Base Camp, and Langtang rates"
+notIdealFor:
+  - "Travelers seeking UK ATOL bonding or verified luxury lodge brands"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ach-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ach-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-ach-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://alpineclubofhimalaya.com

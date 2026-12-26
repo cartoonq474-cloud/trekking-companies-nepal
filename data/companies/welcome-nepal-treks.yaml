@@ -1,0 +1,73 @@
+isFictionalPrototype: false
+id: tcn:org:welcome-nepal-treks
+slug: welcome-nepal-treks
+brandName: Welcome Nepal Treks
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.welcomenepaltreks.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 55
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Welcome Nepal Treks is a Kathmandu-based Nepal operator publishing seasonal 14-day Everest Base Camp package pricing typically spanning $1,300–$1,600+ USD alongside classic Annapurna, Manaslu, and Langtang itineraries."
+strengths:
+  - "Publishes direct Kathmandu pricing ranges across major Nepal trekking routes"
+  - "Supports both private departures and group-size adjustments"
+limitations:
+  - "Public OCR, TAAN, and NMA listing IDs are not yet independently corroborated"
+  - "Exact Ramechhap transfer and delay-night caps require written confirmation"
+bestSuitedFor:
+  - "Mid-range travelers comparing multiple direct Kathmandu EBC quotes"
+notIdealFor:
+  - "Travelers needing home-country insolvency protection such as UK ATOL"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-wnt-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-wnt-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-wnt-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.welcomenepaltreks.com

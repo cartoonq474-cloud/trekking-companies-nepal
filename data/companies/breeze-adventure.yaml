@@ -1,0 +1,74 @@
+isFictionalPrototype: false
+id: tcn:org:breeze-adventure
+slug: breeze-adventure
+brandName: Breeze Adventure
+legalName: null
+aliasNames: []
+profileTier: tier1_registry
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.breezeadventure.com
+budgetTier: mid_range
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: published_summary
+completenessPct: 58
+indexable: true
+lastFullAuditAt: "2026-12-26"
+editorialSummary: "Breeze Adventure is a Kathmandu-based operator spanning standard Everest Base Camp departures (starting around $1,300+ USD) through higher-comfort 11-day luxury helicopter-supported itineraries ($3,500–$5,200 USD)."
+strengths:
+  - "Covers both standard teahouse EBC and helicopter-supported luxury options"
+  - "Publishes indicative USD pricing tiers upfront on its website"
+limitations:
+  - "OCR and TAAN registration IDs are not yet independently matched on public portals"
+  - "City hotel nights, Ramechhap transfers, and weather-delay policies need written confirmation"
+bestSuitedFor:
+  - "Travelers comparing standard vs. helicopter-return Everest Base Camp upgrades from one agency"
+notIdealFor:
+  - "Travelers requiring overseas insolvency bonding (ATOL/ABTOT)"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+  - helicopter-supported
+travelerSegments:
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-breeze-site
+    verifiedAt: "2026-12-26"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-breeze-site
+    verifiedAt: "2026-12-26"
+claims:
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed snippets"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-breeze-site
+    verifiedAt: "2026-12-26"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.breezeadventure.com

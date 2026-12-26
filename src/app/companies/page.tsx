@@ -11,8 +11,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const params = await searchParams;
   const hasParams = Object.keys(params).length > 0;
+  const count = loadDataset().companies.length;
   return {
-    title: "Nepal Trekking Companies Directory — Compare 40 Operators",
+    title: `Nepal Trekking Companies Directory — Compare ${count} Operators`,
     description:
       "Search, filter and compare local and international trekking companies operating in Nepal across Everest, Annapurna, Manaslu and Langtang using public records and estimated all-in costs.",
     alternates: { canonical: "/companies/" },
@@ -72,7 +73,7 @@ export default async function CompaniesDirectoryPage({
             <span>
               <strong className="text-teal-300 font-semibold">0</strong> paid placements
             </span>
-            <span className="text-slate-400 sm:ml-auto">Last checked 25 December 2026</span>
+            <span className="text-slate-400 sm:ml-auto">Last checked 26 December 2026</span>
           </div>
         </div>
       </header>
