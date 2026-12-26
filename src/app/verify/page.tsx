@@ -10,7 +10,9 @@ import {
   formatCountryName,
   formatOperatorRole,
 } from "@/lib/data/companyProfile";
-import { loadDataset } from "@/lib/data/repository";
+import { loadDatasetWithApprovedCompanies } from "@/lib/data/liveData";
+
+export const dynamic = "force-dynamic";
 import { buildBreadcrumbNode } from "@/lib/schema/jsonLd";
 import { getSiteUrl } from "@/lib/utils";
 
@@ -38,8 +40,8 @@ export async function generateMetadata({
   };
 }
 
-export default function CredentialCheckerPage() {
-  const dataset = loadDataset();
+export default async function CredentialCheckerPage() {
+  const dataset = await loadDatasetWithApprovedCompanies();
   const authorityById = new Map(dataset.authorities.map((a) => [a.id, a]));
   const sourceById = new Map(dataset.sources.map((s) => [s.id, s]));
 

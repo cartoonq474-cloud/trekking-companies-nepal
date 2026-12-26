@@ -39,6 +39,9 @@ const INDEXABLE_ROUTES = [
   "/editorial/independence/",
   "/editorial/corrections/",
   "/editorial/privacy-terms/",
+  "/reviews/",
+  "/write-review/",
+  "/add-company/",
 ];
 
 const TABULAR_ROUTES = new Set([
@@ -282,6 +285,66 @@ async function runChecks() {
     "POST /api/corrections/ (valid)",
     validOk,
     `HTTP ${validRes.status}, id=${validJson.id ?? "missing"}`
+  );
+
+  // Admin moderation portal must render with noindex
+  const adminRes = await fetch(`${BASE_URL}/admin/moderation/`, { redirect: "manual" });
+  const adminHtml = await adminRes.text();
+  const adminOk = adminRes.status === 200 && hasRobotsNoindex(adminHtml);
+  record(
+    "Admin Noindex",
+    "/admin/moderation/",
+    adminOk,
+    `HTTP ${adminRes.status}, noindex=${hasRobotsNoindex(adminHtml)}`
+  );
+
+  // Reviews API contract
+  const badRevRes = await fetch(`${BASE_URL}/api/reviews/`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ companyName: "x" }),
+  });
+  record("API", "POST /api/reviews/ (invalid)", badRevRes.status === 400, `HTTP ${badRevRes.status}`);
+
+  const hpRevRes = await fetch(`${BASE_URL}/api/reviews/`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ companyName: "Spam", websiteHoneypot: "https://spam.example" }),
+  });
+  record("API", "POST /api/reviews/ (honeypot)", hpRevRes.status === 200, `HTTP ${hpRevRes.status}`);
+
+  // Company submissions API contract
+  const badAddRes = await fetch(`${BASE_URL}/api/company-submissions/`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ brandName: "x" }),
+  });
+  record(
+    "API",
+    "POST /api/company-submissions/ (invalid)",
+    badAddRes.status === 400,
+    `HTTP ${badAddRes.status}`
+  );
+
+  const hpAddRes = await fetch(`${BASE_URL}/api/company-submissions/`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ brandName: "Spam", websiteHoneypot: "https://spam.example" }),
+  });
+  record(
+    "API",
+    "POST /api/company-submissions/ (honeypot)",
+    hpAddRes.status === 200,
+    `HTTP ${hpAddRes.status}`
+  );
+
+  // Admin API must reject unauthenticated requests
+  const unauthAdminRes = await fetch(`${BASE_URL}/api/admin/moderation/`, { redirect: "manual" });
+  record(
+    "API",
+    "GET /api/admin/moderation/ (unauth)",
+    unauthAdminRes.status === 401,
+    `HTTP ${unauthAdminRes.status}`
   );
 }
 

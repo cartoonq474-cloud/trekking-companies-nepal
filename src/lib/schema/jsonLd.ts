@@ -3,8 +3,9 @@ import { getSiteUrl } from "@/lib/utils";
 
 /**
  * Linked JSON-LD @graph builder for Trekking Companies Nepal (TCN).
- * HARD GUARDRAIL (Decision #27):
+ * HARD GUARDRAIL:
  * Never emit fabricated or scraped AggregateRating or Review schema types.
+ * Emit AggregateRating ONLY when an operator has >= 3 human-approved reviews.
  */
 
 export interface BreadcrumbItem {
@@ -58,10 +59,23 @@ export function buildGlobalOrgGraph() {
   };
 }
 
-export function buildCompanyProfileGraph(company: CompanyRecord, verifiedAuthorityNames: string[]) {
+export interface ReviewAggregateInput {
+  ratingValue: number;
+  reviewCount: number;
+}
+
+export function buildCompanyProfileGraph(
+  company: CompanyRecord,
+  verifiedAuthorityNames: string[],
+  reviewAggregate?: ReviewAggregateInput | null
+) {
   const siteUrl = getSiteUrl();
   const profileUrl = `${siteUrl}/companies/${company.slug}/`;
   const entityId = `${profileUrl}#agency`;
+  const emitAggregateRating =
+    reviewAggregate != null &&
+    Number.isFinite(reviewAggregate.ratingValue) &&
+    reviewAggregate.reviewCount >= 3;
 
   return {
     "@context": "https://schema.org",
@@ -97,6 +111,17 @@ export function buildCompanyProfileGraph(company: CompanyRecord, verifiedAuthori
                 "@type": "Organization",
                 name,
               })),
+            }
+          : {}),
+        ...(emitAggregateRating
+          ? {
+              aggregateRating: {
+                "@type": "AggregateRating",
+                ratingValue: Number(reviewAggregate.ratingValue.toFixed(2)),
+                reviewCount: reviewAggregate.reviewCount,
+                bestRating: 5,
+                worstRating: 1,
+              },
             }
           : {}),
         sameAs: [company.websiteUrl, ...company.externalLinks.map((l) => l.url)],

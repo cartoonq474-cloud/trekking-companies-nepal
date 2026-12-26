@@ -313,3 +313,83 @@ export const evaluationScorecards = pgTable("evaluation_scorecards", {
   pillarScoresJson: jsonb("pillar_scores_json").notNull(),
   publishedAt: text("published_at").notNull(),
 });
+
+/* 11. Moderated Traveler Reviews (strictly pending until quality-rater approval) */
+export interface ReviewSubRatings {
+  guideQuality: number | null;
+  safetyAltitude: number | null;
+  priceTransparency: number | null;
+  porterWelfare: number | null;
+  communication: number | null;
+}
+
+export const travelerReviews = pgTable("traveler_reviews", {
+  id: text("id").primaryKey(),
+  companySlug: text("company_slug"),
+  companyName: text("company_name").notNull(),
+  routeSlug: text("route_slug"),
+  routeName: text("route_name").notNull(),
+  tripMonth: integer("trip_month").notNull(),
+  tripYear: integer("trip_year").notNull(),
+  pricePaidUsd: integer("price_paid_usd"),
+  overallRating: integer("overall_rating").notNull(),
+  subRatingsJson: jsonb("sub_ratings_json").$type<ReviewSubRatings>().notNull(),
+  title: text("title").notNull(),
+  body: text("body").notNull(),
+  reviewerName: text("reviewer_name").notNull(),
+  isAnonymous: boolean("is_anonymous").notNull().default(false),
+  reviewerCountry: text("reviewer_country").notNull(),
+  reviewerEmail: text("reviewer_email").notNull(),
+  verificationNote: text("verification_note"),
+  photoUrlsJson: jsonb("photo_urls_json").$type<string[]>().notNull().default([]),
+  bookingVerified: boolean("booking_verified").notNull().default(false),
+  helpfulCount: integer("helpful_count").notNull().default(0),
+  operatorReply: text("operator_reply"),
+  status: text("status").notNull().default("pending"), // pending | approved | rejected
+  moderatorNote: text("moderator_note"),
+  moderatedAt: timestamp("moderated_at"),
+  createdAt: timestamp("created_at").defaultNow().notNull(),
+});
+
+/* 12. Moderated Company Listing Submissions (auto-publish on approval with generated slug) */
+export interface SubmittedRegistration {
+  authorityId: string;
+  regNumber?: string;
+  url?: string;
+}
+
+export const companySubmissions = pgTable(
+  "company_submissions",
+  {
+    id: text("id").primaryKey(),
+    slug: text("slug"),
+    brandName: text("brand_name").notNull(),
+    legalName: text("legal_name"),
+    websiteUrl: text("website_url").notNull(),
+    foundedYear: integer("founded_year"),
+    hqCity: text("hq_city").notNull(),
+    hqCountry: text("hq_country").notNull(),
+    officeAddress: text("office_address"),
+    operatorRole: text("operator_role").notNull(),
+    registrationsJson: jsonb("registrations_json")
+      .$type<SubmittedRegistration[]>()
+      .notNull()
+      .default([]),
+    routeSlugsJson: jsonb("route_slugs_json").$type<string[]>().notNull().default([]),
+    pricingUrl: text("pricing_url"),
+    womenLed: boolean("women_led").notNull().default(false),
+    privateAvailable: boolean("private_available").notNull().default(true),
+    smallGroupAvailable: boolean("small_group_available").notNull().default(true),
+    editorialSummary: text("editorial_summary"),
+    submitterName: text("submitter_name").notNull(),
+    submitterRole: text("submitter_role").notNull(),
+    submitterEmail: text("submitter_email").notNull(),
+    notes: text("notes"),
+    verifiedRegistrations: boolean("verified_registrations").notNull().default(false),
+    status: text("status").notNull().default("pending"), // pending | approved | rejected
+    moderatorNote: text("moderator_note"),
+    moderatedAt: timestamp("moderated_at"),
+    createdAt: timestamp("created_at").defaultNow().notNull(),
+  },
+  (table) => [uniqueIndex("company_submissions_slug_idx").on(table.slug)]
+);

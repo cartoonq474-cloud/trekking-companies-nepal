@@ -1,13 +1,15 @@
 import type { MetadataRoute } from "next";
-import { loadDataset } from "@/lib/data/repository";
+import { loadDatasetWithApprovedCompanies } from "@/lib/data/liveData";
 import { BEST_HUBS } from "@/lib/data/hubs";
 import { CURATED_MATCHUPS } from "@/lib/data/matchups";
 import { RESEARCH_STUDIES } from "@/lib/data/research";
 import { getSiteUrl } from "@/lib/utils";
 
-export default function sitemap(): MetadataRoute.Sitemap {
+export const revalidate = 300;
+
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const siteUrl = getSiteUrl();
-  const dataset = loadDataset();
+  const dataset = await loadDatasetWithApprovedCompanies();
   const today = "2026-12-26";
 
   const staticPaths = [
@@ -26,6 +28,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/editorial/independence/",
     "/editorial/corrections/",
     "/editorial/privacy-terms/",
+    "/reviews/",
+    "/write-review/",
+    "/add-company/",
     "/guides/",
     "/guides/how-to-choose-trekking-company/",
     "/guides/lukla-flight-delay-ramechhap-policy/",

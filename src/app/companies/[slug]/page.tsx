@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { CompanyLogo } from "@/components/CompanyLogo";
 import { CompareToggleButton } from "@/components/CompareToggleButton";
+import { CompanyReviewsSection } from "@/components/CompanyReviewsSection";
 import { EpistemicBadge } from "@/components/EpistemicBadge";
 import { PackageCostCard } from "@/components/PackageCostCard";
 import {
@@ -25,10 +26,18 @@ import {
   getEbcMarketContext,
   getPeerComparisons,
 } from "@/lib/data/companyProfile";
-import { getCompanyBySlug, loadDataset } from "@/lib/data/repository";
+import {
+  computeReviewSummary,
+  getApprovedReviewsForCompany,
+  getCompanyBySlugLive,
+} from "@/lib/data/liveData";
+import { loadDataset } from "@/lib/data/repository";
 import { BEST_HUBS } from "@/lib/data/hubs";
 import { buildCompanyProfileGraph } from "@/lib/schema/jsonLd";
 import { formatUsd } from "@/lib/utils";
+
+export const dynamicParams = true;
+export const revalidate = 60;
 
 export function generateStaticParams() {
   return loadDataset().companies.map((c) => ({ slug: c.slug }));
@@ -40,8 +49,9 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const company = getCompanyBySlug(slug);
-  if (!company) return { title: "Company Not Found" };
+  const result = await getCompanyBySlugLive(slug);
+  if (!result) return { title: "Company Not Found" };
+  const { company } = result;
   return {
     title: `${company.brandName} — Registrations, True Trek Costs & Policies`,
     description: company.editorialSummary,
@@ -56,15 +66,24 @@ export default async function CompanyProfilePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
-  const dataset = loadDataset();
-  const company = dataset.companies.find((c) => c.slug === slug);
-  if (!company) notFound();
+  const live = await getCompanyBySlugLive(slug);
+  if (!live) notFound();
+  const { company, dataset } = live;
+
+  const approvedReviews = await getApprovedReviewsForCompany(company.slug);
+  const reviewSummary = computeReviewSummary(approvedReviews);
 
   const profilePackages = buildProfilePackages(company);
   const ebcMarket = getEbcMarketContext(company, dataset);
   const { editorialMatchups, peers } = getPeerComparisons(company, dataset);
   const qualifyingHubs = BEST_HUBS.filter((hub) => hub.filter(company));
-  const jsonLd = buildCompanyProfileGraph(company, company.verifiedCredentialLabels);
+  const jsonLd = buildCompanyProfileGraph(
+    company,
+    company.verifiedCredentialLabels,
+    reviewSummary.count >= 3
+      ? { ratingValue: reviewSummary.avgRating, reviewCount: reviewSummary.count }
+      : null
+  );
 
   const auditDateLabel = formatAuditDate(company.lastFullAuditAt);
   const countryLabel = formatCountryName(company.hqCountry);
@@ -265,6 +284,17 @@ export default async function CompanyProfilePage({
               className="px-3 py-1.5 rounded-lg text-slate-700 hover:text-[#0C1E2E] hover:bg-stone-100 font-medium transition-colors"
             >
               Compare peers
+            </a>
+            <a
+              href="#reviews"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-slate-700 hover:text-[#0C1E2E] hover:bg-stone-100 font-medium transition-colors"
+            >
+              <span>Reviews</span>
+              {reviewSummary.count > 0 && (
+                <span className="text-xs px-1.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 tabular-nums">
+                  {reviewSummary.count}
+                </span>
+              )}
             </a>
           </div>
 
@@ -707,6 +737,15 @@ export default async function CompanyProfilePage({
               })}
             </div>
           </section>
+
+          {/* Human-moderated traveler reviews */}
+          <CompanyReviewsSection
+            id="reviews"
+            reviews={approvedReviews}
+            summary={reviewSummary}
+            companySlug={company.slug}
+            companyName={company.brandName}
+          />
         </div>
 
         {/* Right sticky sidebar */}
@@ -803,6 +842,12 @@ export default async function CompanyProfilePage({
                 something outdated? Send a public source link and we&rsquo;ll review it within 5–7
                 business days.
               </p>
+              <Link
+                href={`/write-review/?company=${encodeURIComponent(company.slug)}`}
+                className="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-xl bg-[#0C1E2E] hover:bg-[#16344d] text-white text-xs font-semibold transition-colors min-h-[40px]"
+              >
+                Write a review →
+              </Link>
               <Link
                 href={`/editorial/corrections/?company=${encodeURIComponent(company.brandName)}`}
                 className="w-full inline-flex items-center justify-center px-4 py-2.5 rounded-xl border border-[#0D6E6E] text-[#0D6E6E] hover:bg-teal-50 text-xs font-semibold transition-colors min-h-[40px]"

@@ -56,6 +56,9 @@ export function GlobalFooter() {
             <li><Link href="/methodology/" className="hover:text-white transition-colors">Methodology &amp; Evaluation</Link></li>
             <li><Link href="/editorial/independence/" className="hover:text-white transition-colors">Editorial Independence Charter</Link></li>
             <li><Link href="/editorial/corrections/" className="hover:text-white transition-colors">Corrections &amp; Right of Reply</Link></li>
+            <li><Link href="/reviews/" className="hover:text-white transition-colors">Traveler Reviews</Link></li>
+            <li><Link href="/write-review/" className="hover:text-white transition-colors">Write a Review</Link></li>
+            <li><Link href="/add-company/" className="hover:text-white transition-colors">Add Your Company</Link></li>
             <li><Link href="/editorial/privacy-terms/" className="hover:text-white transition-colors">Data Sourcing &amp; Privacy</Link></li>
             <li><Link href="/about/" className="hover:text-white transition-colors">About TCN</Link></li>
           </ul>

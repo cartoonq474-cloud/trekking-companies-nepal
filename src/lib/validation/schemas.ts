@@ -207,3 +207,135 @@ export const CorrectionRequestSchema = z.object({
   websiteHoneypot: z.string().max(0).optional(),
 });
 export type CorrectionRequestInput = z.infer<typeof CorrectionRequestSchema>;
+
+export const SubRatingsSchema = z.object({
+  guideQuality: z.number().int().min(1).max(5).nullable(),
+  safetyAltitude: z.number().int().min(1).max(5).nullable(),
+  priceTransparency: z.number().int().min(1).max(5).nullable(),
+  porterWelfare: z.number().int().min(1).max(5).nullable(),
+  communication: z.number().int().min(1).max(5).nullable(),
+});
+export type SubRatingsInput = z.infer<typeof SubRatingsSchema>;
+
+export const TravelerReviewSubmitSchema = z.object({
+  companySlug: z
+    .string()
+    .regex(/^[a-z0-9-]+$/)
+    .nullable()
+    .optional(),
+  companyName: z.string().trim().min(2, "Company name is required").max(160),
+  routeSlug: z
+    .string()
+    .regex(/^[a-z0-9-]+$/)
+    .nullable()
+    .optional(),
+  routeName: z.string().trim().min(2, "Please select or enter the trek route").max(120),
+  tripMonth: z.number().int().min(1, "Select a valid month").max(12, "Select a valid month"),
+  tripYear: z
+    .number()
+    .int()
+    .min(2018, "Year must be between 2018 and 2027")
+    .max(2027, "Year must be between 2018 and 2027"),
+  pricePaidUsd: z
+    .number()
+    .int()
+    .min(100, "Price must be at least $100 USD")
+    .max(50000, "Price must be under $50,000 USD")
+    .nullable()
+    .optional(),
+  overallRating: z.number().int().min(1, "Overall rating is required").max(5),
+  subRatings: SubRatingsSchema,
+  title: z.string().trim().min(5, "Headline must be at least 5 characters").max(120),
+  body: z
+    .string()
+    .trim()
+    .min(40, "Please share at least 40 characters about your trek experience")
+    .max(4000),
+  reviewerName: z.string().trim().min(2, "Please enter your name or initials").max(80),
+  isAnonymous: z.boolean().default(false),
+  reviewerCountry: z.string().trim().min(2, "Please enter your country").max(80),
+  reviewerEmail: z.string().trim().email("Please enter a valid private email address"),
+  verificationNote: z.string().trim().max(400).optional(),
+  agreedHonest: z.literal(true, {
+    errorMap: () => ({ message: "Please confirm this review reflects your own trek experience" }),
+  }),
+  websiteHoneypot: z.string().max(0).optional(),
+});
+export type TravelerReviewSubmitInput = z.infer<typeof TravelerReviewSubmitSchema>;
+
+export const SubmittedRegistrationSchema = z.object({
+  authorityId: z.string().trim().min(2).max(40),
+  regNumber: z.string().trim().max(80).optional(),
+  url: z.string().trim().url("Please enter a valid registry URL").optional().or(z.literal("")),
+});
+
+export const CompanySubmissionSchema = z.object({
+  brandName: z.string().trim().min(2, "Company name is required").max(160),
+  legalName: z.string().trim().max(200).optional(),
+  websiteUrl: z.string().trim().url("Please enter a valid official website URL (https://...)"),
+  foundedYear: z
+    .number()
+    .int()
+    .min(1950, "Founded year must be 1950 or later")
+    .max(2027, "Founded year cannot be after 2027")
+    .nullable()
+    .optional(),
+  hqCity: z.string().trim().min(2, "Headquarters city is required").max(80),
+  hqCountry: z.string().trim().min(2, "Country is required").max(80),
+  officeAddress: z.string().trim().max(240).optional(),
+  operatorRole: OperatorRoleSchema,
+  registrations: z.array(SubmittedRegistrationSchema).max(8).default([]),
+  routeSlugs: z
+    .array(z.string().trim().min(2).max(60))
+    .min(1, "Select at least one trekking route")
+    .max(10),
+  pricingUrl: z.string().trim().url("Please enter a valid pricing URL").optional().or(z.literal("")),
+  womenLed: z.boolean().default(false),
+  privateAvailable: z.boolean().default(true),
+  smallGroupAvailable: z.boolean().default(true),
+  editorialSummary: z.string().trim().max(600).optional(),
+  submitterName: z.string().trim().min(2, "Your name is required").max(100),
+  submitterRole: z.enum([
+    "owner_director",
+    "staff_representative",
+    "traveler_suggestion",
+    "other",
+  ]),
+  submitterEmail: z.string().trim().email("Please enter a valid email address"),
+  notes: z.string().trim().max(1500).optional(),
+  websiteHoneypot: z.string().max(0).optional(),
+});
+export type CompanySubmissionInput = z.infer<typeof CompanySubmissionSchema>;
+
+export const ModerationActionSchema = z.object({
+  entityType: z.enum(["review", "company_submission", "correction"]),
+  id: z.string().trim().min(3).max(64),
+  action: z.enum(["approve", "reject"]),
+  bookingVerified: z.boolean().optional(),
+  operatorReply: z.string().trim().max(1500).optional(),
+  verifiedRegistrations: z.boolean().optional(),
+  moderatorNote: z.string().trim().max(1000).optional(),
+});
+export type ModerationActionInput = z.infer<typeof ModerationActionSchema>;
+
+export function slugifyCompanyName(brandName: string, existingSlugs: Set<string>): string {
+  const base = brandName
+    .toLowerCase()
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/&/g, " and ")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "")
+    .slice(0, 64);
+
+  const root = base.length >= 2 ? base : "nepal-operator";
+  if (!existingSlugs.has(root)) {
+    return root;
+  }
+
+  let suffix = 2;
+  while (existingSlugs.has(`${root}-${suffix}`)) {
+    suffix += 1;
+  }
+  return `${root}-${suffix}`;
+}

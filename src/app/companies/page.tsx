@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DirectoryExplorerClient } from "@/components/DirectoryExplorerClient";
 import { buildDirectoryData } from "@/lib/data/directory";
-import { loadDataset } from "@/lib/data/repository";
+import { loadDatasetWithApprovedCompanies } from "@/lib/data/liveData";
+
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({
   searchParams,
@@ -11,7 +13,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const params = await searchParams;
   const hasParams = Object.keys(params).length > 0;
-  const count = loadDataset().companies.length;
+  const count = (await loadDatasetWithApprovedCompanies()).companies.length;
   return {
     title: `Nepal Trekking Companies Directory — Compare ${count} Operators`,
     description:
@@ -27,7 +29,7 @@ export default async function CompaniesDirectoryPage({
   searchParams: Promise<{ q?: string; route?: string }>;
 }) {
   const params = await searchParams;
-  const dataset = loadDataset();
+  const dataset = await loadDatasetWithApprovedCompanies();
   const { items, routeCounts, stats } = buildDirectoryData(dataset);
 
   return (

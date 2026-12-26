@@ -61,6 +61,9 @@ const NAV_GROUPS: NavGroup[] = [
     label: "Trust & Verify",
     items: [
       { label: "Credential Checker", href: "/verify/", desc: "Search all operator records" },
+      { label: "Traveler Reviews", href: "/reviews/", desc: "Human-moderated trek reviews" },
+      { label: "Write a Review", href: "/write-review/", desc: "Share a checked trip report" },
+      { label: "Add Your Company", href: "/add-company/", desc: "Free moderated listing" },
       { label: "How to Verify an Agency", href: "/verify/how-to-verify/", desc: "TAAN, OCR, NMA & RAP" },
       { label: "Methodology & Labels", href: "/methodology/", desc: "2027 cost table & Phase 3 index" },
       { label: "Independence Charter", href: "/editorial/independence/", desc: "No paid rankings or placements" },
