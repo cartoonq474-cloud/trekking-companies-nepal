@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:mosaic-adventure
 slug: mosaic-adventure
 brandName: Mosaic Adventure
-legalName: null
+legalName: Mosaic Adventure Pvt. Ltd.
 aliasNames: []
 profileTier: tier2_audited
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: Thamel
 hqCountry: NP
-officeAddress: "Thamel, Kathmandu, Nepal (street address not listed in audited pages)"
+officeAddress: Thamel, Kathmandu, Nepal (street address not listed in audited pages)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://mosaicadventure.com
 budgetTier: budget
@@ -25,22 +25,22 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_itemized
 completenessPct: 78
 indexable: true
-lastFullAuditAt: "2026-12-25"
+lastFullAuditAt: 2026-12-26
 editorialSummary: "Mosaic Adventure is a Thamel, Kathmandu-based direct Nepal trekking operator publishing exact fixed pricing across all 5 core routes: 14-day EBC ($1,445), 11-day ABC ($980), 10-day Annapurna Circuit ($970), 11-day Manaslu Circuit ($1,180), and 7-day Langtang Valley ($595)."
 strengths:
-  - "Publishes exact transparent USD package prices across all 5 flagship Nepal trekking routes"
-  - "14-day EBC ($1,445) includes Lukla flights, 2 nights 3-star Kathmandu hotel, permits, guide, 1:2 porter, and trail meals"
-  - "Includes restricted-area permits and TAAN-licensed guides on Manaslu Circuit"
+  - Publishes exact transparent USD package prices across all 5 flagship Nepal trekking routes
+  - 14-day EBC ($1,445) includes Lukla flights, 2 nights 3-star Kathmandu hotel, permits, guide, 1:2 porter, and trail meals
+  - Includes restricted-area permits and TAAN-licensed guides on Manaslu Circuit
 limitations:
-  - "11-day Manaslu Circuit is compressed — check acclimatization comfort before Larkya La Pass"
-  - "Lukla weather-delay hotel nights and porter weight cap (kg) not documented in initial desk audit"
-  - "OCR CAMIS corporate registration ID not publicly documented in audited pages"
+  - 11-day Manaslu Circuit is compressed — check acclimatization comfort before Larkya La Pass
+  - Lukla weather-delay hotel nights and porter weight cap (kg) not documented in initial desk audit
+  - OCR CAMIS corporate registration ID not publicly documented in audited pages
 bestSuitedFor:
-  - "Value-driven travelers wanting transparent, published fixed pricing across multiple routes"
-  - "Budget trekkers comparing Langtang, Annapurna, Manaslu, and EBC within one operator"
+  - Value-driven travelers wanting transparent, published fixed pricing across multiple routes
+  - Budget trekkers comparing Langtang, Annapurna, Manaslu, and EBC within one operator
 notIdealFor:
-  - "Travelers seeking true luxury Khumbu lodge networks"
-  - "Travelers requiring UK ATOL / Western home-country bonding"
+  - Travelers seeking true luxury Khumbu lodge networks
+  - Travelers requiring UK ATOL / Western home-country bonding
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -57,36 +57,37 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-mosaic-site
-    verifiedAt: "2026-12-25"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-mosaic-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: multi_route_pricing
     label: Multi-route fixed pricing
-    valueText: "EBC 14d $1,445; ABC 11d $980; AC 10d $970; Manaslu 11d $1,180; Langtang 7d $595 USD"
+    valueText: EBC 14d $1,445; ABC 11d $980; AC 10d $970; Manaslu 11d $1,180; Langtang 7d $595 USD
     epistemicState: company_disclosed
     confidenceLevel: high
     sourceId: src-mosaic-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: porter_ratio
     label: Porter ratio & permits
-    valueText: "1:2 porter-to-trekker ratio; RAP/MCAP/ACAP/TIMS permits included on Manaslu & Annapurna"
+    valueText: 1:2 porter-to-trekker ratio; RAP/MCAP/ACAP/TIMS permits included on Manaslu & Annapurna
     epistemicState: company_disclosed
     confidenceLevel: high
     sourceId: src-mosaic-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in initial desk audit"
+    valueText: Not publicly documented in initial desk audit
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-mosaic-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://mosaicadventure.com

@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:frolic-adventure
 slug: frolic-adventure
 brandName: Frolic Adventure
-legalName: null
+legalName: Frolic Adventure Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: 2016
 hqCity: Kathmandu
 hqNeighborhood: Thamel
 hqCountry: NP
-officeAddress: "Bhagwan Bahal, Thamel, Kathmandu, Nepal"
+officeAddress: Bhagwan Bahal, Thamel, Kathmandu, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.frolicadventure.com
 budgetTier: mid_range
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 62
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Frolic Adventure is a Thamel, Kathmandu operator established in 2016, publishing USD starting rates across Annapurna Circuit ($699+), Annapurna Base Camp ($975), and Manaslu Circuit ($1,050+)."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Frolic Adventure is a Thamel, Kathmandu operator established in 2016, publishing USD starting rates across Annapurna Circuit ($699+), Annapurna Base Camp ($975), and Manaslu Circuit ($1,050+).
 strengths:
-  - "Publishes starting USD pricing across Annapurna Circuit, ABC, and Manaslu Circuit"
-  - "Discloses Thamel office location and 2016 founding date on its official site"
+  - Publishes starting USD pricing across Annapurna Circuit, ABC, and Manaslu Circuit
+  - Discloses Thamel office location and 2016 founding date on its official site
 limitations:
-  - "OCR and TAAN registration IDs pending direct public directory lookup"
-  - "Confirm whether bus or private jeep transport and city hotel nights are bundled at starting rates"
+  - OCR and TAAN registration IDs pending direct public directory lookup
+  - Confirm whether bus or private jeep transport and city hotel nights are bundled at starting rates
 bestSuitedFor:
-  - "Independent trekkers comparing mid-range direct Kathmandu quotes across Annapurna and Manaslu"
+  - Independent trekkers comparing mid-range direct Kathmandu quotes across Annapurna and Manaslu
 notIdealFor:
-  - "Travelers seeking luxury lodge networks or overseas consumer financial protection"
+  - Travelers seeking luxury lodge networks or overseas consumer financial protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-frolic-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-frolic-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-frolic-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.frolicadventure.com

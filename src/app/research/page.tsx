@@ -1,39 +1,87 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, BarChart3, BookOpen, Calculator, Globe2, ShieldCheck } from "lucide-react";
+import {
+  ArrowRight,
+  BarChart3,
+  BookOpen,
+  Calculator,
+  Compass,
+  Download,
+  FileCheck2,
+  Globe2,
+  PieChart,
+  ShieldCheck,
+} from "lucide-react";
 import { computeEbcIndexStats, loadDataset } from "@/lib/data/repository";
+import {
+  computeMultiRoutePriceStats,
+  computeOperatorCensusStats,
+  computeTransparencyStats,
+  OPEN_DATASET_FILES,
+  RESEARCH_STUDIES,
+  RESEARCH_UPDATED_LABEL,
+  type ResearchSlug,
+} from "@/lib/data/research";
 import { formatUsd } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Trekking Companies Nepal Research — Industry Pricing & Market Studies",
+  title: "Trekking Companies Nepal Research — 5 Industry Studies & Open Datasets",
   description:
-    "Original, public-record pricing studies, local vs. international operator comparisons, and industry benchmarks for Nepal's trekking sector.",
+    "Original, public-record pricing studies, official registry transparency audit, operator census, and downloadable CC BY 4.0 datasets for Nepal's trekking sector.",
   alternates: { canonical: "/research/" },
+};
+
+const STUDY_ICONS: Record<ResearchSlug, typeof BarChart3> = {
+  "everest-base-camp-price-index": BarChart3,
+  "annapurna-manaslu-langtang-price-index": Compass,
+  "nepal-trekking-transparency-report": FileCheck2,
+  "local-vs-international-operators": Globe2,
+  "nepal-trekking-operator-census": PieChart,
 };
 
 export default function ResearchHubPage() {
   const dataset = loadDataset();
-  const stats = computeEbcIndexStats(dataset);
-  const localIntlGapUsd = Math.max(0, stats.intlAvgNormalizedUsd - stats.localAvgNormalizedUsd);
+  const ebcStats = computeEbcIndexStats(dataset);
+  const multiStats = computeMultiRoutePriceStats(dataset);
+  const transparency = computeTransparencyStats(dataset);
+  const census = computeOperatorCensusStats(dataset);
+  const localIntlGapUsd = Math.max(
+    0,
+    ebcStats.intlAvgNormalizedUsd - ebcStats.localAvgNormalizedUsd
+  );
 
-  const studies = [
-    {
-      slug: "everest-base-camp-price-index",
-      category: "Pricing index",
-      title: "Everest Base Camp True-Cost Price Index (2027)",
-      desc: "Side-by-side comparison of advertised package prices versus estimated all-in USD costs, showing how Ramechhap transfers, trail meals, drinking water, showers, and tips add up.",
-      statPill: `Average extras added: +${formatUsd(stats.avgGapUsd)}`,
-      icon: BarChart3,
-    },
-    {
-      slug: "local-vs-international-operators",
-      category: "Market structure",
-      title: "Local Nepal Operators vs. International Brands",
-      desc: "Evidence-backed cost gap and trade-off breakdown covering home-country financial bonding (such as UK ATOL and ABTOT), direct ground accountability, and pricing structure.",
-      statPill: `Average gap: ${formatUsd(localIntlGapUsd)}`,
-      icon: Globe2,
-    },
-  ];
+  const studyCards = RESEARCH_STUDIES.map((study) => {
+    let sampleLabel = `n=${dataset.companies.length} operators`;
+    let statPill = "";
+    let pillTone = "bg-[#C85A32]/10 text-[#9A3D1D]";
+
+    if (study.slug === "everest-base-camp-price-index") {
+      sampleLabel = `n=${ebcStats.sampleSize} EBC quotes`;
+      statPill = `Avg. added costs: +${formatUsd(ebcStats.avgGapUsd)}`;
+    } else if (study.slug === "annapurna-manaslu-langtang-price-index") {
+      sampleLabel = `n=${multiStats.totalPackages} quotes · 4 routes`;
+      statPill = `${multiStats.inversionCount} headline-price inversions`;
+    } else if (study.slug === "nepal-trekking-transparency-report") {
+      sampleLabel = `n=${transparency.totalOperators} operators`;
+      statPill = `${transparency.taanVerifiedPct}% Nepal TAAN verified`;
+      pillTone = "bg-[#0D6E6E]/10 text-[#0D6E6E]";
+    } else if (study.slug === "local-vs-international-operators") {
+      sampleLabel = `n=${ebcStats.sampleSize} EBC quotes`;
+      statPill = `Average gap: ${formatUsd(localIntlGapUsd)}`;
+    } else if (study.slug === "nepal-trekking-operator-census") {
+      sampleLabel = `n=${census.totalOperators} operators`;
+      statPill = `${census.kathmanduCount} KTM · ${census.pokharaCount} PKR · ${census.intlOperators} Intl`;
+      pillTone = "bg-[#0C1E2E]/10 text-[#0C1E2E]";
+    }
+
+    return {
+      ...study,
+      sampleLabel,
+      statPill,
+      pillTone,
+      Icon: STUDY_ICONS[study.slug],
+    };
+  });
 
   return (
     <div className="bg-[#FAF8F5]">
@@ -58,9 +106,9 @@ export default function ResearchHubPage() {
               Original Nepal Trekking Industry Research
             </h1>
             <p className="text-sm sm:text-base text-slate-200 leading-relaxed">
-              Every chart pairs visual stacked cost bars with a matching data table, sample size,
-              collection date, and plain-English formula — built for travelers, journalists, and
-              researchers.
+              Five public-record studies pairing visual charts with native data tables, collection
+              dates, transparent formulas, and free CSV/JSON downloads — built for travelers,
+              journalists, and researchers.
             </p>
           </div>
         </div>
@@ -73,61 +121,66 @@ export default function ResearchHubPage() {
           className="-mt-12 relative z-10 bg-white rounded-2xl border border-stone-200 shadow-[0_6px_20px_rgba(12,30,46,0.08)] grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-stone-200 overflow-hidden"
         >
           <div className="p-5 space-y-1">
-            <div className="text-xs font-medium text-stone-500">Operators tracked</div>
+            <div className="text-xs font-medium text-stone-500">Operators audited</div>
             <div className="font-heading font-bold text-2xl sm:text-[26px] text-[#0C1E2E] tabular-nums">
               {dataset.companies.length}
             </div>
           </div>
           <div className="p-5 space-y-1">
-            <div className="text-xs font-medium text-stone-500">Published EBC packages</div>
+            <div className="text-xs font-medium text-stone-500">Priced treks compared</div>
             <div className="font-heading font-bold text-2xl sm:text-[26px] text-[#0C1E2E] tabular-nums">
-              {stats.sampleSize}
+              {census.totalPackages}
             </div>
           </div>
           <div className="p-5 space-y-1 border-r lg:border-r-0 border-stone-200">
-            <div className="text-xs font-medium text-stone-500">Avg. added costs (EBC)</div>
-            <div className="font-heading font-bold text-2xl sm:text-[26px] text-[#C85A32] tabular-nums">
-              +{formatUsd(stats.avgGapUsd)}
+            <div className="text-xs font-medium text-stone-500">Verified registry records</div>
+            <div className="font-heading font-bold text-2xl sm:text-[26px] text-[#0D6E6E] tabular-nums">
+              {transparency.anyVerifiedCount} of {transparency.totalOperators}
             </div>
           </div>
           <div className="p-5 space-y-1">
-            <div className="text-xs font-medium text-stone-500">Local vs. intl avg. gap</div>
-            <div className="font-heading font-bold text-2xl sm:text-[26px] text-[#0D6E6E] tabular-nums">
-              {formatUsd(localIntlGapUsd)}
+            <div className="text-xs font-medium text-stone-500">Original studies</div>
+            <div className="font-heading font-bold text-2xl sm:text-[26px] text-[#C85A32] tabular-nums">
+              {RESEARCH_STUDIES.length}
             </div>
           </div>
         </section>
 
-        {/* 2-column studies grid */}
-        <section className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {studies.map((study) => {
-            const Icon = study.icon;
+        {/* 5-study cards grid */}
+        <section aria-label="Published studies" className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {studyCards.map((study, idx) => {
+            const Icon = study.Icon;
+            const isLead = idx === 0;
             return (
               <Link
                 key={study.slug}
                 href={`/research/${study.slug}/`}
-                className="group bg-white rounded-2xl border border-stone-200 hover:border-[#0D6E6E] p-6 sm:p-7 shadow-[0_1px_2px_rgba(12,30,46,0.06)] hover:shadow-md transition-all flex flex-col justify-between gap-6"
+                className={`group bg-white rounded-2xl border border-stone-200 hover:border-[#0D6E6E] p-6 sm:p-7 shadow-[0_1px_2px_rgba(12,30,46,0.06)] hover:shadow-md transition-all flex flex-col justify-between gap-6 ${
+                  isLead ? "md:col-span-2" : ""
+                }`}
               >
                 <div className="space-y-4">
-                  <div className="flex items-center justify-between gap-3">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
                     <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#FAF8F5] text-[#0C1E2E] border border-stone-200">
                       <Icon className="w-3.5 h-3.5 text-[#0D6E6E]" aria-hidden="true" />
                       {study.category}
                     </span>
                     <span className="text-xs font-medium text-stone-500 tabular-nums">
-                      n={stats.sampleSize} operators
+                      {study.sampleLabel}
                     </span>
                   </div>
 
-                  <div className="space-y-2">
+                  <div className="space-y-2 max-w-3xl">
                     <h2 className="font-heading font-bold text-xl sm:text-2xl text-[#0C1E2E] group-hover:text-[#0D6E6E] transition-colors leading-snug">
                       {study.title}
                     </h2>
-                    <p className="text-sm text-stone-600 leading-relaxed">{study.desc}</p>
+                    <p className="text-sm text-stone-600 leading-relaxed">{study.shortDesc}</p>
                   </div>
 
                   <div>
-                    <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#C85A32]/10 text-[#9A3D1D] tabular-nums">
+                    <span
+                      className={`inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold tabular-nums ${study.pillTone}`}
+                    >
                       {study.statPill}
                     </span>
                   </div>
@@ -145,6 +198,52 @@ export default function ResearchHubPage() {
           })}
         </section>
 
+        {/* Open Datasets (CC BY 4.0) */}
+        <section
+          id="open-datasets"
+          aria-labelledby="open-datasets-heading"
+          className="bg-white rounded-2xl border border-stone-200 shadow-[0_1px_2px_rgba(12,30,46,0.06)] p-6 sm:p-7 space-y-5"
+        >
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div className="space-y-1">
+              <h2
+                id="open-datasets-heading"
+                className="font-heading font-bold text-xl text-[#0C1E2E]"
+              >
+                Open Datasets (CC BY 4.0)
+              </h2>
+              <p className="text-sm text-stone-600">
+                Download our structured public-record datasets for research, journalism, or analysis.
+                Updated {RESEARCH_UPDATED_LABEL}. Please credit Trekking Companies Nepal when citing.
+              </p>
+            </div>
+            <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-[#0D6E6E]/10 text-[#0D6E6E] shrink-0 w-fit">
+              Free download · CC BY 4.0
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+            {OPEN_DATASET_FILES.map((file) => (
+              <a
+                key={file.contentUrl}
+                href={file.contentUrl}
+                download
+                className="group flex items-start justify-between gap-3 p-4 rounded-xl border border-stone-200 hover:border-[#0D6E6E] bg-[#FAF8F5] hover:bg-white transition-colors"
+              >
+                <div className="space-y-1 min-w-0">
+                  <div className="font-heading font-bold text-sm text-[#0C1E2E] group-hover:text-[#0D6E6E]">
+                    {file.shortLabel}
+                  </div>
+                  <p className="text-xs text-stone-600 leading-relaxed">{file.description}</p>
+                </div>
+                <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-white border border-stone-200 group-hover:border-[#0D6E6E] text-[#0D6E6E] shrink-0">
+                  <Download className="w-4 h-4" aria-hidden="true" />
+                </span>
+              </a>
+            ))}
+          </div>
+        </section>
+
         {/* How our research is compiled + cross-links */}
         <section className="bg-white rounded-2xl border border-stone-200 shadow-[0_1px_2px_rgba(12,30,46,0.06)] p-6 sm:p-7 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
@@ -154,8 +253,9 @@ export default function ResearchHubPage() {
             </div>
             <p className="text-sm text-stone-600 leading-relaxed">
               Figures are gathered solely from publicly published operator websites and official
-              registries. Quote-only agencies are clearly excluded from numerical averages so we
-              never invent placeholder prices. Updated 25 December 2026.
+              online registries such as TAAN and TAAN Gandaki. Quote-only agencies are clearly
+              excluded from numerical averages so we never invent placeholder prices. Updated{" "}
+              {RESEARCH_UPDATED_LABEL}.
             </p>
           </div>
           <div className="flex flex-wrap gap-2.5 shrink-0">

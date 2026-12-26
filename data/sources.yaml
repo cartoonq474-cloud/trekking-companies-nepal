@@ -1,10 +1,10 @@
 - id: src-taan-directory
   sourceType: official_registry
   title: "TAAN Active Members Directory (Public Listing)"
-  sourceUrl: https://www.taan.org.np
+  sourceUrl: https://www.taan.org.np/members
   archiveSnapshotPath: null
-  capturedAt: "2026-12-25"
-  notes: "Public desk audit (2026-12-25); pending R2 PDF snapshot archival."
+  capturedAt: "2026-12-26"
+  notes: "Public desk audit cross-referencing TAAN General Members directory (2026-12-26)."
 
 - id: src-nht-site
   sourceType: company_website
@@ -861,3 +861,11 @@
   archiveSnapshotPath: null
   capturedAt: "2026-12-26"
   notes: "Public internet & registry desk review (2026-12-26)."
+
+- id: src-taan-gandaki-directory
+  sourceType: official_registry
+  title: "TAAN Gandaki (Pokhara Chapter) Members Directory"
+  sourceUrl: https://taangandaki.org
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-26"
+  notes: "Official TAAN Gandaki Province / Pokhara chapter online member directory cross-check (2026-12-26)."

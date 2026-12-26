@@ -2,15 +2,16 @@ isFictionalPrototype: false
 id: tcn:org:sherpa-expedition-trekking
 slug: sherpa-expedition-trekking
 brandName: Sherpa Expedition & Trekking
-legalName: null
-aliasNames: ["Sherpa Expedition Teams"]
+legalName: Sherpa Expedition and Trekking Pvt. Ltd.
+aliasNames:
+  - Sherpa Expedition Teams
 profileTier: tier2_audited
 operatorRole: direct_nepal_operator
 foundedYear: 1977
 hqCity: Kathmandu
 hqNeighborhood: Thamel
 hqCountry: NP
-officeAddress: "Thamel, Kathmandu, Nepal (street address not listed in audited pages)"
+officeAddress: Thamel, Kathmandu, Nepal (street address not listed in audited pages)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.sherpaexpeditiontrekking.com
 budgetTier: budget
@@ -25,22 +26,22 @@ heliSupportStatus: company_disclosed
 pricingTransparency: published_summary
 completenessPct: 74
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "Sherpa Expedition & Trekking (also referenced as Sherpa Expedition Teams) is one of Nepal's longest-running trekking and mountaineering operators, stating a founding date of January 7, 1977 and Gov. Reg. No. 1011. Standard EBC packages ($1,190–$1,499 public range) bundle complimentary loan of down jacket, sleeping bag, duffel bag, and trekking poles."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Sherpa Expedition & Trekking (also referenced as Sherpa Expedition Teams) is one of Nepal's longest-running trekking and mountaineering operators, stating a founding date of January 7, 1977 and Gov. Reg. No. 1011. Standard EBC packages ($1,190–$1,499 public range) bundle complimentary loan of down jacket, sleeping bag, duffel bag, and trekking poles.
 strengths:
-  - "Long operating history since 1977 across trekking, peak climbing, and 8,000m expeditions"
-  - "Competitive EBC pricing ($1,190–$1,499 public range) including complimentary gear loan"
-  - "Discloses Gov. Reg. No. 1011, NTB/TAAN affiliation, and government-mandated staff insurance"
+  - Long operating history since 1977 across trekking, peak climbing, and 8,000m expeditions
+  - Competitive EBC pricing ($1,190–$1,499 public range) including complimentary gear loan
+  - Discloses Gov. Reg. No. 1011, NTB/TAAN affiliation, and government-mandated staff insurance
 limitations:
-  - "Weather-delay extra hotel night coverage is not publicly documented in desk audit"
-  - "Drinking water, hot showers, Wi-Fi, charging, and tips remain excluded"
-  - "Independent OCR CAMIS & physical office verification pending"
+  - Weather-delay extra hotel night coverage is not publicly documented in desk audit
+  - Drinking water, hot showers, Wi-Fi, charging, and tips remain excluded
+  - Independent OCR CAMIS & physical office verification pending
 bestSuitedFor:
-  - "Budget-to-value trekkers who want an established legacy operator with free gear loan"
-  - "Trekkers considering one-way helicopter return add-ons"
+  - Budget-to-value trekkers who want an established legacy operator with free gear loan
+  - Trekkers considering one-way helicopter return add-ons
 notIdealFor:
-  - "Travelers looking for true luxury lodge-to-lodge Khumbu accommodations"
-  - "Travelers needing home-country Western consumer financial protection"
+  - Travelers looking for true luxury lodge-to-lodge Khumbu accommodations
+  - Travelers needing home-country Western consumer financial protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -56,55 +57,56 @@ travelerSegments:
 disclosedGroundPartner: null
 credentials:
   - authorityId: ocr
-    regNumber: "Gov. Reg. No. 1011"
+    regNumber: Gov. Reg. No. 1011
     epistemicState: company_disclosed
     sourceId: src-set-site
-    verifiedAt: "2026-12-25"
-    notes: "Stated on official website; pending OCR CAMIS corroboration."
+    verifiedAt: 2026-12-25
+    notes: Stated on official website; pending OCR CAMIS corroboration.
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-set-site
-    verifiedAt: "2026-12-25"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: dot
     regNumber: null
     epistemicState: company_disclosed
     sourceId: src-set-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: nma
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-set-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: gear_loan
     label: Complimentary trekking gear loan
-    valueText: "Temperature-rated down jacket, 4-season sleeping bag, duffel bag, and trekking poles loaned for the trek"
+    valueText: Temperature-rated down jacket, 4-season sleeping bag, duffel bag, and trekking poles loaned for the trek
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-set-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: porter_ratio_insurance
     label: Porter ratio & staff insurance
-    valueText: "1:2 porter ratio with government-mandated insurance and wages disclosed"
+    valueText: 1:2 porter ratio with government-mandated insurance and wages disclosed
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-set-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: heli_addon
     label: One-way helicopter return option
-    valueText: "Optional helicopter return surcharge disclosed (~$350+ USD on select listings)"
+    valueText: Optional helicopter return surcharge disclosed (~$350+ USD on select listings)
     epistemicState: company_disclosed
     confidenceLevel: low
     sourceId: src-set-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in initial desk audit"
+    valueText: Not publicly documented in initial desk audit
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-set-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.sherpaexpeditiontrekking.com

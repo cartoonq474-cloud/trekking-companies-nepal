@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:himalayan-trekking-path
 slug: himalayan-trekking-path
 brandName: Himalayan Trekking Path
-legalName: null
+legalName: Himalayan Trekking Path Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.himalayantrekkingpath.com
 budgetTier: budget
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Himalayan Trekking Path is a Kathmandu-based operator publishing tiered group USD pricing on Langtang Valley ($400+ small group) and Manaslu Circuit ($1,200 small group) treks."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Himalayan Trekking Path is a Kathmandu-based operator publishing tiered group USD pricing on Langtang Valley ($400+ small group) and Manaslu Circuit ($1,200 small group) treks.
 strengths:
-  - "Publishes group-size pricing tiers showing how solo and small-group rates scale"
-  - "Low direct Kathmandu starting prices on overland routes like Langtang Valley"
+  - Publishes group-size pricing tiers showing how solo and small-group rates scale
+  - Low direct Kathmandu starting prices on overland routes like Langtang Valley
 limitations:
-  - "Founding year, OCR, and TAAN membership IDs pending direct public directory lookup"
-  - "Lower starting tiers leave meal and porter inclusions to be confirmed in writing"
+  - Founding year, OCR, and TAAN membership IDs pending direct public directory lookup
+  - Lower starting tiers leave meal and porter inclusions to be confirmed in writing
 bestSuitedFor:
-  - "Budget and small-group trekkers comparing tiered overland rates on Langtang and Manaslu"
+  - Budget and small-group trekkers comparing tiered overland rates on Langtang and Manaslu
 notIdealFor:
-  - "Travelers expecting luxury lodges or overseas consumer financial protection"
+  - Travelers expecting luxury lodges or overseas consumer financial protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-htp-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-htp-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-htp-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.himalayantrekkingpath.com

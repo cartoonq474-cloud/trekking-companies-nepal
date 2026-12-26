@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:asian-trekking
 slug: asian-trekking
 brandName: Asian Trekking
-legalName: null
+legalName: Asian Trekking Pvt. Ltd.
 aliasNames: []
 profileTier: tier2_audited
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: 1982
 hqCity: Kathmandu
 hqNeighborhood: Thamel
 hqCountry: NP
-officeAddress: "Thamel, Kathmandu, Nepal (P.O. Box 3022)"
+officeAddress: Thamel, Kathmandu, Nepal (P.O. Box 3022)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://asian-trekking.com
 budgetTier: premium
@@ -25,22 +25,22 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 68
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "Asian Trekking is a historic Kathmandu-headquartered mountaineering and trekking outfitter founded in 1982 by prominent Nepali mountaineer Ang Tshering Sherpa. Widely recognized for high-altitude Himalayan expeditions as well as classic treks, the company operates on a custom quote basis with deep NMA and TAAN institutional roots."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Asian Trekking is a historic Kathmandu-headquartered mountaineering and trekking outfitter founded in 1982 by prominent Nepali mountaineer Ang Tshering Sherpa. Widely recognized for high-altitude Himalayan expeditions as well as classic treks, the company operates on a custom quote basis with deep NMA and TAAN institutional roots.
 strengths:
-  - "Founded in 1982 — one of Nepal's oldest and most established Sherpa-founded expedition and trekking companies"
-  - "Deep institutional heritage with the Nepal Mountaineering Association (NMA) and TAAN"
-  - "Experienced across high-altitude expeditions, restricted regions, and classic Himalayan treks"
+  - Founded in 1982 — one of Nepal's oldest and most established Sherpa-founded expedition and trekking companies
+  - Deep institutional heritage with the Nepal Mountaineering Association (NMA) and TAAN
+  - Experienced across high-altitude expeditions, restricted regions, and classic Himalayan treks
 limitations:
-  - "Custom quote-only pricing limits instant side-by-side EBC cost comparisons"
-  - "Current TAAN/OCR license numbers and porter load policies not publicly documented in reviewed snippets"
-  - "Positioning leans toward expeditions and premium custom departures rather than budget teahouse trips"
+  - Custom quote-only pricing limits instant side-by-side EBC cost comparisons
+  - Current TAAN/OCR license numbers and porter load policies not publicly documented in reviewed snippets
+  - Positioning leans toward expeditions and premium custom departures rather than budget teahouse trips
 bestSuitedFor:
-  - "Mountaineers and trekkers prioritizing four-decade Sherpa expedition heritage"
-  - "Custom private groups planning remote or high-altitude Himalayan itineraries"
+  - Mountaineers and trekkers prioritizing four-decade Sherpa expedition heritage
+  - Custom private groups planning remote or high-altitude Himalayan itineraries
 notIdealFor:
-  - "Budget trekkers seeking instant published sub-$1,500 EBC rates"
-  - "Travelers requiring UK ATOL financial protection"
+  - Budget trekkers seeking instant published sub-$1,500 EBC rates
+  - Travelers requiring UK ATOL financial protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -57,41 +57,42 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-asian-trekking-site
-    verifiedAt: "2026-12-25"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: nma
     regNumber: null
     epistemicState: company_disclosed
     sourceId: src-asian-trekking-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-asian-trekking-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: founding_heritage
     label: Mountaineering heritage
-    valueText: "Founded 1982 in Kathmandu by Ang Tshering Sherpa; P.O. Box 3022, Thamel"
+    valueText: Founded 1982 in Kathmandu by Ang Tshering Sherpa; P.O. Box 3022, Thamel
     epistemicState: company_disclosed
     confidenceLevel: high
     sourceId: src-asian-trekking-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed public pages"
+    valueText: Not publicly documented in reviewed public pages
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-asian-trekking-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in reviewed public pages — request terms with custom quote"
+    valueText: Not publicly documented in reviewed public pages — request terms with custom quote
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-asian-trekking-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://asian-trekking.com

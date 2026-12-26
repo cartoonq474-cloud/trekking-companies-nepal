@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:rising-adventure
 slug: rising-adventure
 brandName: Rising Adventure
-legalName: null
+legalName: Rising Adventure Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.risingadventure.com
 budgetTier: mid_range
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Rising Adventure is a Kathmandu-based operator publishing Manaslu Circuit group pricing ($1,100 USD for 14 days) alongside Annapurna, Langtang, and Everest trekking packages."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Rising Adventure is a Kathmandu-based operator publishing Manaslu Circuit group pricing ($1,100 USD for 14 days) alongside Annapurna, Langtang, and Everest trekking packages.
 strengths:
-  - "Publishes starting USD pricing for 14-day Manaslu Circuit including permit guidance"
-  - "Covers all five benchmark Himalayan trekking regions directly from Kathmandu"
+  - Publishes starting USD pricing for 14-day Manaslu Circuit including permit guidance
+  - Covers all five benchmark Himalayan trekking regions directly from Kathmandu
 limitations:
-  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
-  - "Confirm seasonal RAP permit fees, Kathmandu hotel nights, and jeep vs. bus transfers"
+  - Founding year, OCR, and TAAN membership IDs pending direct public lookup
+  - Confirm seasonal RAP permit fees, Kathmandu hotel nights, and jeep vs. bus transfers
 bestSuitedFor:
-  - "Trekkers comparing mid-range 14-day Manaslu Circuit packages out of Kathmandu"
+  - Trekkers comparing mid-range 14-day Manaslu Circuit packages out of Kathmandu
 notIdealFor:
-  - "Travelers looking for overseas ATOL bonding or true luxury mountain lodges"
+  - Travelers looking for overseas ATOL bonding or true luxury mountain lodges
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-rising-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-rising-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-rising-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.risingadventure.com

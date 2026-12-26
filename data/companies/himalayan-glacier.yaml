@@ -2,15 +2,16 @@ isFictionalPrototype: false
 id: tcn:org:himalayan-glacier
 slug: himalayan-glacier
 brandName: Himalayan Glacier
-legalName: null
-aliasNames: ["Himalayan Glacier Trekking"]
+legalName: Himalayan Glacier Adventure and Travel Company
+aliasNames:
+  - Himalayan Glacier Trekking
 profileTier: tier2_audited
 operatorRole: direct_nepal_operator
 foundedYear: 1992
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (street address not listed in audited pages)"
+officeAddress: Kathmandu, Nepal (street address not listed in audited pages)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.himalayanglacier.com
 budgetTier: premium
@@ -25,22 +26,22 @@ heliSupportStatus: company_disclosed
 pricingTransparency: published_itemized
 completenessPct: 73
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "Himalayan Glacier is a Kathmandu-based premium trekking and expedition operator founded in 1992. It publishes clear tiered pricing across Classic EBC ($2,499–$3,299), Luxury Lodge EBC ($3,790+), Helicopter Return EBC ($4,290+), and Sleeping at EBC expeditions ($4,500+), led by licensed Sherpa teams with pulse oximeter monitoring."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Himalayan Glacier is a Kathmandu-based premium trekking and expedition operator founded in 1992. It publishes clear tiered pricing across Classic EBC ($2,499–$3,299), Luxury Lodge EBC ($3,790+), Helicopter Return EBC ($4,290+), and Sleeping at EBC expeditions ($4,500+), led by licensed Sherpa teams with pulse oximeter monitoring.
 strengths:
-  - "Long track record since 1992 with transparent tiered pricing across Classic, Luxury Lodge, and Heli Return EBC"
-  - "Discloses TAAN, NMA, and NTB affiliations plus Sherpa guides trained in SpO2 monitoring"
-  - "Offers specialized Sleeping at Everest Base Camp expedition itineraries"
+  - Long track record since 1992 with transparent tiered pricing across Classic, Luxury Lodge, and Heli Return EBC
+  - Discloses TAAN, NMA, and NTB affiliations plus Sherpa guides trained in SpO2 monitoring
+  - Offers specialized Sleeping at Everest Base Camp expedition itineraries
 limitations:
-  - "Significantly higher price point ($2,499+ Classic EBC) than peer direct Kathmandu operators ($1,275–$1,550)"
-  - "Ramechhap transfer handling & Lukla weather-delay hotel liability not clearly confirmed in desk audit"
-  - "Independent OCR CAMIS & physical office verification pending"
+  - Significantly higher price point ($2,499+ Classic EBC) than peer direct Kathmandu operators ($1,275–$1,550)
+  - Ramechhap transfer handling & Lukla weather-delay hotel liability not clearly confirmed in desk audit
+  - Independent OCR CAMIS & physical office verification pending
 bestSuitedFor:
-  - "Premium travelers seeking turnkey Sherpa-led logistics, luxury lodge upgrades, or heli returns"
-  - "Trekkers wanting specialized high-altitude options like Sleeping at EBC"
+  - Premium travelers seeking turnkey Sherpa-led logistics, luxury lodge upgrades, or heli returns
+  - Trekkers wanting specialized high-altitude options like Sleeping at EBC
 notIdealFor:
-  - "Budget trekkers seeking sub-$1,800 all-in Everest Base Camp packages"
-  - "Travelers requiring UK ATOL / Western home-country bonding"
+  - Budget trekkers seeking sub-$1,800 all-in Everest Base Camp packages
+  - Travelers requiring UK ATOL / Western home-country bonding
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -58,53 +59,54 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-hg-site
-    verifiedAt: "2026-12-25"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: nma
     regNumber: null
     epistemicState: company_disclosed
     sourceId: src-hg-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: dot
     regNumber: null
     epistemicState: company_disclosed
     sourceId: src-hg-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-hg-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: oximeter_safety
     label: Pulse oximeter & Sherpa guide team
-    valueText: "Comprehensive medical kits, pulse oximeters, and oxygen saturation monitoring by Sherpa guides disclosed"
+    valueText: Comprehensive medical kits, pulse oximeters, and oxygen saturation monitoring by Sherpa guides disclosed
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-hg-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: luxury_heli_tiers
     label: Luxury & helicopter EBC programs
-    valueText: "15-day Luxury Lodge EBC from $3,790+; 12-day Heli Return EBC from $4,290+; 18-day Sleeping at EBC from $4,500+"
+    valueText: 15-day Luxury Lodge EBC from $3,790+; 12-day Heli Return EBC from $4,290+; 18-day Sleeping at EBC from $4,500+
     epistemicState: company_disclosed
     confidenceLevel: high
     sourceId: src-hg-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in initial desk audit"
+    valueText: Not publicly documented in initial desk audit
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-hg-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in initial desk audit"
+    valueText: Not publicly documented in initial desk audit
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-hg-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.himalayanglacier.com

@@ -18,7 +18,10 @@ const INDEXABLE_ROUTES = [
   "/compare/3-sisters-adventure-trekking-vs-malla-sisters/",
   "/research/",
   "/research/everest-base-camp-price-index/",
+  "/research/annapurna-manaslu-langtang-price-index/",
+  "/research/nepal-trekking-transparency-report/",
   "/research/local-vs-international-operators/",
+  "/research/nepal-trekking-operator-census/",
   "/guides/",
   "/guides/lukla-flight-delay-ramechhap-policy/",
   "/guides/helicopter-rescue-scam-protection/",
@@ -48,6 +51,11 @@ const TABULAR_ROUTES = new Set([
   "/verify/",
   "/verify/how-to-verify/",
   "/tools/cost-calculator/",
+  "/research/everest-base-camp-price-index/",
+  "/research/annapurna-manaslu-langtang-price-index/",
+  "/research/nepal-trekking-transparency-report/",
+  "/research/local-vs-international-operators/",
+  "/research/nepal-trekking-operator-census/",
 ]);
 
 const JSON_LD_ROUTES = new Set([
@@ -55,6 +63,10 @@ const JSON_LD_ROUTES = new Set([
   "/companies/nepal-hiking-team/",
   "/best/everest-base-camp/",
   "/research/everest-base-camp-price-index/",
+  "/research/annapurna-manaslu-langtang-price-index/",
+  "/research/nepal-trekking-transparency-report/",
+  "/research/local-vs-international-operators/",
+  "/research/nepal-trekking-operator-census/",
   "/guides/",
   "/guides/lukla-flight-delay-ramechhap-policy/",
   "/compare/g-adventures-vs-nepal-hiking-team/",
@@ -205,8 +217,23 @@ async function runChecks() {
   const llmsTxt = await llmsRes.text();
   const llmsOk =
     llmsRes.status === 200 &&
-    llmsTxt.includes("/guides/lukla-flight-delay-ramechhap-policy/");
+    llmsTxt.includes("/guides/lukla-flight-delay-ramechhap-policy/") &&
+    llmsTxt.includes("/research/nepal-trekking-transparency-report/") &&
+    llmsTxt.includes("/datasets/tcn-operators-2027.csv");
   record("Discovery", "/llms.txt", llmsOk, `HTTP ${llmsRes.status}`);
+
+  const datasetPaths = [
+    "/datasets/tcn-operators-2027.csv",
+    "/datasets/tcn-operators-2027.json",
+    "/datasets/tcn-packages-2027.csv",
+    "/datasets/tcn-packages-2027.json",
+  ];
+  for (const dp of datasetPaths) {
+    const dsRes = await fetch(`${BASE_URL}${dp}`, { redirect: "manual" });
+    const dsText = await dsRes.text();
+    const ok = dsRes.status === 200 && dsText.length > 500;
+    record("Open Data", dp, ok, `HTTP ${dsRes.status}, ${dsText.length} bytes`);
+  }
 
   // Corrections API contract
   const badRes = await fetch(`${BASE_URL}/api/corrections/`, {

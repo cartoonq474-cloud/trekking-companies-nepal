@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:third-rock-adventures
 slug: third-rock-adventures
 brandName: Third Rock Adventures
-legalName: null
+legalName: Third Rock Adventures Pvt. Ltd.
 aliasNames: []
 profileTier: tier2_audited
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: Thamel
 hqCountry: NP
-officeAddress: "Keshar Mahal Marg, Thamel, Kathmandu, Nepal"
+officeAddress: Keshar Mahal Marg, Thamel, Kathmandu, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.thirdrockadventures.com
 budgetTier: mid_range
@@ -25,21 +25,21 @@ heliSupportStatus: company_disclosed
 pricingTransparency: published_summary
 completenessPct: 71
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "Third Rock Adventures is a Keshar Mahal Marg, Thamel-based direct Nepal operator offering private, tailor-made, and group-join departures across EBC (starting from $1,200), Annapurna Base Camp, Manaslu Circuit, and Langtang, alongside optional helicopter-return packages."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Third Rock Adventures is a Keshar Mahal Marg, Thamel-based direct Nepal operator offering private, tailor-made, and group-join departures across EBC (starting from $1,200), Annapurna Base Camp, Manaslu Circuit, and Langtang, alongside optional helicopter-return packages.
 strengths:
-  - "Publishes Keshar Mahal Marg, Thamel street address and covers all 5 core Nepal trekking routes"
-  - "Competitive EBC entry pricing (starting from $1,200 USD) with custom and group-join flexibility"
-  - "Includes licensed guides, insured porters, permits, and ground/domestic transfers in standard packages"
+  - Publishes Keshar Mahal Marg, Thamel street address and covers all 5 core Nepal trekking routes
+  - Competitive EBC entry pricing (starting from $1,200 USD) with custom and group-join flexibility
+  - Includes licensed guides, insured porters, permits, and ground/domestic transfers in standard packages
 limitations:
-  - "Many tailor-made trips quote final pricing upon request rather than fixed public tables"
-  - "OCR CAMIS registration and TAAN directory ID not publicly documented in audited pages"
-  - "Porter weight cap (kg) and weather-delay night liability not publicly documented"
+  - Many tailor-made trips quote final pricing upon request rather than fixed public tables
+  - OCR CAMIS registration and TAAN directory ID not publicly documented in audited pages
+  - Porter weight cap (kg) and weather-delay night liability not publicly documented
 bestSuitedFor:
-  - "Travelers requesting custom-tailored or private Nepal trekking quotes directly from Thamel"
+  - Travelers requesting custom-tailored or private Nepal trekking quotes directly from Thamel
 notIdealFor:
-  - "Travelers wanting fixed checkout prices without requesting a quote"
-  - "Travelers requiring UK ATOL / Western home-country bonding"
+  - Travelers wanting fixed checkout prices without requesting a quote
+  - Travelers requiring UK ATOL / Western home-country bonding
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -56,36 +56,37 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-thirdrock-site
-    verifiedAt: "2026-12-25"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-thirdrock-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: custom_tailor_made
     label: Tailor-made & starting prices
-    valueText: "EBC 14d starting from $1,200 ($1,000–$1,700 market bracket); ABC, Manaslu & Langtang custom quotes"
+    valueText: EBC 14d starting from $1,200 ($1,000–$1,700 market bracket); ABC, Manaslu & Langtang custom quotes
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-thirdrock-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: crew_permits
     label: Staff & permit coverage
-    valueText: "Licensed English-speaking guides, insured porters, and required government permits disclosed"
+    valueText: Licensed English-speaking guides, insured porters, and required government permits disclosed
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-thirdrock-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in initial desk audit"
+    valueText: Not publicly documented in initial desk audit
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-thirdrock-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.thirdrockadventures.com

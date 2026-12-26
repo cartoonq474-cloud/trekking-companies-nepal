@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:mountain-delights-treks
 slug: mountain-delights-treks
 brandName: Mountain Delights Treks
-legalName: null
+legalName: Mountain Delights Treks & Expedition
 aliasNames:
   - Mountain Delights Treks & Expedition
 profileTier: tier1_registry
@@ -11,7 +11,7 @@ foundedYear: 2004
 hqCity: Kathmandu
 hqNeighborhood: Thamel
 hqCountry: NP
-officeAddress: "Thamel, Kathmandu, Nepal"
+officeAddress: Thamel, Kathmandu, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.mountaindelights.com
 budgetTier: mid_range
@@ -26,18 +26,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 62
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Mountain Delights Treks is a Thamel, Kathmandu operator founded in 2004 by Ram Sapkota, publishing unhurried 16-day USD itineraries for Annapurna Circuit ($1,349+) and Annapurna Base Camp ($1,199+)."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Mountain Delights Treks is a Thamel, Kathmandu operator founded in 2004 by Ram Sapkota, publishing unhurried 16-day USD itineraries for Annapurna Circuit ($1,349+) and Annapurna Base Camp ($1,199+).
 strengths:
-  - "Two-decade operating history since 2004 with published Annapurna Circuit and ABC USD pricing"
-  - "Unhurried 16-day pacing across classic Annapurna routes"
+  - Two-decade operating history since 2004 with published Annapurna Circuit and ABC USD pricing
+  - Unhurried 16-day pacing across classic Annapurna routes
 limitations:
-  - "OCR and TAAN registration numbers pending direct public directory lookup"
-  - "Confirm exact hotel nights, porter weight limits, and transport upgrades before deposit"
+  - OCR and TAAN registration numbers pending direct public directory lookup
+  - Confirm exact hotel nights, porter weight limits, and transport upgrades before deposit
 bestSuitedFor:
-  - "Trekkers wanting an established Kathmandu operator with slower 16-day Annapurna schedules"
+  - Trekkers wanting an established Kathmandu operator with slower 16-day Annapurna schedules
 notIdealFor:
-  - "Time-pressed travelers wanting short 5–7 day itineraries or overseas ATOL protection"
+  - Time-pressed travelers wanting short 5–7 day itineraries or overseas ATOL protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -53,22 +53,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-mdelights-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-mdelights-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-mdelights-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.mountaindelights.com

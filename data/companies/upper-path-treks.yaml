@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:upper-path-treks
 slug: upper-path-treks
 brandName: Upper Path Treks
-legalName: null
+legalName: Upper Path Treks and Tour P. Ltd
 aliasNames:
   - Upper Path Treks And Tours
 profileTier: tier1_registry
@@ -11,7 +11,7 @@ foundedYear: null
 hqCity: Pokhara
 hqNeighborhood: Lakeside
 hqCountry: NP
-officeAddress: "Lakeside, Pokhara, Nepal"
+officeAddress: Lakeside, Pokhara, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://upperpathtreks.com
 budgetTier: mid_range
@@ -26,18 +26,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Upper Path Treks is a locally owned Lakeside, Pokhara operator offering Annapurna Base Camp, Annapurna Circuit ($1,490+ USD for 12 days), Manaslu Circuit, and Everest Base Camp treks."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Upper Path Treks is a locally owned Lakeside, Pokhara operator offering Annapurna Base Camp, Annapurna Circuit ($1,490+ USD for 12 days), Manaslu Circuit, and Everest Base Camp treks.
 strengths:
-  - "Direct Lakeside Pokhara base coordinating regional Annapurna and Himalayan departures"
-  - "Publishes starting USD pricing for its 12-day Annapurna Circuit package"
+  - Direct Lakeside Pokhara base coordinating regional Annapurna and Himalayan departures
+  - Publishes starting USD pricing for its 12-day Annapurna Circuit package
 limitations:
-  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
-  - "Verify exact trail meals, porter ratio, and Kathmandu–Pokhara transport mode before deposit"
+  - Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup
+  - Verify exact trail meals, porter ratio, and Kathmandu–Pokhara transport mode before deposit
 bestSuitedFor:
-  - "Trekkers starting in Pokhara who want a mid-range local Annapurna Circuit operator"
+  - Trekkers starting in Pokhara who want a mid-range local Annapurna Circuit operator
 notIdealFor:
-  - "Budget backpackers seeking sub-$800 Annapurna Circuit starting rates"
+  - Budget backpackers seeking sub-$800 Annapurna Circuit starting rates
 routeSlugs:
   - annapurna-base-camp
   - annapurna-circuit
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan-pokhara
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-upperpath-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-gandaki-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as member agency on official taangandaki.org (TAAN Gandaki / Pokhara) directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-upperpath-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-upperpath-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://upperpathtreks.com

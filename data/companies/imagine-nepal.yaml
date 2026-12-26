@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:imagine-nepal
 slug: imagine-nepal
 brandName: Imagine Nepal
-legalName: null
+legalName: Imagine Nepal Trek and Expedition Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: Boudha
 hqCountry: NP
-officeAddress: "Boudha-6, Kathmandu, Nepal"
+officeAddress: Boudha-6, Kathmandu, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.imagine-nepal.com
 budgetTier: premium
@@ -25,18 +25,18 @@ heliSupportStatus: company_disclosed
 pricingTransparency: published_summary
 completenessPct: 62
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Imagine Nepal is a Boudha, Kathmandu-based mountaineering and trekking company founded by Mingma Gyalje Sherpa (Mingma G), publishing rates for 8,000-meter climbs alongside a 15-day Everest Base Camp trek ($1,799 USD)."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Imagine Nepal is a Boudha, Kathmandu-based mountaineering and trekking company founded by Mingma Gyalje Sherpa (Mingma G), publishing rates for 8,000-meter climbs alongside a 15-day Everest Base Camp trek ($1,799 USD).
 strengths:
-  - "Publishes transparent USD rates across Everest Base Camp ($1,799), luxury heli-return EBC ($4,500), and peak climbs"
-  - "High-altitude Sherpa leadership with major 8,000-meter expedition logistics capacity"
+  - Publishes transparent USD rates across Everest Base Camp ($1,799), luxury heli-return EBC ($4,500), and peak climbs
+  - High-altitude Sherpa leadership with major 8,000-meter expedition logistics capacity
 limitations:
-  - "OCR and TAAN registration numbers pending direct public directory lookup"
-  - "Founding year and porter weight caps not verified in reviewed snippets"
+  - OCR and TAAN registration numbers pending direct public directory lookup
+  - Founding year and porter weight caps not verified in reviewed snippets
 bestSuitedFor:
-  - "Experienced trekkers and mountaineers comparing Sherpa-led Everest Base Camp and peak operators"
+  - Experienced trekkers and mountaineers comparing Sherpa-led Everest Base Camp and peak operators
 notIdealFor:
-  - "Budget trekkers seeking lowest-cost group departures on standard teahouse routes"
+  - Budget trekkers seeking lowest-cost group departures on standard teahouse routes
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -51,22 +51,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-imagine-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-imagine-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-imagine-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.imagine-nepal.com

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { loadDataset } from "@/lib/data/repository";
 import { BEST_HUBS } from "@/lib/data/hubs";
 import { CURATED_MATCHUPS } from "@/lib/data/matchups";
+import { RESEARCH_STUDIES } from "@/lib/data/research";
 import { getSiteUrl } from "@/lib/utils";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -14,8 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/companies/",
     "/compare/",
     "/research/",
-    "/research/everest-base-camp-price-index/",
-    "/research/local-vs-international-operators/",
+    ...RESEARCH_STUDIES.map((s) => `/research/${s.slug}/`),
     "/verify/",
     "/verify/how-to-verify/",
     "/tools/cost-calculator/",

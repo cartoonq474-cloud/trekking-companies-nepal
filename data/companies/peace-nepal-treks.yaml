@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.peacenepaltreks.com
 budgetTier: budget
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 58
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Peace Nepal Treks is a Kathmandu-based operator running budget-oriented Kanchenjunga Base Camp (19 days from $1,575+ USD) and remote eastern Nepal treks alongside classic Himalayan routes."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Peace Nepal Treks is a Kathmandu-based operator running budget-oriented Kanchenjunga Base Camp (19 days from $1,575+ USD) and remote eastern Nepal treks alongside classic Himalayan routes.
 strengths:
-  - "Accessible Kanchenjunga Base Camp entry pricing and remote-region permit handling"
-  - "Operates directly out of Kathmandu without overseas reseller markups"
+  - Accessible Kanchenjunga Base Camp entry pricing and remote-region permit handling
+  - Operates directly out of Kathmandu without overseas reseller markups
 limitations:
-  - "Budget Kanchenjunga tiers may exclude daily trail meals — verify line by line before deposit"
-  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
+  - Budget Kanchenjunga tiers may exclude daily trail meals — verify line by line before deposit
+  - Founding year, OCR, and TAAN membership IDs pending direct public lookup
 bestSuitedFor:
-  - "Value-focused trekkers comparing direct local Kanchenjunga and Manaslu quotes"
+  - Value-focused trekkers comparing direct local Kanchenjunga and Manaslu quotes
 notIdealFor:
-  - "Travelers seeking luxury lodge networks or overseas ATOL protection"
+  - Travelers seeking luxury lodge networks or overseas ATOL protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -53,22 +53,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-peacenepal-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-peacenepal-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-peacenepal-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.peacenepaltreks.com

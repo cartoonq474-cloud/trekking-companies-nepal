@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:nepal-social-treks
 slug: nepal-social-treks
 brandName: Nepal Social Treks
-legalName: null
+legalName: Nepal Social Treks & Expedition (P.) Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.nepalsocialtreks.com
 budgetTier: mid_range
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 55
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Nepal Social Treks is a Kathmandu-based trekking operator offering standard multi-day Everest Base Camp departures typically priced between $1,530 and $1,630+ USD, plus regional Himalayan treks."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Nepal Social Treks is a Kathmandu-based trekking operator offering standard multi-day Everest Base Camp departures typically priced between $1,530 and $1,630+ USD, plus regional Himalayan treks.
 strengths:
-  - "Publishes straightforward direct-local mid-range EBC rate bands online"
-  - "Covers classic Khumbu, Annapurna, Manaslu, and Langtang itineraries"
+  - Publishes straightforward direct-local mid-range EBC rate bands online
+  - Covers classic Khumbu, Annapurna, Manaslu, and Langtang itineraries
 limitations:
-  - "Official TAAN and OCR registration IDs pending public directory corroboration"
-  - "Line-item hotel, Ramechhap transfer, and porter load limits not documented in snippets"
+  - Official TAAN and OCR registration IDs pending public directory corroboration
+  - Line-item hotel, Ramechhap transfer, and porter load limits not documented in snippets
 bestSuitedFor:
-  - "Mid-range trekkers wanting direct Kathmandu quotes to benchmark alongside larger agencies"
+  - Mid-range trekkers wanting direct Kathmandu quotes to benchmark alongside larger agencies
 notIdealFor:
-  - "Travelers looking for published luxury lodge brands or Western package bonding"
+  - Travelers looking for published luxury lodge brands or Western package bonding
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -51,23 +51,24 @@ travelerSegments:
 disclosedGroundPartner: null
 credentials:
   - authorityId: taan
-    regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-nst-site
-    verifiedAt: "2026-12-26"
+    regNumber: 2008-679
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member (ID 2008-679) on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-nst-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-nst-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.nepalsocialtreks.com

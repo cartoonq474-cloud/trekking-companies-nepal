@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:luxury-holidays-nepal
 slug: luxury-holidays-nepal
 brandName: Luxury Holidays Nepal
-legalName: null
+legalName: Luxury Holidays Nepal Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.luxuryholidaynepal.com
 budgetTier: luxury
@@ -25,18 +25,18 @@ heliSupportStatus: company_disclosed
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Luxury Holidays Nepal is a Kathmandu-based luxury specialist publishing starting USD rates for high-comfort mountain lodge and private helicopter-assisted Everest Base Camp ($4,000+ USD) and Annapurna treks ($2,100–$7,500 USD)."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Luxury Holidays Nepal is a Kathmandu-based luxury specialist publishing starting USD rates for high-comfort mountain lodge and private helicopter-assisted Everest Base Camp ($4,000+ USD) and Annapurna treks ($2,100–$7,500 USD).
 strengths:
-  - "Publishes starting USD pricing for luxury lodge and helicopter-assisted itineraries"
-  - "Offers private, tailored Khumbu and Annapurna high-comfort packages"
+  - Publishes starting USD pricing for luxury lodge and helicopter-assisted itineraries
+  - Offers private, tailored Khumbu and Annapurna high-comfort packages
 limitations:
-  - "Exact lodge property names village by village above 4,000m must be confirmed in writing"
-  - "OCR and TAAN registry numbers pending direct public directory lookup"
+  - Exact lodge property names village by village above 4,000m must be confirmed in writing
+  - OCR and TAAN registry numbers pending direct public directory lookup
 bestSuitedFor:
-  - "Luxury and private travelers comparing direct-local Everest lodge and helicopter options"
+  - Luxury and private travelers comparing direct-local Everest lodge and helicopter options
 notIdealFor:
-  - "Budget trekkers or solo travelers seeking low-cost group departures"
+  - Budget trekkers or solo travelers seeking low-cost group departures
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-lhn-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-lhn-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-lhn-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.luxuryholidaynepal.com

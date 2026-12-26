@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:himalayan-wonders
 slug: himalayan-wonders
 brandName: Himalayan Wonders
-legalName: null
+legalName: Himalayan Wonders Adventure Pvt. Ltd.
 aliasNames: []
 profileTier: tier2_audited
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: 2011
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (public street address not listed in audited snippets)"
+officeAddress: Kathmandu, Nepal (public street address not listed in audited snippets)
 officeVerifiedStatus: not_publicly_documented
 websiteUrl: https://www.himalayanwonders.com
 budgetTier: mid_range
@@ -25,22 +25,22 @@ heliSupportStatus: company_disclosed
 pricingTransparency: published_summary
 completenessPct: 72
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "Himalayan Wonders is a Nepal trekking operator founded in 2011 specializing in Everest and Annapurna treks, publishing fixed-departure Everest Base Camp pricing around $1,999 USD alongside Jiri approach and helicopter-return options. The company discloses TAAN membership on its official website; OCR corporate registration and detailed weather-delay hotel clauses are not publicly documented in reviewed pages."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Himalayan Wonders is a Nepal trekking operator founded in 2011 specializing in Everest and Annapurna treks, publishing fixed-departure Everest Base Camp pricing around $1,999 USD alongside Jiri approach and helicopter-return options. The company discloses TAAN membership on its official website; OCR corporate registration and detailed weather-delay hotel clauses are not publicly documented in reviewed pages.
 strengths:
-  - "Operating since 2011 with transparent fixed-departure Everest Base Camp pricing (~$1,999 USD)"
-  - "Offers standard, Jiri overland, and luxury/heli-return Everest variations"
-  - "Discloses TAAN affiliation on its official website"
+  - Operating since 2011 with transparent fixed-departure Everest Base Camp pricing (~$1,999 USD)
+  - Offers standard, Jiri overland, and luxury/heli-return Everest variations
+  - Discloses TAAN affiliation on its official website
 limitations:
-  - "Lukla/Ramechhap weather-delay extra night liability is not documented in summary pages"
-  - "OCR corporate registration and porter max load limit (kg) are not publicly documented"
-  - "Higher price point than entry-tier direct Kathmandu operators"
+  - Lukla/Ramechhap weather-delay extra night liability is not documented in summary pages
+  - OCR corporate registration and porter max load limit (kg) are not publicly documented
+  - Higher price point than entry-tier direct Kathmandu operators
 bestSuitedFor:
-  - "Mid-range trekkers preferring fixed-departure EBC itineraries with an established operator since 2011"
-  - "Everest trekkers comparing classic Jiri or heli-return upgrades"
+  - Mid-range trekkers preferring fixed-departure EBC itineraries with an established operator since 2011
+  - Everest trekkers comparing classic Jiri or heli-return upgrades
 notIdealFor:
-  - "Strict budget trekkers targeting sub-$1,500 direct EBC packages"
-  - "Travelers requiring UK ATOL or foreign consumer bonding"
+  - Strict budget trekkers targeting sub-$1,500 direct EBC packages
+  - Travelers requiring UK ATOL or foreign consumer bonding
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -57,41 +57,42 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-hw-site
-    verifiedAt: "2026-12-25"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-hw-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: dot
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-hw-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: heli_options
     label: Helicopter-return & luxury trek variants
-    valueText: "Publishes standard 14-day EBC (~$1,999), Jiri approach, and luxury/heli-return variants ($2,395–$3,499+)"
+    valueText: Publishes standard 14-day EBC (~$1,999), Jiri approach, and luxury/heli-return variants ($2,395–$3,499+)
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-hw-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed public pages"
+    valueText: Not publicly documented in reviewed public pages
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-hw-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in reviewed public pages — confirm in writing prior to deposit"
+    valueText: Not publicly documented in reviewed public pages — confirm in writing prior to deposit
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-hw-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.himalayanwonders.com

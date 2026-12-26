@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: Thamel
 hqCountry: NP
-officeAddress: "Saat Ghumti Chowk, Thamel, Kathmandu, Nepal"
+officeAddress: Saat Ghumti Chowk, Thamel, Kathmandu, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.discoveryworldtrekking.com
 budgetTier: budget
@@ -25,22 +25,22 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_itemized
 completenessPct: 74
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "Discovery World Trekking is a Thamel-headquartered Nepal trekking operator publishing accessible group-scaled pricing across Everest Base Camp ($1,100–$1,500+ range) and Annapurna Circuit ($800–$1,200+ range). The company discloses TAAN, NMA, NTB, KEEP, and Nepal Rastra Bank foreign-exchange affiliations on its website; OCR registration IDs and detailed weather-delay hotel clauses remain undocumented."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Discovery World Trekking is a Thamel-headquartered Nepal trekking operator publishing accessible group-scaled pricing across Everest Base Camp ($1,100–$1,500+ range) and Annapurna Circuit ($800–$1,200+ range). The company discloses TAAN, NMA, NTB, KEEP, and Nepal Rastra Bank foreign-exchange affiliations on its website; OCR registration IDs and detailed weather-delay hotel clauses remain undocumented.
 strengths:
-  - "Publishes accessible multi-route pricing including EBC ($1,100–$1,500+) and Annapurna Circuit ($800–$1,200+)"
-  - "Discloses Saat Ghumti Chowk, Thamel headquarters plus TAAN, NMA, NTB, KEEP, and NRB FX affiliations"
-  - "Bundles domestic Lukla/Ramechhap flights, permits, guide, porters, and trail meals on EBC quotes"
+  - Publishes accessible multi-route pricing including EBC ($1,100–$1,500+) and Annapurna Circuit ($800–$1,200+)
+  - Discloses Saat Ghumti Chowk, Thamel headquarters plus TAAN, NMA, NTB, KEEP, and NRB FX affiliations
+  - Bundles domestic Lukla/Ramechhap flights, permits, guide, porters, and trail meals on EBC quotes
 limitations:
-  - "Promotional and seasonal pricing shifts frequently — confirm exact departure quotes before booking"
-  - "Weather-delay extra hotel night responsibility and porter max weight (kg) are not documented"
-  - "No independent OCR corporate registration number archived yet"
+  - Promotional and seasonal pricing shifts frequently — confirm exact departure quotes before booking
+  - Weather-delay extra hotel night responsibility and porter max weight (kg) are not documented
+  - No independent OCR corporate registration number archived yet
 bestSuitedFor:
-  - "Budget-conscious trekkers comparing direct Kathmandu EBC and Annapurna Circuit pricing"
-  - "Solo or group-joining travelers looking for published Thamel office contact details"
+  - Budget-conscious trekkers comparing direct Kathmandu EBC and Annapurna Circuit pricing
+  - Solo or group-joining travelers looking for published Thamel office contact details
 notIdealFor:
-  - "Luxury lodge travelers requiring true mountain lodges (Yeti/Everest Summit)"
-  - "Travelers seeking UK ATOL or Western home-country bonding"
+  - Luxury lodge travelers requiring true mountain lodges (Yeti/Everest Summit)
+  - Travelers seeking UK ATOL or Western home-country bonding
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -57,46 +57,47 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-dwt-site
-    verifiedAt: "2026-12-25"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: nma
     regNumber: null
     epistemicState: company_disclosed
     sourceId: src-dwt-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: nrb-fx
     regNumber: null
     epistemicState: company_disclosed
     sourceId: src-dwt-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-dwt-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: multi_route_pricing
     label: Published route pricing transparency
-    valueText: "Publishes EBC 14-day ($1,100–$1,500+ range) and Annapurna Circuit 14-day ($800–$1,200+ range) with group discounts"
+    valueText: Publishes EBC 14-day ($1,100–$1,500+ range) and Annapurna Circuit 14-day ($800–$1,200+ range) with group discounts
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-dwt-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed public pages"
+    valueText: Not publicly documented in reviewed public pages
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-dwt-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in reviewed public pages — confirm extra night costs in writing"
+    valueText: Not publicly documented in reviewed public pages — confirm extra night costs in writing
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-dwt-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.discoveryworldtrekking.com

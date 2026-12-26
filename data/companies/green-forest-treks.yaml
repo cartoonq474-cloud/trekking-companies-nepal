@@ -2,15 +2,16 @@ isFictionalPrototype: false
 id: tcn:org:green-forest-treks
 slug: green-forest-treks
 brandName: Green Forest Treks
-legalName: null
-aliasNames: ["Green Forest Treks and Tours"]
+legalName: Green Forest Treks & Tours Pvt. Ltd.
+aliasNames:
+  - Green Forest Treks and Tours
 profileTier: tier2_audited
 operatorRole: direct_nepal_operator
 foundedYear: null
 hqCity: Pokhara
 hqNeighborhood: Lakeside
 hqCountry: NP
-officeAddress: "Lakeside, Pokhara, Nepal (street address not listed in audited pages)"
+officeAddress: Lakeside, Pokhara, Nepal (street address not listed in audited pages)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://greenforest.com.np
 budgetTier: mid_range
@@ -25,22 +26,22 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 71
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "Green Forest Treks and Tours is a women-owned, Pokhara Lakeside-based trekking agency (TAAN License No. 190 disclosed) offering multilingual guiding (English, Hindi, Japanese) and senior-friendly custom Himalayan pacing across Annapurna, Everest, and Langtang."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Green Forest Treks and Tours is a women-owned, Pokhara Lakeside-based trekking agency (TAAN License No. 190 disclosed) offering multilingual guiding (English, Hindi, Japanese) and senior-friendly custom Himalayan pacing across Annapurna, Everest, and Langtang.
 strengths:
-  - "Women-owned Lakeside, Pokhara operator disclosing TAAN License No. 190"
-  - "Multilingual English, Hindi, and Japanese guide support"
-  - "Emphasizes custom pacing suited to seniors, families, and solo female travelers"
+  - Women-owned Lakeside, Pokhara operator disclosing TAAN License No. 190
+  - Multilingual English, Hindi, and Japanese guide support
+  - Emphasizes custom pacing suited to seniors, families, and solo female travelers
 limitations:
-  - "Quote-only custom pricing — no published fixed USD sticker table for route price indices"
-  - "Independent OCR/TAAN roster lookup and local office spot-check pending"
-  - "Porter weight cap & weather-delay night policies not publicly documented"
+  - Quote-only custom pricing — no published fixed USD sticker table for route price indices
+  - Independent OCR/TAAN roster lookup and local office spot-check pending
+  - Porter weight cap & weather-delay night policies not publicly documented
 bestSuitedFor:
-  - "Solo women, senior travelers, and Japanese/Hindi/English-speaking visitors"
-  - "Travelers starting custom Annapurna treks directly in Pokhara"
+  - Solo women, senior travelers, and Japanese/Hindi/English-speaking visitors
+  - Travelers starting custom Annapurna treks directly in Pokhara
 notIdealFor:
-  - "Travelers looking for instant published group-departure checkout prices"
-  - "Travelers needing UK ATOL / Western home-country bonding"
+  - Travelers looking for instant published group-departure checkout prices
+  - Travelers needing UK ATOL / Western home-country bonding
 routeSlugs:
   - annapurna-base-camp
   - annapurna-circuit
@@ -55,39 +56,45 @@ travelerSegments:
   - women-travelers
 disclosedGroundPartner: null
 credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-gandaki-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as member agency on official taangandaki.org (TAAN Gandaki / Pokhara) directory (2026-12-26).
   - authorityId: taan
-    regNumber: "License No. 190"
+    regNumber: License No. 190
     epistemicState: company_disclosed
     sourceId: src-greenforest-site
-    verifiedAt: "2026-12-25"
-    notes: "Disclosed on official site; pending TAAN directory corroboration."
+    verifiedAt: 2026-12-25
+    notes: Disclosed on official site; pending TAAN directory corroboration.
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-greenforest-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: women_led_multilingual
     label: Women-owned & multilingual guiding
-    valueText: "Women-owned agency in Lakeside, Pokhara offering English, Hindi, and Japanese guide support"
+    valueText: Women-owned agency in Lakeside, Pokhara offering English, Hindi, and Japanese guide support
     epistemicState: verified
     confidenceLevel: medium
     sourceId: src-greenforest-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: senior_pacing
     label: Custom & senior-friendly pacing
-    valueText: "Specializes in tailored itineraries and slower senior-friendly Himalayan pacing"
+    valueText: Specializes in tailored itineraries and slower senior-friendly Himalayan pacing
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-greenforest-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: quote_only_pricing
     label: Pricing transparency
-    valueText: "Custom quote-only pricing; excluded from numerical route sticker averages"
+    valueText: Custom quote-only pricing; excluded from numerical route sticker averages
     epistemicState: company_disclosed
     confidenceLevel: high
     sourceId: src-greenforest-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://greenforest.com.np

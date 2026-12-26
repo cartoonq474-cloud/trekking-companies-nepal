@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:earthbound-expeditions
 slug: earthbound-expeditions
 brandName: Earthbound Expeditions
-legalName: null
+legalName: Earthbound Expeditions Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: 1999
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.enepaltrekking.com
 budgetTier: mid_range
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 62
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Earthbound Expeditions is a Kathmandu-based Nepal operator founded in 1999, publishing USD rates for Annapurna Circuit ($1,497, 14 days), Annapurna Base Camp ($1,287, 14 days), and lodge-to-lodge comfort treks."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Earthbound Expeditions is a Kathmandu-based Nepal operator founded in 1999, publishing USD rates for Annapurna Circuit ($1,497, 14 days), Annapurna Base Camp ($1,287, 14 days), and lodge-to-lodge comfort treks.
 strengths:
-  - "Long operating history since 1999 with published Annapurna Circuit and ABC pricing"
-  - "Offers both upgraded teahouse treks and higher-comfort lodge-to-lodge Annapurna options"
+  - Long operating history since 1999 with published Annapurna Circuit and ABC pricing
+  - Offers both upgraded teahouse treks and higher-comfort lodge-to-lodge Annapurna options
 limitations:
-  - "OCR and TAAN registration numbers pending direct public directory corroboration"
-  - "Confirm exact hotel nights, porter weight limits, and single supplements in writing"
+  - OCR and TAAN registration numbers pending direct public directory corroboration
+  - Confirm exact hotel nights, porter weight limits, and single supplements in writing
 bestSuitedFor:
-  - "Trekkers wanting an established local Kathmandu agency for mid-range or upgraded Annapurna treks"
+  - Trekkers wanting an established local Kathmandu agency for mid-range or upgraded Annapurna treks
 notIdealFor:
-  - "Budget travelers looking for bare-bones sub-$700 Annapurna itineraries"
+  - Budget travelers looking for bare-bones sub-$700 Annapurna itineraries
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -51,23 +51,24 @@ travelerSegments:
 disclosedGroundPartner: null
 credentials:
   - authorityId: taan
-    regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-earthbound-site
-    verifiedAt: "2026-12-26"
+    regNumber: 2003-436
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member (ID 2003-436) on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-earthbound-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-earthbound-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.enepaltrekking.com

@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:nepal-sanctuary-treks
 slug: nepal-sanctuary-treks
 brandName: Nepal Sanctuary Treks
-legalName: null
+legalName: Nepal Sanctuary Treks (P) Ltd.
 aliasNames: []
 profileTier: tier2_audited
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: 1998
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal"
+officeAddress: Kathmandu, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.nepalsanctuarytreks.com
 budgetTier: mid_range
@@ -25,22 +25,22 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 68
 indexable: true
-lastFullAuditAt: "2026-12-25"
-editorialSummary: "Nepal Sanctuary Treks is a boutique Kathmandu-based destination management and trekking company established in 1998, specializing in tailor-made private journeys, family trips, and small-group Himalayan treks. Operating on a custom quote model, it discloses TAAN and NMA affiliations under Government of Nepal tourism licensing."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Nepal Sanctuary Treks is a boutique Kathmandu-based destination management and trekking company established in 1998, specializing in tailor-made private journeys, family trips, and small-group Himalayan treks. Operating on a custom quote model, it discloses TAAN and NMA affiliations under Government of Nepal tourism licensing.
 strengths:
-  - "Founded in 1998 with over 25 years of boutique private and family-oriented Himalayan operations"
-  - "Specializes in tailor-made itineraries balancing cultural journeys with Annapurna and Everest trekking"
-  - "Discloses TAAN and NMA affiliations under Government of Nepal licensing"
+  - Founded in 1998 with over 25 years of boutique private and family-oriented Himalayan operations
+  - Specializes in tailor-made itineraries balancing cultural journeys with Annapurna and Everest trekking
+  - Discloses TAAN and NMA affiliations under Government of Nepal licensing
 limitations:
-  - "Custom quote-only pricing limits instant published EBC comparisons"
-  - "OCR corporate registration ID and porter max weight (kg) are not publicly documented in reviewed pages"
-  - "Weather-delay extra hotel night liability must be confirmed in writing per custom quote"
+  - Custom quote-only pricing limits instant published EBC comparisons
+  - OCR corporate registration ID and porter max weight (kg) are not publicly documented in reviewed pages
+  - Weather-delay extra hotel night liability must be confirmed in writing per custom quote
 bestSuitedFor:
-  - "Families and private travelers seeking customized pacing rather than fixed budget departures"
-  - "Travelers combining cultural tours with moderate Himalayan treks"
+  - Families and private travelers seeking customized pacing rather than fixed budget departures
+  - Travelers combining cultural tours with moderate Himalayan treks
 notIdealFor:
-  - "Solo budget backpackers looking for instant lowest-price group departures"
-  - "Travelers requiring UK ATOL consumer financial protection"
+  - Solo budget backpackers looking for instant lowest-price group departures
+  - Travelers requiring UK ATOL consumer financial protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -57,41 +57,42 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-nst-site
-    verifiedAt: "2026-12-25"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: nma
     regNumber: null
     epistemicState: company_disclosed
     sourceId: src-nst-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-nst-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 claims:
   - attributeKey: boutique_model
     label: Boutique private & family focus
-    valueText: "Established 1998; specializes in tailor-made private journeys, family trips, and small-group treks"
+    valueText: Established 1998; specializes in tailor-made private journeys, family trips, and small-group treks
     epistemicState: company_disclosed
     confidenceLevel: medium
     sourceId: src-nst-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed public pages"
+    valueText: Not publicly documented in reviewed public pages
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-nst-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
   - attributeKey: weather_delay_policy
     label: Lukla weather-delay liability
-    valueText: "Not publicly documented in reviewed public pages — request terms with custom quote"
+    valueText: Not publicly documented in reviewed public pages — request terms with custom quote
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-nst-site
-    verifiedAt: "2026-12-25"
+    verifiedAt: 2026-12-25
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.nepalsanctuarytreks.com

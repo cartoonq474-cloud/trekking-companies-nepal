@@ -24,11 +24,11 @@
 
 - id: taan-pokhara
   slug: taan-pokhara
-  name: Trekking Agencies' Association of Nepal — Western Regional Chapter (Pokhara)
+  name: Trekking Agencies' Association of Nepal — Gandaki / Pokhara Chapter
   shortName: TAAN Pokhara
   jurisdiction: Nepal
-  officialUrl: https://taanpokhara.org
-  lookupNotes: Regional association directory covering Pokhara-based trekking operators.
+  officialUrl: https://taangandaki.org
+  lookupNotes: Official TAAN Gandaki Province regional directory covering Pokhara-based trekking operators.
 
 - id: nma
   slug: nma

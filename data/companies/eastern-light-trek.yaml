@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:eastern-light-trek
 slug: eastern-light-trek
 brandName: Eastern Light Trek
-legalName: null
+legalName: Eastern Light Trek P. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Pokhara
 hqNeighborhood: Lakeside
 hqCountry: NP
-officeAddress: "Lakeside, Pokhara, Nepal"
+officeAddress: Lakeside, Pokhara, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://easternlighttrek.com
 budgetTier: budget
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 58
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Eastern Light Trek is a guide-owned trekking operator based in Lakeside, Pokhara, focusing on Annapurna Base Camp, Mardi Himal, Poon Hill, and regional Annapurna departures with custom quotes."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Eastern Light Trek is a guide-owned trekking operator based in Lakeside, Pokhara, focusing on Annapurna Base Camp, Mardi Himal, Poon Hill, and regional Annapurna departures with custom quotes.
 strengths:
-  - "Guide-owned Pokhara base directly serving Annapurna Sanctuary and foothill trails"
-  - "Supports tailored private itineraries departing straight from Pokhara"
+  - Guide-owned Pokhara base directly serving Annapurna Sanctuary and foothill trails
+  - Supports tailored private itineraries departing straight from Pokhara
 limitations:
-  - "Custom quote-only pricing with no fixed online USD package matrix"
-  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
+  - Custom quote-only pricing with no fixed online USD package matrix
+  - Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup
 bestSuitedFor:
-  - "Trekkers already in Pokhara looking to request a direct quote from a guide-owned agency"
+  - Trekkers already in Pokhara looking to request a direct quote from a guide-owned agency
 notIdealFor:
-  - "Travelers comparing fixed online USD rates or seeking overseas consumer protection"
+  - Travelers comparing fixed online USD rates or seeking overseas consumer protection
 routeSlugs:
   - annapurna-base-camp
   - annapurna-circuit
@@ -50,22 +50,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan-pokhara
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-easternlight-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-gandaki-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as member agency on official taangandaki.org (TAAN Gandaki / Pokhara) directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-easternlight-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-easternlight-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://easternlighttrek.com

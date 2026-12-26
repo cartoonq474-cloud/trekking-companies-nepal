@@ -1,19 +1,30 @@
 # Trekking Companies Nepal (TCN)
 
 > Nepal's independent trekking company comparison, verification, and industry intelligence platform.
-> Note: TCN currently publishes public-records audits (2026-12-25) for 40 real operators and 44 multi-route benchmark packages across EBC, ABC, Annapurna Circuit, Manaslu Circuit, and Langtang Valley, compiled strictly from public websites and official online registries.
+> Note: TCN publishes public-records audits (2026-12-26) for 106 real operators, 116 multi-route benchmark packages across EBC, ABC, Annapurna Circuit, Manaslu Circuit, and Langtang Valley, 20 curated matchups, and 5 original research studies compiled strictly from public websites and official online registries.
 
 ## Core Reference Assets
 - [Homepage — Best Trekking Companies in Nepal](/)
-- [Company Directory](/companies/)
+- [Company Directory (106 Operators)](/companies/)
 - [Dynamic Side-by-Side Comparison Engine](/compare/)
 - [TCN Research Center](/research/)
-- [TCN EBC True-Cost Price Index](/research/everest-base-camp-price-index/)
-- [Local vs. International Operators Study](/research/local-vs-international-operators/)
+
+## Original Research Studies (2027)
+- [Everest Base Camp True-Cost Price Index](/research/everest-base-camp-price-index/)
+- [Annapurna, Manaslu & Langtang True-Cost Price Index](/research/annapurna-manaslu-langtang-price-index/)
+- [Nepal Trekking Company Transparency Report](/research/nepal-trekking-transparency-report/)
+- [Local Nepal Operators vs. International Brands](/research/local-vs-international-operators/)
+- [Nepal Trekking Operator Census](/research/nepal-trekking-operator-census/)
+
+## Open Datasets (CC BY 4.0)
+- [Operators Dataset (CSV)](/datasets/tcn-operators-2027.csv)
+- [Operators Dataset (JSON)](/datasets/tcn-operators-2027.json)
+- [Normalized Trek Packages (CSV)](/datasets/tcn-packages-2027.csv)
+- [Normalized Trek Packages (JSON)](/datasets/tcn-packages-2027.json)
 
 ## Verification & Methodology
 - [Company Credential Checker](/verify/)
-- [Audit Methodology & TCEI v1.0](/methodology/)
+- [Audit Methodology](/methodology/)
 - [How to Verify a Nepal Trekking Agency](/verify/how-to-verify/)
 
 ## Interactive Vetting Tools
@@ -21,19 +32,14 @@
 - [Booking Due Diligence Checklist](/tools/booking-checklist/)
 - [Trekking Company Finder](/tools/company-finder/)
 
-## Editorial Comparisons
-- [Ace the Himalaya vs. Nepal Hiking Team](/compare/ace-the-himalaya-vs-nepal-hiking-team/)
-- [G Adventures vs. Intrepid Travel](/compare/g-adventures-vs-intrepid-travel/)
-- [G Adventures vs. Nepal Hiking Team](/compare/g-adventures-vs-nepal-hiking-team/)
-- [3 Sisters Adventure Trekking vs. Malla Sisters](/compare/3-sisters-adventure-trekking-vs-malla-sisters/)
-- [Himalayan Glacier vs. Thamserku Trekking](/compare/himalayan-glacier-vs-thamserku-trekking/)
-- [Editorial Independence Charter](/editorial/independence/)
-- [Corrections & Right of Reply](/editorial/corrections/)
+## Agency-Vetting Guides & Trust Policies
 - [Agency-Vetting Guides Hub](/guides/)
 - [How to Choose a Trekking Company](/guides/how-to-choose-trekking-company/)
 - [Lukla Flight Delay & Ramechhap Transfer Policy Guide](/guides/lukla-flight-delay-ramechhap-policy/)
 - [Helicopter Rescue Scam Protection Guide](/guides/helicopter-rescue-scam-protection/)
 - [Mandatory Guide, Solo Trekker & Manaslu RAP Rules](/guides/mandatory-guide-solo-manaslu-rules/)
+- [Editorial Independence Charter](/editorial/independence/)
+- [Corrections & Right of Reply](/editorial/corrections/)
 
 ## Route & Segment Hubs
 - [Everest Base Camp](/best/everest-base-camp/)
@@ -42,4 +48,6 @@
 - [Manaslu Circuit](/best/manaslu-circuit/)
 - [Langtang Valley](/best/langtang-valley/)
 - [Local Nepal Operators](/best/local-operators/)
+- [Kathmandu Operators](/best/kathmandu/)
+- [Pokhara Operators](/best/pokhara/)
 - [Women Travelers](/best/women-travelers/)

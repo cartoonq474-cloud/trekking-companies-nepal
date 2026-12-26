@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:everest-trekking-routes
 slug: everest-trekking-routes
 brandName: Everest Trekking Routes
-legalName: null
+legalName: Everest Trekking Routes Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.everesttrekkingroutes.com
 budgetTier: budget
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Everest Trekking Routes is a Kathmandu-based operator publishing starting USD pricing across Annapurna Circuit ($750+), Annapurna Base Camp ($690), Manaslu Circuit ($925+), and Langtang Valley ($550)."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Everest Trekking Routes is a Kathmandu-based operator publishing starting USD pricing across Annapurna Circuit ($750+), Annapurna Base Camp ($690), Manaslu Circuit ($925+), and Langtang Valley ($550).
 strengths:
-  - "Publishes starting USD pricing across four major non-Everest routes in addition to Khumbu"
-  - "Competitive direct Kathmandu pricing with transparent list of excluded trail extras"
+  - Publishes starting USD pricing across four major non-Everest routes in addition to Khumbu
+  - Competitive direct Kathmandu pricing with transparent list of excluded trail extras
 limitations:
-  - "Founding year, OCR, and TAAN membership IDs pending direct public directory lookup"
-  - "Confirm Kathmandu hotel nights and private jeep vs. public bus transport in writing"
+  - Founding year, OCR, and TAAN membership IDs pending direct public directory lookup
+  - Confirm Kathmandu hotel nights and private jeep vs. public bus transport in writing
 bestSuitedFor:
-  - "Budget-to-mid-range trekkers comparing direct local quotes across all five major Nepal routes"
+  - Budget-to-mid-range trekkers comparing direct local quotes across all five major Nepal routes
 notIdealFor:
-  - "Luxury lodge travelers or buyers requiring overseas financial bonding"
+  - Luxury lodge travelers or buyers requiring overseas financial bonding
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-etr-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-etr-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-etr-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.everesttrekkingroutes.com

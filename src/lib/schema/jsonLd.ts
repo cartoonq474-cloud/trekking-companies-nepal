@@ -177,6 +177,7 @@ export function buildResearchDatasetGraph(params: {
   datePublished: string;
   dateModified: string;
   variableMeasured: string[];
+  downloads?: ReadonlyArray<{ name: string; contentUrl: string; encodingFormat: string }>;
 }) {
   const siteUrl = getSiteUrl();
   const url = `${siteUrl}/research/${params.slug}/`;
@@ -202,10 +203,23 @@ export function buildResearchDatasetGraph(params: {
         description: params.description,
         url,
         creator: { "@id": `${siteUrl}/#tcn-org` },
+        license: "https://creativecommons.org/licenses/by/4.0/",
         spatialCoverage: "Nepal",
         temporalCoverage: "2026/2027",
         variableMeasured: params.variableMeasured,
         measurementTechnique: "TCN 14-point normalized all-in USD package comparison methodology",
+        ...(params.downloads && params.downloads.length > 0
+          ? {
+              distribution: params.downloads.map((d) => ({
+                "@type": "DataDownload",
+                name: d.name,
+                encodingFormat: d.encodingFormat,
+                contentUrl: d.contentUrl.startsWith("http")
+                  ? d.contentUrl
+                  : `${siteUrl}${d.contentUrl}`,
+              })),
+            }
+          : {}),
       },
       buildBreadcrumbNode([
         { name: "Home", url: "/" },

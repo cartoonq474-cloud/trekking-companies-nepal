@@ -47,10 +47,12 @@ const NAV_GROUPS: NavGroup[] = [
   {
     label: "Research",
     items: [
-      { label: "Research Center", href: "/research/", desc: "All original industry studies" },
+      { label: "Research Center", href: "/research/", desc: "All 5 studies & open datasets" },
       { label: "EBC True-Cost Price Index", href: "/research/everest-base-camp-price-index/", desc: "Advertised vs. all-in study" },
+      { label: "Annapurna & Manaslu Index", href: "/research/annapurna-manaslu-langtang-price-index/", desc: "4 non-EBC route benchmarks" },
+      { label: "Transparency Report (2027)", href: "/research/nepal-trekking-transparency-report/", desc: "TAAN, pricing & policy audit" },
+      { label: "Operator Census (2027)", href: "/research/nepal-trekking-operator-census/", desc: "HQ, decades & route coverage" },
       { label: "Agency-Vetting Guides", href: "/guides/", desc: "Ramechhap, rescue & RAP rules" },
-      { label: "How to Choose a Company", href: "/guides/how-to-choose-trekking-company/", desc: "Buyer vetting guide" },
     ],
   },
   {

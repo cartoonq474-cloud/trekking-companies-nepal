@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:nepal-hiking-adventure
 slug: nepal-hiking-adventure
 brandName: Nepal Hiking Adventure
-legalName: null
+legalName: Nepal Hiking Adventure Company Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.nepalhikingadventure.com
 budgetTier: mid_range
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Nepal Hiking Adventure is a Kathmandu-based operator publishing USD pricing across Annapurna Circuit ($1,060), Manaslu Circuit ($1,399, 17 days), and Langtang Valley ($1,099, 12 days) alongside Kanchenjunga treks."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Nepal Hiking Adventure is a Kathmandu-based operator publishing USD pricing across Annapurna Circuit ($1,060), Manaslu Circuit ($1,399, 17 days), and Langtang Valley ($1,099, 12 days) alongside Kanchenjunga treks.
 strengths:
-  - "Publishes starting USD pricing across Annapurna Circuit, Manaslu Circuit, and Langtang Valley"
-  - "Offers unhurried longer itineraries (17-day Manaslu and 12-day Langtang) plus remote Kanchenjunga"
+  - Publishes starting USD pricing across Annapurna Circuit, Manaslu Circuit, and Langtang Valley
+  - Offers unhurried longer itineraries (17-day Manaslu and 12-day Langtang) plus remote Kanchenjunga
 limitations:
-  - "Founding year, OCR, and TAAN membership IDs pending direct public lookup"
-  - "Confirm promotional discounts vs. standard pricing and exact city hotel nights in writing"
+  - Founding year, OCR, and TAAN membership IDs pending direct public lookup
+  - Confirm promotional discounts vs. standard pricing and exact city hotel nights in writing
 bestSuitedFor:
-  - "Trekkers wanting slower multi-route itineraries with published USD rates from Kathmandu"
+  - Trekkers wanting slower multi-route itineraries with published USD rates from Kathmandu
 notIdealFor:
-  - "Ultra-budget travelers looking for sub-$500 short Langtang packages"
+  - Ultra-budget travelers looking for sub-$500 short Langtang packages
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -53,22 +53,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-nhadv-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-nhadv-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-nhadv-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.nepalhikingadventure.com

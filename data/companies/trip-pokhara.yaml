@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:trip-pokhara
 slug: trip-pokhara
 brandName: Trip Pokhara
-legalName: null
+legalName: Trip Pokhara Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Pokhara
 hqNeighborhood: Lakeside
 hqCountry: NP
-officeAddress: "Lakeside, Pokhara, Nepal"
+officeAddress: Lakeside, Pokhara, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.trippokhara.com
 budgetTier: budget
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_itemized
 completenessPct: 62
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Trip Pokhara is a Lakeside, Pokhara operator publishing granular group-size pricing tiers for Annapurna Base Camp ($645–$1,100 USD) and Annapurna Circuit ($999–$1,490 USD), helping trekkers departing directly from Pokhara."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Trip Pokhara is a Lakeside, Pokhara operator publishing granular group-size pricing tiers for Annapurna Base Camp ($645–$1,100 USD) and Annapurna Circuit ($999–$1,490 USD), helping trekkers departing directly from Pokhara.
 strengths:
-  - "Publishes transparent 5-tier group-size pricing (solo through 10+ pax) on ABC and Annapurna Circuit"
-  - "Pokhara Lakeside base reduces transit overhead for direct Annapurna departures"
+  - Publishes transparent 5-tier group-size pricing (solo through 10+ pax) on ABC and Annapurna Circuit
+  - Pokhara Lakeside base reduces transit overhead for direct Annapurna departures
 limitations:
-  - "Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup"
-  - "Verify exact trail meal inclusions, porter ratio, and Kathmandu-to-Pokhara transit in writing"
+  - Founding year, OCR, and TAAN Pokhara registration IDs pending direct public lookup
+  - Verify exact trail meal inclusions, porter ratio, and Kathmandu-to-Pokhara transit in writing
 bestSuitedFor:
-  - "Trekkers already heading to Pokhara who want transparent tiered Annapurna group pricing"
+  - Trekkers already heading to Pokhara who want transparent tiered Annapurna group pricing
 notIdealFor:
-  - "Travelers looking for overseas financial protection or luxury lodge-to-lodge packages"
+  - Travelers looking for overseas financial protection or luxury lodge-to-lodge packages
 routeSlugs:
   - annapurna-base-camp
   - annapurna-circuit
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan-pokhara
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-trippokhara-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-gandaki-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as member agency on official taangandaki.org (TAAN Gandaki / Pokhara) directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-trippokhara-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-trippokhara-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.trippokhara.com

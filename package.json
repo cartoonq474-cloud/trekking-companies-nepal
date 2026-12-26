@@ -12,6 +12,7 @@
     "test": "vitest run",
     "data:validate": "tsx scripts/sync-db.ts --validate-only",
     "data:sync": "tsx scripts/sync-db.ts",
+    "data:export": "tsx scripts/export-datasets.ts",
     "db:push": "drizzle-kit push",
     "qa:ssr": "tsx scripts/qa-ssr.ts",
     "qa:ci": "npm run data:validate && npm test && npm run typecheck && npm run build && npm run qa:ssr"

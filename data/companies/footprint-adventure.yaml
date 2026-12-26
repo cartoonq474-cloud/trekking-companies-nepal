@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.footprintadventure.com
 budgetTier: mid_range
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Footprint Adventure is a Kathmandu-based trekking operator offering overland trips starting from Kathmandu across Manaslu Circuit ($1,200+), Langtang Valley ($606+), Annapurna, and Everest."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Footprint Adventure is a Kathmandu-based trekking operator offering overland trips starting from Kathmandu across Manaslu Circuit ($1,200+), Langtang Valley ($606+), Annapurna, and Everest.
 strengths:
-  - "Publishes starting USD pricing on Manaslu Circuit and Langtang Valley packages"
-  - "Includes standard regional permit handling and licensed guide support on reviewed listings"
+  - Publishes starting USD pricing on Manaslu Circuit and Langtang Valley packages
+  - Includes standard regional permit handling and licensed guide support on reviewed listings
 limitations:
-  - "Founding year, OCR, and TAAN directory IDs pending direct verification"
-  - "Confirm porter weight caps, city hotel nights, and exact group-size price tier in writing"
+  - Founding year, OCR, and TAAN directory IDs pending direct verification
+  - Confirm porter weight caps, city hotel nights, and exact group-size price tier in writing
 bestSuitedFor:
-  - "Trekkers comparing mid-range Manaslu and Langtang itineraries departing from Kathmandu"
+  - Trekkers comparing mid-range Manaslu and Langtang itineraries departing from Kathmandu
 notIdealFor:
-  - "Travelers looking for overseas ATOL bonding or luxury lodge-to-lodge packages"
+  - Travelers looking for overseas ATOL bonding or luxury lodge-to-lodge packages
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-footprint-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-footprint-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-footprint-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.footprintadventure.com

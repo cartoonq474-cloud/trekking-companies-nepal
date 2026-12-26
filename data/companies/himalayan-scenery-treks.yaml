@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:himalayan-scenery-treks
 slug: himalayan-scenery-treks
 brandName: Himalayan Scenery Treks
-legalName: null
+legalName: Himalayan Scenery Treks & Expedition
 aliasNames:
   - Himalayan Scenery Trek & Expedition
 profileTier: tier1_registry
@@ -11,7 +11,7 @@ foundedYear: 2005
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.himalayanst.com
 budgetTier: mid_range
@@ -26,18 +26,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Himalayan Scenery Treks is a Kathmandu-based operator founded in 2005 by Ramkrishna Timalsina, offering guided treks across Annapurna, Manaslu, Langtang, and Everest with custom quote-driven pricing."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Himalayan Scenery Treks is a Kathmandu-based operator founded in 2005 by Ramkrishna Timalsina, offering guided treks across Annapurna, Manaslu, Langtang, and Everest with custom quote-driven pricing.
 strengths:
-  - "Established operating history since 2005 with TAAN and NMA membership disclosed"
-  - "Covers all five benchmark Himalayan trekking regions"
+  - Established operating history since 2005 with TAAN and NMA membership disclosed
+  - Covers all five benchmark Himalayan trekking regions
 limitations:
-  - "TAAN and OCR registration IDs pending direct public directory lookup"
-  - "Fixed route-by-route USD price cards not confirmed for benchmark matrix inclusion"
+  - TAAN and OCR registration IDs pending direct public directory lookup
+  - Fixed route-by-route USD price cards not confirmed for benchmark matrix inclusion
 bestSuitedFor:
-  - "Trekkers requesting custom quotes from a long-running Kathmandu local agency"
+  - Trekkers requesting custom quotes from a long-running Kathmandu local agency
 notIdealFor:
-  - "Travelers who only shortlist operators with published fixed online USD rate tables"
+  - Travelers who only shortlist operators with published fixed online USD rate tables
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -53,22 +53,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-hst-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-hst-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-hst-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.himalayanst.com

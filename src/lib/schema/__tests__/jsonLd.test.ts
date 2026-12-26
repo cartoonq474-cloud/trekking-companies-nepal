@@ -152,4 +152,28 @@ describe("Linked JSON-LD @graph builder guardrails", () => {
     expect(hubBreadcrumb.itemListElement).toHaveLength(2);
     expect(hubBreadcrumb.itemListElement[1].item).toContain("/guides/");
   });
+
+  it("emits CC BY 4.0 license and DataDownload distribution on research Dataset schema", () => {
+    const graph = buildResearchDatasetGraph({
+      slug: "nepal-trekking-operator-census",
+      title: "Nepal Trekking Operator Census (2027)",
+      description: "Census dataset.",
+      datePublished: "2026-12-26",
+      dateModified: "2026-12-26",
+      variableMeasured: ["hq_city", "operator_role"],
+      downloads: [
+        {
+          name: "Operators CSV",
+          contentUrl: "/datasets/tcn-operators-2027.csv",
+          encodingFormat: "text/csv",
+        },
+      ],
+    });
+    const datasetNode = graph["@graph"].find((n) => n["@type"] === "Dataset") as Record<
+      string,
+      unknown
+    >;
+    expect(datasetNode.license).toBe("https://creativecommons.org/licenses/by/4.0/");
+    expect(JSON.stringify(datasetNode.distribution)).toContain("/datasets/tcn-operators-2027.csv");
+  });
 });

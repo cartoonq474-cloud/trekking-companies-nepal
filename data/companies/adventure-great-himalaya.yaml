@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:adventure-great-himalaya
 slug: adventure-great-himalaya
 brandName: Adventure Great Himalaya
-legalName: null
+legalName: Adventure Great Himalaya Treks & Expedition Pvt. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.adventuregreathimalaya.com
 budgetTier: mid_range
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Adventure Great Himalaya is a Kathmandu-based operator led by Babu Karki, publishing USD starting rates across Annapurna Base Camp ($950), Manaslu Circuit ($1,250), and Langtang Valley ($585)."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Adventure Great Himalaya is a Kathmandu-based operator led by Babu Karki, publishing USD starting rates across Annapurna Base Camp ($950), Manaslu Circuit ($1,250), and Langtang Valley ($585).
 strengths:
-  - "Publishes starting USD pricing across ABC, Manaslu Circuit, and Langtang Valley"
-  - "Offers direct local quoting for both group-joining and private itineraries"
+  - Publishes starting USD pricing across ABC, Manaslu Circuit, and Langtang Valley
+  - Offers direct local quoting for both group-joining and private itineraries
 limitations:
-  - "Founding year, OCR, and TAAN directory IDs pending direct public lookup"
-  - "Confirm exact city hotel night count, porter weight cap, and transport mode in writing"
+  - Founding year, OCR, and TAAN directory IDs pending direct public lookup
+  - Confirm exact city hotel night count, porter weight cap, and transport mode in writing
 bestSuitedFor:
-  - "Trekkers comparing mid-range direct Kathmandu packages across ABC, Manaslu, and Langtang"
+  - Trekkers comparing mid-range direct Kathmandu packages across ABC, Manaslu, and Langtang
 notIdealFor:
-  - "Travelers looking for overseas ATOL protection or luxury lodge itineraries"
+  - Travelers looking for overseas ATOL protection or luxury lodge itineraries
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-agh-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-agh-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-agh-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.adventuregreathimalaya.com

@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:access-nepal
 slug: access-nepal
 brandName: Access Nepal Tour and Trekking
-legalName: null
+legalName: Access Nepal Tours & Trekking Pvt. Ltd.
 aliasNames:
   - Access Nepal
 profileTier: tier1_registry
@@ -11,7 +11,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: null
 hqCountry: NP
-officeAddress: "Kathmandu, Nepal (exact street address not verified in public desk review)"
+officeAddress: Kathmandu, Nepal (exact street address not verified in public desk review)
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.accessnepaltour.com
 budgetTier: mid_range
@@ -26,18 +26,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Access Nepal Tour and Trekking is a Kathmandu-based operator publishing mid-range USD rates for Annapurna Base Camp ($1,090), Manaslu Circuit ($1,450), and Langtang Valley ($1,090) packages."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Access Nepal Tour and Trekking is a Kathmandu-based operator publishing mid-range USD rates for Annapurna Base Camp ($1,090), Manaslu Circuit ($1,450), and Langtang Valley ($1,090) packages.
 strengths:
-  - "Publishes starting USD pricing across Annapurna Base Camp, Manaslu Circuit, and Langtang Valley"
-  - "Highlights upgraded teahouse comfort, private jeep transport on Manaslu, and Kathmandu hotel nights"
+  - Publishes starting USD pricing across Annapurna Base Camp, Manaslu Circuit, and Langtang Valley
+  - Highlights upgraded teahouse comfort, private jeep transport on Manaslu, and Kathmandu hotel nights
 limitations:
-  - "OCR and TAAN registration numbers pending direct public directory lookup"
-  - "Verify exact seasonal promotional pricing vs. standard catalog rate prior to booking"
+  - OCR and TAAN registration numbers pending direct public directory lookup
+  - Verify exact seasonal promotional pricing vs. standard catalog rate prior to booking
 bestSuitedFor:
-  - "Trekkers wanting more bundled comfort (private jeeps and Kathmandu hotels) from a local operator"
+  - Trekkers wanting more bundled comfort (private jeeps and Kathmandu hotels) from a local operator
 notIdealFor:
-  - "Ultra-budget backpackers looking for lowest-possible public bus rates"
+  - Ultra-budget backpackers looking for lowest-possible public bus rates
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -53,22 +53,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-access-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-access-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-access-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.accessnepaltour.com

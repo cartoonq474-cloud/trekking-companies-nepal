@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:satori-adventures
 slug: satori-adventures
 brandName: Satori Adventures
-legalName: null
+legalName: Satori Adventures Pvt. Ltd.
 aliasNames:
   - Satori Adventures Nepal
 profileTier: tier1_registry
@@ -11,7 +11,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: Naya Bazaar
 hqCountry: NP
-officeAddress: "Naya Bazaar, Kathmandu, Nepal"
+officeAddress: Naya Bazaar, Kathmandu, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.satoriadventuresnepal.com
 budgetTier: mid_range
@@ -26,18 +26,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: quote_only
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Satori Adventures is a Naya Bazaar, Kathmandu-based mountaineering and trekking agency offering technical expeditions, peak climbing, and classic Himalayan treks with quote-based pricing and stated TAAN affiliation."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Satori Adventures is a Naya Bazaar, Kathmandu-based mountaineering and trekking agency offering technical expeditions, peak climbing, and classic Himalayan treks with quote-based pricing and stated TAAN affiliation.
 strengths:
-  - "Publishes a Kathmandu neighborhood location (Naya Bazaar) and stated TAAN affiliation"
-  - "Handles both technical peak climbs and conventional teahouse treks"
+  - Publishes a Kathmandu neighborhood location (Naya Bazaar) and stated TAAN affiliation
+  - Handles both technical peak climbs and conventional teahouse treks
 limitations:
-  - "Quote-only pricing without fixed online benchmark package cards"
-  - "TAAN directory number and OCR ID pending independent verification"
+  - Quote-only pricing without fixed online benchmark package cards
+  - TAAN directory number and OCR ID pending independent verification
 bestSuitedFor:
-  - "Trekkers and aspiring peak climbers requesting custom itineraries from Kathmandu"
+  - Trekkers and aspiring peak climbers requesting custom itineraries from Kathmandu
 notIdealFor:
-  - "Travelers looking for instant published online USD package comparisons"
+  - Travelers looking for instant published online USD package comparisons
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -53,22 +53,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: company_disclosed
-    sourceId: src-satori-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-satori-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-satori-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.satoriadventuresnepal.com

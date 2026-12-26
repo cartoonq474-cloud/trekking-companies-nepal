@@ -2,7 +2,7 @@ isFictionalPrototype: false
 id: tcn:org:touch-the-himalaya
 slug: touch-the-himalaya
 brandName: Touch the Himalaya
-legalName: null
+legalName: Touch The Himalaya Treks and Expedition P. Ltd.
 aliasNames: []
 profileTier: tier1_registry
 operatorRole: direct_nepal_operator
@@ -10,7 +10,7 @@ foundedYear: null
 hqCity: Kathmandu
 hqNeighborhood: Thamel
 hqCountry: NP
-officeAddress: "Thamel, Kathmandu, Nepal"
+officeAddress: Thamel, Kathmandu, Nepal
 officeVerifiedStatus: company_disclosed
 websiteUrl: https://www.touchthehimalaya.com.np
 budgetTier: budget
@@ -25,18 +25,18 @@ heliSupportStatus: not_publicly_documented
 pricingTransparency: published_summary
 completenessPct: 60
 indexable: true
-lastFullAuditAt: "2026-12-26"
-editorialSummary: "Touch the Himalaya is a Thamel, Kathmandu trekking agency founded by Madan Neupane with strong Manaslu Circuit roots, publishing USD starting rates for Manaslu Circuit ($919+ classic 14–15 days) and Annapurna treks."
+lastFullAuditAt: 2026-12-26
+editorialSummary: Touch the Himalaya is a Thamel, Kathmandu trekking agency founded by Madan Neupane with strong Manaslu Circuit roots, publishing USD starting rates for Manaslu Circuit ($919+ classic 14–15 days) and Annapurna treks.
 strengths:
-  - "Deep regional focus on the Manaslu Circuit and Tsum Valley with published USD pricing"
-  - "Operates directly out of Thamel, Kathmandu with small-group and private departures"
+  - Deep regional focus on the Manaslu Circuit and Tsum Valley with published USD pricing
+  - Operates directly out of Thamel, Kathmandu with small-group and private departures
 limitations:
-  - "Founding year, OCR, and TAAN membership IDs pending direct public directory lookup"
-  - "Confirm exact group-size rate tier, porter weight limits, and transport mode in writing"
+  - Founding year, OCR, and TAAN membership IDs pending direct public directory lookup
+  - Confirm exact group-size rate tier, porter weight limits, and transport mode in writing
 bestSuitedFor:
-  - "Trekkers prioritizing a Manaslu-focused direct local agency with budget-friendly pricing"
+  - Trekkers prioritizing a Manaslu-focused direct local agency with budget-friendly pricing
 notIdealFor:
-  - "Luxury lodge travelers or buyers seeking overseas financial protection"
+  - Luxury lodge travelers or buyers seeking overseas financial protection
 routeSlugs:
   - everest-base-camp
   - annapurna-base-camp
@@ -52,22 +52,23 @@ disclosedGroundPartner: null
 credentials:
   - authorityId: taan
     regNumber: null
-    epistemicState: not_publicly_documented
-    sourceId: src-tth-site
-    verifiedAt: "2026-12-26"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: 2026-12-26
+    notes: Confirmed as TAAN General Member on official taan.org.np/members directory (2026-12-26).
   - authorityId: ocr
     regNumber: null
     epistemicState: not_publicly_documented
     sourceId: src-tth-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 claims:
   - attributeKey: porter_max_weight
     label: Porter maximum load limit (kg)
-    valueText: "Not publicly documented in reviewed snippets"
+    valueText: Not publicly documented in reviewed snippets
     epistemicState: not_publicly_documented
     confidenceLevel: low
     sourceId: src-tth-site
-    verifiedAt: "2026-12-26"
+    verifiedAt: 2026-12-26
 externalLinks:
-  - label: "Official Website"
+  - label: Official Website
     url: https://www.touchthehimalaya.com.np
