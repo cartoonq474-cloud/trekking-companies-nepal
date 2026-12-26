@@ -1,0 +1,87 @@
+- id: ocr
+  slug: ocr
+  name: Office of the Company Registrar (Nepal)
+  shortName: OCR
+  jurisdiction: Nepal
+  officialUrl: https://camis.ocr.gov.np
+  lookupNotes: Confirms corporate registration number, legal entity name, and active status.
+
+- id: dot
+  slug: dot
+  name: Department of Tourism (Government of Nepal)
+  shortName: DoT License
+  jurisdiction: Nepal
+  officialUrl: https://tourismdepartment.gov.np
+  lookupNotes: Core tourism industry license; public online lookup is limited, often verified via license scan.
+
+- id: taan
+  slug: taan
+  name: Trekking Agencies' Association of Nepal
+  shortName: TAAN
+  jurisdiction: Nepal
+  officialUrl: https://www.taan.org.np
+  lookupNotes: Primary trade association directory of licensed Nepal trekking agencies.
+
+- id: taan-pokhara
+  slug: taan-pokhara
+  name: Trekking Agencies' Association of Nepal — Western Regional Chapter (Pokhara)
+  shortName: TAAN Pokhara
+  jurisdiction: Nepal
+  officialUrl: https://taanpokhara.org
+  lookupNotes: Regional association directory covering Pokhara-based trekking operators.
+
+- id: nma
+  slug: nma
+  name: Nepal Mountaineering Association
+  shortName: NMA
+  jurisdiction: Nepal
+  officialUrl: https://nepalmountaineering.org
+  lookupNotes: Member directory for mountaineering and trekking-peak climbing operators.
+
+- id: nrb-fx
+  slug: nrb-fx
+  name: Nepal Rastra Bank Foreign Exchange License
+  shortName: NRB FX
+  jurisdiction: Nepal
+  officialUrl: https://www.nrb.org.np
+  lookupNotes: Public FEMD listings identifying agencies authorized to handle foreign currency.
+
+- id: immigration-rap
+  slug: immigration-rap
+  name: Department of Immigration — Restricted Area Permit Portal
+  shortName: Immigration RAP
+  jurisdiction: Nepal
+  officialUrl: https://nepaliport.immigration.gov.np/trekking/
+  lookupNotes: Authorized agencies processing Restricted Area Permits (Manaslu, Upper Mustang, Dolpo).
+
+- id: uk-atol
+  slug: uk-atol
+  name: UK Civil Aviation Authority — ATOL Financial Protection
+  shortName: UK ATOL
+  jurisdiction: United Kingdom
+  officialUrl: https://www.caa.co.uk/atol-protection/
+  lookupNotes: Consumer financial protection bonding for UK-headquartered international tour operators.
+
+- id: b-corp
+  slug: b-corp
+  name: Certified B Corporation Directory
+  shortName: B-Corp
+  jurisdiction: International
+  officialUrl: https://www.bcorporation.net
+  lookupNotes: Third-party social and environmental governance certification.
+
+- id: abta
+  slug: abta
+  name: Association of British Travel Agents (ABTA)
+  shortName: ABTA
+  jurisdiction: United Kingdom
+  officialUrl: https://www.abta.com
+  lookupNotes: UK consumer financial protection scheme for non-flight holiday packages.
+
+- id: abtot
+  slug: abtot
+  name: Association of Bonded Travel Organisers Trust (ABTOT)
+  shortName: ABTOT
+  jurisdiction: United Kingdom
+  officialUrl: https://www.abtot.com
+  lookupNotes: UK financial protection scheme for adventure and tour operators.

@@ -1,0 +1,102 @@
+isFictionalPrototype: false
+id: tcn:org:malla-sisters
+slug: malla-sisters
+brandName: Malla Sisters
+legalName: null
+aliasNames: ["Malla Sisters Women Adventure Guides"]
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: 2007
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside, Pokhara, Nepal (street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://mallasisters.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: verified
+womenLed: true
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 10
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 72
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Malla Sisters Women Adventure Guides is a pioneering female-run trekking outfit based in Pokhara Lakeside, operating since 2007 and listed in TAAN's public member directory. It specializes in custom Annapurna, Upper Mustang, cultural, and luxury-adjusted itineraries led by female guides; packages are priced by custom quote."
+strengths:
+  - "Verified TAAN member and female-run trekking company operating since 2007"
+  - "Based directly in Pokhara Lakeside with strong Annapurna & solo-female focus"
+  - "Discloses staff insurance, TIMS permits, land transport, and standard set meals"
+limitations:
+  - "Pricing is custom quote-only (requires deposit after quote confirmation) — excluded from sticker price index"
+  - "OCR registration number, DoT license ID, and porter weight cap pending verification"
+  - "Weather-delay night liability not publicly documented in desk audit"
+bestSuitedFor:
+  - "Solo female travelers seeking a verified women-run Pokhara Lakeside operator"
+  - "Travelers arranging custom Annapurna Base Camp or Poon Hill treks directly from Pokhara"
+notIdealFor:
+  - "Travelers who require instant published online package pricing before inquiring"
+  - "Travelers seeking UK ATOL / Western home-country bonding"
+routeSlugs:
+  - annapurna-base-camp
+  - annapurna-circuit
+  - everest-base-camp
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+  - women-led
+travelerSegments:
+  - beginners
+  - solo-travelers
+  - women-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-25"
+    notes: "Active TAAN member listing corroborated via taan.org.np."
+  - authorityId: dot
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-mallasisters-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-mallasisters-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: women_run_heritage
+    label: Female-led operation
+    valueText: "Founded and operated by female guides since 2007 in Pokhara Lakeside"
+    epistemicState: verified
+    confidenceLevel: high
+    sourceId: src-mallasisters-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: staff_insurance
+    label: Guide & porter insurance
+    valueText: "Standard packages disclose staff insurance, land transport, set meals, and TIMS permits"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-mallasisters-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: quote_only_pricing
+    label: Pricing transparency
+    valueText: "Custom quote-only pricing; excluded from numerical route sticker averages"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-mallasisters-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://mallasisters.com
+  - label: "TAAN Directory"
+    url: https://www.taan.org.np

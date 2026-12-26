@@ -1,0 +1,335 @@
+- id: src-taan-directory
+  sourceType: official_registry
+  title: "TAAN Active Members Directory (Public Listing)"
+  sourceUrl: https://www.taan.org.np
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public desk audit (2026-12-25); pending R2 PDF snapshot archival."
+
+- id: src-nht-site
+  sourceType: company_website
+  title: "Nepal Hiking Team — Official Website & EBC Package Page"
+  sourceUrl: https://www.nepalhikingteam.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-ath-site
+  sourceType: company_website
+  title: "Ace the Himalaya — Official Website & EBC Package Page"
+  sourceUrl: https://www.acethehimalaya.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-set-site
+  sourceType: company_website
+  title: "Sherpa Expedition & Trekking — Official Website & Package Listing"
+  sourceUrl: https://www.sherpaexpeditiontrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-nea-site
+  sourceType: company_website
+  title: "Nepal Eco Adventure — Official Website & EBC Package Page"
+  sourceUrl: https://nepalecoadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-art-site
+  sourceType: company_website
+  title: "Alpine Ramble Treks — Official Website & EBC Package Page"
+  sourceUrl: https://www.alpineramble.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-3sisters-site
+  sourceType: company_website
+  title: "3 Sisters Adventure Trekking — Official Website"
+  sourceUrl: https://www.3sistersadventuretrek.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-thamserku-site
+  sourceType: company_website
+  title: "Thamserku Trekking — Official Website & Yeti Mountain Home Info"
+  sourceUrl: https://thamserkutrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-hg-site
+  sourceType: company_website
+  title: "Himalayan Glacier — Official Website & EBC Package Page"
+  sourceUrl: https://www.himalayanglacier.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-intrepid-site
+  sourceType: company_website
+  title: "Intrepid Travel — Official Website & EBC Trip Page"
+  sourceUrl: https://www.intrepidtravel.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-gadv-site
+  sourceType: company_website
+  title: "G Adventures — Official Website & EBC Trip Page"
+  sourceUrl: https://www.gadventures.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-exodus-site
+  sourceType: company_website
+  title: "Exodus Adventure Travels — Official Website & EBC Trip Page"
+  sourceUrl: https://www.exodustravels.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-mba-site
+  sourceType: company_website
+  title: "Much Better Adventures — Official Website & Nepal Trips"
+  sourceUrl: https://www.muchbetteradventures.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-followalice-site
+  sourceType: company_website
+  title: "Follow Alice — Official Website & EBC Packages"
+  sourceUrl: https://www.followalice.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-iantaylor-site
+  sourceType: company_website
+  title: "Ian Taylor Trekking — Official Website & EBC Trek"
+  sourceUrl: https://iantaylortrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-ke-site
+  sourceType: company_website
+  title: "KE Adventure Travel — Official Website & Nepal Treks"
+  sourceUrl: https://www.keadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-mallasisters-site
+  sourceType: company_website
+  title: "Malla Sisters Women Adventure Guides — Official Website"
+  sourceUrl: https://mallasisters.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-greenforest-site
+  sourceType: company_website
+  title: "Green Forest Treks and Tours — Official Website"
+  sourceUrl: https://greenforest.com.np
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-femaleguide-site
+  sourceType: company_website
+  title: "Female Guide Holidays — Official Website"
+  sourceUrl: https://femaleguidekathmandu.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-womanadv-site
+  sourceType: company_website
+  title: "Women Adventures Nepal — Official Website"
+  sourceUrl: https://womanadventures.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-ammonite-site
+  sourceType: company_website
+  title: "Ammonite Adventure — Official Website"
+  sourceUrl: https://ammoniteadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-annapurnafoothills-site
+  sourceType: company_website
+  title: "Annapurna Foothills Treks — Official Website"
+  sourceUrl: https://www.annapurnafoothills.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-mosaic-site
+  sourceType: company_website
+  title: "Mosaic Adventure — Official Website & Multi-Route Packages"
+  sourceUrl: https://mosaicadventure.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-outfitter-site
+  sourceType: company_website
+  title: "Outfitter Nepal — Official Website & Nepal Trek Packages"
+  sourceUrl: https://outfitternepal.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-escape-site
+  sourceType: company_website
+  title: "Escape Himalaya — Official Website & Nepal Trek Packages"
+  sourceUrl: https://www.escapehimalaya.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-thirdrock-site
+  sourceType: company_website
+  title: "Third Rock Adventures — Official Website & Nepal Trek Packages"
+  sourceUrl: https://www.thirdrockadventures.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-taan-gandaki-directory
+  sourceType: official_registry
+  title: "TAAN Gandaki (Pokhara Chapter) Official Members Directory"
+  sourceUrl: https://taangandaki.org
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-hw-site
+  sourceType: company_website
+  title: "Himalayan Wonders — Official Website & EBC Package Page"
+  sourceUrl: https://www.himalayanwonders.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-dwt-site
+  sourceType: company_website
+  title: "Discovery World Trekking — Official Website & Route Pricing"
+  sourceUrl: https://www.discoveryworldtrekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-mm-site
+  sourceType: company_website
+  title: "Mountain Monarch — Official Website & EBC/Manaslu Packages"
+  sourceUrl: https://www.mountainmonarch.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-asian-trekking-site
+  sourceType: company_website
+  title: "Asian Trekking — Official Website"
+  sourceUrl: https://asian-trekking.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-rmt-site
+  sourceType: company_website
+  title: "Royal Mountain Travel — Official Website"
+  sourceUrl: https://royalmt.com.np
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-nte-site
+  sourceType: company_website
+  title: "Nepal Trekking Experts — Official Website & Trek Pricing"
+  sourceUrl: https://www.nepaltrekkingexperts.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-gvnt-site
+  sourceType: company_website
+  title: "Green Valley Nepal Treks — Official Website & Tiered Pricing"
+  sourceUrl: https://www.greenvalleynepaltreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-mht-site
+  sourceType: company_website
+  title: "Magic Himalaya Treks — Official Website & Route Pricing"
+  sourceUrl: https://magichimalayatreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-nst-site
+  sourceType: company_website
+  title: "Nepal Sanctuary Treks — Official Website"
+  sourceUrl: https://www.nepalsanctuarytreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-he-site
+  sourceType: company_website
+  title: "Himalayan Encounters — Official Website"
+  sourceUrl: https://himalayanencounters.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-mat-site
+  sourceType: company_website
+  title: "Mount Annapurna Treks & Expedition — Official Website"
+  sourceUrl: https://www.annatreks.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-worldexp-site
+  sourceType: company_website
+  title: "World Expeditions — Official Website & Nepal Trips"
+  sourceUrl: https://worldexpeditions.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-explore-site
+  sourceType: company_website
+  title: "Explore Worldwide — Official Website & Nepal Sanctuary Trek"
+  sourceUrl: https://www.exploreworldwide.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-jaggedglobe-site
+  sourceType: company_website
+  title: "Jagged Globe — Official Website & Nepal Expeditions"
+  sourceUrl: https://www.jaggedglobe.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."
+
+- id: src-mtsobek-site
+  sourceType: company_website
+  title: "Mountain Travel Sobek — Official Website & Nepal Lodge Treks"
+  sourceUrl: https://www.mtsobek.com
+  archiveSnapshotPath: null
+  capturedAt: "2026-12-25"
+  notes: "Public internet & registry audit (2026-12-25)."

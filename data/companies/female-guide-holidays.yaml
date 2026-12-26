@@ -1,0 +1,88 @@
+isFictionalPrototype: false
+id: tcn:org:female-guide-holidays
+slug: female-guide-holidays
+brandName: Female Guide Holidays
+legalName: "Female Guide Holiday Pvt. Ltd."
+aliasNames: ["Female Guide Kathmandu"]
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://femaleguidekathmandu.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: verified
+womenLed: true
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 10
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 70
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Female Guide Holidays (Female Guide Holiday Pvt. Ltd.) is a Kathmandu-based TAAN General Member specializing in trips led by female guides for solo women travelers, families, and small groups across Everest, Annapurna, Manaslu, and Langtang. Pricing is provided via custom quote."
+strengths:
+  - "Verified TAAN General Member listing corroborated via taan.org.np"
+  - "Dedicated female-guide pathways suited to solo women travelers and families"
+  - "Covers both cultural tours and major Himalayan trekking regions"
+limitations:
+  - "Quote-only pricing — excluded from numerical route sticker averages"
+  - "Porter weight cap, staff insurance wording, and delay policies require written confirmation"
+  - "Kathmandu street address not publicly documented in audited pages"
+bestSuitedFor:
+  - "Solo female travelers and families preferring certified local female guides out of Kathmandu"
+notIdealFor:
+  - "Travelers comparing fixed published online checkout prices"
+  - "Travelers seeking luxury lodge-to-lodge Khumbu networks"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - women-led
+travelerSegments:
+  - beginners
+  - solo-travelers
+  - women-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-25"
+    notes: "Active TAAN General Member corroborated via taan.org.np."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-femaleguide-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: female_guide_focus
+    label: Female-guide specialization
+    valueText: "Dedicated female-guide trekking and cultural trips for solo women, families, and small groups"
+    epistemicState: verified
+    confidenceLevel: high
+    sourceId: src-femaleguide-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: quote_only_pricing
+    label: Pricing transparency
+    valueText: "Custom quote-only pricing; excluded from numerical route sticker averages"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-femaleguide-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://femaleguidekathmandu.com
+  - label: "TAAN Directory"
+    url: https://www.taan.org.np

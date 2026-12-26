@@ -1,0 +1,98 @@
+isFictionalPrototype: false
+id: tcn:org:follow-alice
+slug: follow-alice
+brandName: Follow Alice
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: intl_reseller_dmc
+foundedYear: null
+hqCity: International
+hqNeighborhood: null
+hqCountry: GB
+officeAddress: "International online adventure operator (HQ pending verification)"
+officeVerifiedStatus: not_publicly_documented
+websiteUrl: https://www.followalice.com
+budgetTier: premium
+lodgeTier: true_luxury_lodge
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: published_itemized
+completenessPct: 68
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Follow Alice is an international adventure travel operator known for strong pre-trip coaching and flexible Everest Base Camp options: Classic EBC (from $1,990), EBC with Helicopter Return (from $3,190), and Luxury Lodge EBC (up to $8,990). Exact home-country bonding scheme and Nepal DMC partner are pending verification."
+strengths:
+  - "Clear multi-tier EBC pricing: Classic ($1,990), Heli Return ($3,190), and Luxury Lodge (up to $8,990)"
+  - "Extensive digital pre-departure training and packing preparation support for first-timers"
+  - "Covers classic, Gokyo Lakes, and Three Passes variations"
+limitations:
+  - "Exact HQ registration, ATOL/ABTA bonding, and Nepal ground DMC partner not publicly verified in desk audit"
+  - "Completeness below 70% TCEI v1.0 numerical scoring threshold pending operator reply"
+  - "Trail meal inclusions vary by tier — verify full-board line items before deposit"
+bestSuitedFor:
+  - "First-time trekkers wanting modern digital pre-trip coaching and heli-return options"
+  - "Travelers comparing standard vs. luxury lodge EBC formats under one English-speaking brand"
+notIdealFor:
+  - "Travelers requiring explicitly verified UK ATOL/ABTA or TAAN registration IDs up front"
+  - "Budget travelers seeking direct local Kathmandu rates"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+specializations:
+  - private-trekking
+  - small-group
+  - luxury-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+  - luxury
+disclosedGroundPartner: null
+credentials:
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-followalice-site
+    verifiedAt: "2026-12-25"
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-followalice-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-followalice-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: heli_luxury_tiers
+    label: Multi-tier EBC pricing
+    valueText: "Classic EBC from $1,990; EBC + Helicopter Return from $3,190; Luxury Lodge EBC up to $8,990 USD"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-followalice-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: pre_trip_support
+    label: Pre-departure coaching & support
+    valueText: "Structured digital training plans, packing guides, and pre-trip preparation packs disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-followalice-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-followalice-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.followalice.com

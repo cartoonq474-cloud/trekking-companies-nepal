@@ -1,0 +1,103 @@
+isFictionalPrototype: false
+id: tcn:org:intrepid-travel
+slug: intrepid-travel
+brandName: Intrepid Travel
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: intl_own_nepal_ops
+foundedYear: null
+hqCity: Melbourne
+hqNeighborhood: null
+hqCountry: AU
+officeAddress: "Melbourne, Australia (Global HQ)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.intrepidtravel.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_itemized
+completenessPct: 74
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Intrepid Travel is a Melbourne-headquartered Certified B Corporation operating structured 15-day Everest Base Camp and 19-day EBC & Gokyo small-group treks ($1,485–$1,790 published base range). It discloses formal porter weight, wage, gear, and insurance guidelines alongside per-trip carbon footprint tracking."
+strengths:
+  - "Certified B Corporation with documented ethical porter welfare standards (weight limits, wages, gear, insurance)"
+  - "Competitive international group pricing ($1,485–$1,790 base range) including most trail meals and flights"
+  - "Per-trip carbon footprint tracking and locally owned teahouse model"
+limitations:
+  - "Ramechhap seasonal transfer details and weather-delay extra night coverage require pre-booking check"
+  - "Standard teahouse comfort level; no luxury lodge option on flagship 15-day EBC"
+  - "UK ATOL / specific regional bonding status not verified in desk audit"
+bestSuitedFor:
+  - "Solo travelers seeking sociable small-group dynamics with B-Corp governance"
+  - "Ethical-minded trekkers wanting documented international porter standards"
+notIdealFor:
+  - "Travelers looking for fully customizable day-by-day private luxury itineraries"
+  - "Trekkers needing Manaslu restricted-area options in this comparison sample"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: b-corp
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-intrepid-site
+    verifiedAt: "2026-12-25"
+    notes: "Certified B Corporation; verify exact score on bcorporation.net."
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-intrepid-site
+    verifiedAt: "2026-12-25"
+    notes: "Foreign-headquartered international operator."
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-intrepid-site
+    verifiedAt: "2026-12-25"
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-intrepid-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: porter_welfare_bcorp
+    label: Porter welfare & B-Corp governance
+    valueText: "Certified B Corp disclosing fair wages, weight limits, proper clothing/gear, and health insurance for local crew"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-intrepid-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: carbon_tracking
+    label: Environmental & carbon disclosure
+    valueText: "Calculates and discloses carbon outputs per passenger-day on EBC routes"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-intrepid-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-intrepid-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.intrepidtravel.com

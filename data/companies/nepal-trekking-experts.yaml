@@ -1,0 +1,97 @@
+isFictionalPrototype: false
+id: tcn:org:nepal-trekking-experts
+slug: nepal-trekking-experts
+brandName: Nepal Trekking Experts
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Amrit Marg, Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.nepaltrekkingexperts.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: published_summary
+completenessPct: 72
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Nepal Trekking Experts is a Thamel-based local trekking operator publishing clear standard USD rates for both the 15-day Everest Base Camp Trek (~$1,590) and 14-day Annapurna Circuit Trek (~$1,090). It discloses TAAN, NMA, and NTB affiliations and lists its physical office address on Amrit Marg, Thamel."
+strengths:
+  - "Publishes straightforward headline rates for both 15-day EBC ($1,590) and 14-day Annapurna Circuit ($1,090)"
+  - "Discloses Amrit Marg, Thamel street address alongside TAAN, NMA, and NTB affiliations"
+  - "Offers short 10-day heli-assisted EBC and 12-day Annapurna Circuit variants"
+limitations:
+  - "Founding year and OCR registration ID are not published in reviewed snippets"
+  - "Lukla weather-delay hotel liability and porter max weight (kg) are not publicly documented"
+  - "Confirm itemized inclusions (Kathmandu hotel, drinking water, Ramechhap transfer) before deposit"
+bestSuitedFor:
+  - "Mid-range trekkers comparing direct-local EBC ($1,590) and Annapurna Circuit ($1,090) pricing"
+  - "Travelers preferring a 15-day EBC pacing schedule over rushed sub-12-day trips"
+notIdealFor:
+  - "Luxury lodge trekkers seeking high-end mountain accommodations"
+  - "Travelers requiring UK ATOL consumer financial bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-nte-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-nte-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-nte-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: published_routes
+    label: Published multi-route USD pricing
+    valueText: "15-day EBC (~$1,590), 10-day heli-return EBC (~$2,090), 14-day Annapurna Circuit (~$1,090), 12-day AC (~$990)"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-nte-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-nte-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages — confirm in writing prior to deposit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-nte-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.nepaltrekkingexperts.com

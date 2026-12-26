@@ -1,0 +1,86 @@
+isFictionalPrototype: false
+id: tcn:org:women-adventures-nepal
+slug: women-adventures-nepal
+brandName: Women Adventures Nepal
+legalName: "Women Adventures Pvt. Ltd."
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://womanadventures.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: verified
+womenLed: true
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 10
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 70
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Women Adventures Nepal (Women Adventures Pvt. Ltd.) is an official TAAN General Member specializing in women-only and female-led trekking groups across Nepal's primary Himalayan regions. Exact pricing is tailored per quote."
+strengths:
+  - "Verified TAAN General Member listing corroborated via taan.org.np"
+  - "Explicit focus on women-only small groups and qualified female trekking guides"
+limitations:
+  - "Quote-only custom pricing — no published fixed USD sticker table"
+  - "Detailed safety gear, porter weight cap, and weather-delay policies pending written check"
+bestSuitedFor:
+  - "Women seeking women-only group departures led by local Nepalese female guides"
+notIdealFor:
+  - "Travelers comparing fixed published online sticker prices"
+  - "Travelers requiring UK ATOL / Western home-country bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - women-led
+travelerSegments:
+  - beginners
+  - solo-travelers
+  - women-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-25"
+    notes: "Active TAAN General Member corroborated via taan.org.np."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-womanadv-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: women_only_treks
+    label: Women-only & female-led treks
+    valueText: "Specializes in women-only group treks led by qualified local female guides"
+    epistemicState: verified
+    confidenceLevel: high
+    sourceId: src-womanadv-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: quote_only_pricing
+    label: Pricing transparency
+    valueText: "Custom quote-only pricing; excluded from numerical route sticker averages"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-womanadv-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://womanadventures.com
+  - label: "TAAN Directory"
+    url: https://www.taan.org.np

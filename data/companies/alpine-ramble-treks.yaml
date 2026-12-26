@@ -1,0 +1,110 @@
+isFictionalPrototype: false
+id: tcn:org:alpine-ramble-treks
+slug: alpine-ramble-treks
+brandName: Alpine Ramble Treks
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (public street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.alpineramble.com
+budgetTier: budget
+lodgeTier: true_luxury_lodge
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: published_summary
+completenessPct: 71
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Alpine Ramble Treks is a Kathmandu-based direct Nepal operator spanning both budget-to-mid-range standard EBC treks ($1,100–$1,450 public range, including 2 nights at a 3-star Kathmandu hotel) and luxury Yeti Mountain Home lodge itineraries ($2,500–$4,500+)."
+strengths:
+  - "Includes 2 nights 3-star Kathmandu hotel with breakfast, flights/Ramechhap transfer, and permits in standard EBC package"
+  - "Covers full tier spectrum from standard teahouse to Yeti Mountain Home luxury lodge & helicopter return options"
+  - "Discloses oximeter monitoring, first-aid kit, duffel bag, and optional gear loan"
+limitations:
+  - "DoT license number, OCR registration, and physical office presence require independent verification"
+  - "Exact sticker price varies by seasonal promotion ($1,100–$1,450 public range)"
+  - "Weather-delay hotel coverage and porter weight cap are not publicly documented"
+bestSuitedFor:
+  - "Value-conscious trekkers seeking 3-star Kathmandu hotel nights bundled into an affordable EBC quote"
+  - "Travelers comparing standard vs Yeti Mountain Home lodge upgrades within one agency"
+notIdealFor:
+  - "Travelers who require fixed non-promotional itemized pricing tables"
+  - "Travelers seeking independently verified female-guide options"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+  - luxury-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-art-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-art-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-art-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-art-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: luxury_lodge_access
+    label: Luxury lodge & helicopter tiers
+    valueText: "Offers 12-day Luxury EBC using Yeti Mountain Home lodges and optional heli return"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-art-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: oximeter_medical
+    label: Oximeter & safety equipment
+    valueText: "Medical oximeter checks, first-aid kit, duffel bag, and gear loan on request disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-art-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_ratio_insurance
+    label: Porter ratio & staff insurance
+    valueText: "1:2 porter ratio; staff wages, food, lodging, and insurance disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-art-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-art-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.alpineramble.com

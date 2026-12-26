@@ -1,0 +1,97 @@
+isFictionalPrototype: false
+id: tcn:org:green-valley-nepal-treks
+slug: green-valley-nepal-treks
+brandName: Green Valley Nepal Treks
+legalName: "Green Valley Nepal Treks & Research Hub Pvt. Ltd."
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Thamel Road, Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.greenvalleynepaltreks.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 15
+heliSupportStatus: company_disclosed
+pricingTransparency: published_itemized
+completenessPct: 76
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Green Valley Nepal Treks & Research Hub Pvt. Ltd. is a Thamel-headquartered Nepal trekking operator notable for publishing granular group-size pricing tiers on both Everest Base Camp ($1,299 solo down to $1,195 for 8–10 pax) and Annapurna Base Camp ($765 solo down to $600 for 11–15 pax). It discloses TAAN, NMA, and NTB affiliations."
+strengths:
+  - "Publishes granular group-size pricing tiers for both 14-day EBC ($1,195–$1,299) and 14-day ABC ($600–$765)"
+  - "Discloses full legal entity name (Green Valley Nepal Treks & Research Hub Pvt. Ltd.) and Thamel Road office"
+  - "Includes domestic Lukla flights, permits, teahouse lodging, and trail meals on EBC quotes"
+limitations:
+  - "Founding year and OCR registration number are not listed in reviewed snippets"
+  - "Lukla/Ramechhap weather-delay extra hotel night responsibility and porter max weight (kg) are not documented"
+  - "Low sticker pricing requires verifying single supplements, Kathmandu hotel nights, and Ramechhap transfer details"
+bestSuitedFor:
+  - "Value-focused trekkers comparing tiered direct-local pricing on Everest Base Camp and Annapurna Base Camp"
+  - "Small groups of 2–10 trekkers seeking transparent group discount breakpoints"
+notIdealFor:
+  - "Luxury lodge travelers requiring true mountain lodges"
+  - "Travelers demanding UK ATOL or foreign consumer financial bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-gvnt-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-gvnt-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-gvnt-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: tiered_pricing
+    label: Published group-size price tiers
+    valueText: "EBC 14-day: $1,299 (1 pax), $1,250 (2–4), $1,230 (5–7), $1,195 (8–10). ABC 14-day: $765 (1 pax), $700 (2–3), $650 (4–6), $625 (7–10), $600 (11–15)"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-gvnt-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-gvnt-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages — confirm in writing prior to deposit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-gvnt-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.greenvalleynepaltreks.com

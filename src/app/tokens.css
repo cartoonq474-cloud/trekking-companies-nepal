@@ -1,0 +1,113 @@
+/*
+ * Trekking Companies Nepal (TCN) — Three-Layer Design Token Architecture
+ * Visual Direction A: Alpine Editorial Intelligence (Light-Mode-First)
+ * Primitive -> Semantic -> Component
+ */
+
+:root {
+  /* ===== LAYER 1: PRIMITIVES ===== */
+  --tcn-slate-950: #0F2942;
+  --tcn-slate-900: #16385A;
+  --tcn-slate-800: #1E4970;
+  --tcn-slate-700: #334155;
+  --tcn-slate-600: #475569;
+  --tcn-slate-500: #64748B;
+  --tcn-slate-300: #CBD5E1;
+  --tcn-slate-200: #E2E8F0;
+  --tcn-slate-100: #F1F5F9;
+  --tcn-slate-50: #F8F9FA;
+
+  --tcn-teal-800: #0A5656;
+  --tcn-teal-700: #0D6E6E;
+  --tcn-teal-100: #E6F4F4;
+  --tcn-teal-50: #F0F9F9;
+
+  --tcn-ochre-700: #A84725;
+  --tcn-ochre-600: #C85A32;
+  --tcn-ochre-100: #FDECE6;
+
+  --tcn-white: #FFFFFF;
+
+  /* Epistemic Status Primitives (WCAG AA/AAA) */
+  --tcn-emerald-900: #065F46;
+  --tcn-emerald-200: #A7F3D0;
+  --tcn-emerald-50: #ECFDF5;
+
+  --tcn-blue-900: #1E40AF;
+  --tcn-blue-200: #BFDBFE;
+  --tcn-blue-50: #EFF6FF;
+
+  --tcn-neutral-700: #4B5563;
+  --tcn-neutral-500: #6B7280;
+  --tcn-neutral-300: #D1D5DB;
+  --tcn-neutral-200: #E5E7EB;
+  --tcn-neutral-100: #F3F4F6;
+  --tcn-neutral-50: #F9FAFB;
+
+  --tcn-amber-900: #92400E;
+  --tcn-amber-200: #FDE68A;
+  --tcn-amber-50: #FFFBEB;
+
+  --tcn-rose-800: #9F1239;
+  --tcn-rose-50: #FFF1F2;
+
+  /* Spacing & Radii */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 9999px;
+
+  /* ===== LAYER 2: SEMANTIC ALIASES ===== */
+  --surface-canvas: var(--tcn-slate-50);
+  --surface-card: var(--tcn-white);
+  --surface-subtle: var(--tcn-slate-100);
+  --surface-brand: var(--tcn-slate-950);
+  --surface-accent-soft: var(--tcn-teal-50);
+
+  --border-subtle: var(--tcn-slate-200);
+  --border-strong: var(--tcn-slate-300);
+
+  --ink-primary: var(--tcn-slate-950);
+  --ink-secondary: var(--tcn-slate-600);
+  --ink-muted: var(--tcn-slate-500);
+  --ink-inverse: var(--tcn-white);
+
+  --action-primary: var(--tcn-teal-700);
+  --action-primary-hover: var(--tcn-teal-800);
+  --action-primary-soft: var(--tcn-teal-100);
+
+  --data-series-1: var(--tcn-teal-700);
+  --data-series-2: var(--tcn-ochre-600);
+  --data-series-3: var(--tcn-slate-950);
+
+  /* 5-State Epistemic Tokens (Strict Neutral Gray for Undocumented) */
+  --status-verified-bg: var(--tcn-emerald-50);
+  --status-verified-ink: var(--tcn-emerald-900);
+  --status-verified-border: var(--tcn-emerald-200);
+
+  --status-disclosed-bg: var(--tcn-blue-50);
+  --status-disclosed-ink: var(--tcn-blue-900);
+  --status-disclosed-border: var(--tcn-blue-200);
+
+  --status-undocumented-bg: var(--tcn-neutral-100);
+  --status-undocumented-ink: var(--tcn-neutral-700);
+  --status-undocumented-border: var(--tcn-neutral-300);
+
+  --status-na-bg: var(--tcn-neutral-50);
+  --status-na-ink: var(--tcn-neutral-500);
+  --status-na-border: var(--tcn-neutral-200);
+
+  --status-review-bg: var(--tcn-amber-50);
+  --status-review-ink: var(--tcn-amber-900);
+  --status-review-border: var(--tcn-amber-200);
+
+  /* ===== LAYER 3: COMPONENT TOKENS ===== */
+  --header-height: 68px;
+  --header-bg: var(--tcn-white);
+  --card-bg: var(--surface-card);
+  --card-border: var(--border-subtle);
+  --card-border-hover: var(--action-primary);
+  --compare-header-bg: var(--surface-card);
+  --compare-diff-bg: var(--tcn-amber-50);
+  --tray-bg: var(--tcn-slate-950);
+}

@@ -1,0 +1,95 @@
+isFictionalPrototype: false
+id: tcn:org:ian-taylor-trekking
+slug: ian-taylor-trekking
+brandName: Ian Taylor Trekking
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: intl_own_nepal_ops
+foundedYear: null
+hqCity: Colorado Springs
+hqNeighborhood: null
+hqCountry: US
+officeAddress: "International high-altitude trekking specialist (US / Ireland operations)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://iantaylortrekking.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 2
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 71
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Ian Taylor Trekking is an international high-altitude trekking specialist emphasizing conservative acclimatization — featuring a 15-day Everest Base Camp itinerary with 3 nights in Namche Bazaar, high guide-to-client ratios, and a 40+ page pre-trip training guide ($3,000–$3,500+ typical range)."
+strengths:
+  - "Conservative altitude design: 15-day EBC itinerary includes 3 nights in Namche Bazaar for acclimatization"
+  - "High guide-to-client ratios with multiple experienced guides per small group"
+  - "Includes extensive 40+ page training and high-altitude preparation guide plus all trail meals"
+limitations:
+  - "Premium pricing ($3,000–$3,500+ range) is roughly 2× direct Kathmandu mid-range operators"
+  - "Ramechhap transfer specifics, porter max weight, and weather-delay night limits not confirmed in desk audit"
+  - "Does not publish single-page fixed ATOL/TAAN license IDs in reviewed snippets"
+bestSuitedFor:
+  - "Altitude-cautious first-timers who prioritize extra acclimatization nights over lowest price"
+  - "Trekkers wanting intensive pre-trip fitness coaching and higher guide ratios"
+notIdealFor:
+  - "Budget travelers seeking sub-$2,000 EBC options"
+  - "Independent trekkers who already know how to train and prefer direct local pricing"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - manaslu-circuit
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - luxury
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-iantaylor-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-iantaylor-site
+    verifiedAt: "2026-12-25"
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-iantaylor-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: acclimatization_schedule
+    label: Conservative acclimatization design
+    valueText: "15-day EBC trek schedules 3 nights in Namche Bazaar plus extra high-altitude rest pacing"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-iantaylor-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: coaching_guide_ratio
+    label: Training & guide-to-client ratio
+    valueText: "40+ page training guide, multiple guides per group, oximeter and emergency medical protocols disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-iantaylor-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-iantaylor-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://iantaylortrekking.com

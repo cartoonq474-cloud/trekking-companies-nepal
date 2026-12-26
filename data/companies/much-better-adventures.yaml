@@ -1,0 +1,100 @@
+isFictionalPrototype: false
+id: tcn:org:much-better-adventures
+slug: much-better-adventures
+brandName: Much Better Adventures
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: intl_reseller_dmc
+foundedYear: null
+hqCity: London
+hqNeighborhood: null
+hqCountry: GB
+officeAddress: "London, United Kingdom (Global HQ)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.muchbetteradventures.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: false
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_itemized
+completenessPct: 73
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Much Better Adventures is a UK-based Certified B Corporation curating small-group, sustainability-focused Nepal treks including 16-day Classic EBC (from $1,980), 14-day Annapurna Sanctuary/ABC (from $1,430), and 'The Comfy Edition' EBC (from $4,190). Bookings carry ABTOT financial protection, and 5% of revenues fund conservation."
+strengths:
+  - "Certified B Corporation routing 5% of revenues to conservation ('5% for the Wild')"
+  - "Clear UK ABTOT financial protection and transparent starting prices across EBC & Annapurna Sanctuary"
+  - "Offers unique multi-activity bundles (e.g., Annapurna Sanctuary + Chitwan safari)"
+limitations:
+  - "Acts as a curated platform partnering with local ground operators (exact Nepal DMC partner not named on summary)"
+  - "Does not offer Manaslu Circuit in core reviewed lineup"
+  - "Ramechhap transfer details and Lukla weather-delay night limits require pre-booking confirmation"
+bestSuitedFor:
+  - "Solo travelers seeking sociable, small-group sustainability-focused trips under B-Corp standards"
+  - "Travelers who want ABTOT protection and easy online booking without paying $3,500+"
+notIdealFor:
+  - "Travelers looking for direct Kathmandu negotiation or custom private Manaslu itineraries"
+  - "Ultra-budget travelers aiming below $1,400 all-in on EBC"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - langtang-valley
+specializations:
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: b-corp
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-mba-site
+    verifiedAt: "2026-12-25"
+  - authorityId: abtot
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-mba-site
+    verifiedAt: "2026-12-25"
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-mba-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-mba-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: bcorp_conservation
+    label: B-Corp & conservation pledge
+    valueText: "Certified B Corporation donating 5% of revenues via '5% for the Wild'; prioritizes locally owned teahouses"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-mba-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: comfy_edition_tier
+    label: Upgraded comfort EBC tier
+    valueText: "Offers 'EBC: The Comfy Edition' (15 nights, upgraded teahouses/ensuite options) from $4,190 USD"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-mba-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mba-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.muchbetteradventures.com

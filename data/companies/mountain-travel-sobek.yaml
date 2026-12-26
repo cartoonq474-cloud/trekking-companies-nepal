@@ -1,0 +1,89 @@
+isFictionalPrototype: false
+id: tcn:org:mountain-travel-sobek
+slug: mountain-travel-sobek
+brandName: Mountain Travel Sobek
+legalName: null
+aliasNames: ["MT Sobek"]
+profileTier: tier2_audited
+operatorRole: intl_reseller_dmc
+foundedYear: 1969
+hqCity: Emeryville
+hqNeighborhood: null
+hqCountry: US
+officeAddress: "Emeryville, California, United States"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.mtsobek.com
+budgetTier: luxury
+lodgeTier: true_luxury_lodge
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 2
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: quote_only
+completenessPct: 72
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Mountain Travel Sobek (MT Sobek) is a pioneering US-based luxury adventure outfitter operating guided treks in Nepal since 1969. Focusing on top-available mountain lodges, small groups, and premium Sherpa-supported logistics across Everest Base Camp, Gokyo Lakes, and Annapurna, its itineraries typically start above $7,000+ USD."
+strengths:
+  - "Founded 1969 — one of the original commercial pioneers of Himalayan lodge-to-lodge trekking"
+  - "Luxury small-group logistics utilizing best-available mountain lodges and long-standing Sherpa ties"
+  - "Strong match for North American travelers preferring full US-managed trip planning"
+limitations:
+  - "Luxury pricing tier ($7,000+ typical starting range) is roughly 4–5x direct Kathmandu teahouse operators"
+  - "Exact package rate cards vary by departure date and exclude international airfare"
+  - "Local Nepal DMC legal entity and weather-delay extra night cap not documented in reviewed pages"
+bestSuitedFor:
+  - "Luxury North American trekkers prioritizing top-tier lodges, comfort, and 1969 pioneer heritage"
+  - "Small private groups willing to pay a premium for US-headquartered trip management"
+notIdealFor:
+  - "Budget or mid-range trekkers comparing direct local Kathmandu value"
+  - "Travelers specifically seeking UK CAA ATOL statutory bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+specializations:
+  - luxury
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-mtsobek-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-mtsobek-site
+    verifiedAt: "2026-12-25"
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-mtsobek-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: luxury_tier
+    label: Luxury lodge-to-lodge positioning
+    valueText: "Operating in Nepal since 1969; premium lodge treks typically start upwards of $7,000+ USD (land-only)"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-mtsobek-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mtsobek-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.mtsobek.com

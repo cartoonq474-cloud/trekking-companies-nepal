@@ -1,0 +1,109 @@
+isFictionalPrototype: false
+id: tcn:org:nepal-eco-adventure
+slug: nepal-eco-adventure
+brandName: Nepal Eco Adventure
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Saat Ghumti Marg, Thamel, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://nepalecoadventure.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_itemized
+completenessPct: 76
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Nepal Eco Adventure is a Thamel-based direct Nepal trekking operator publishing OCR registration (113188/070), DoT License No. 1599, and multiple EBC itinerary durations (10, 12, and well-acclimatized 14 days from $1,550). Notably, its standard EBC package excludes Kathmandu hotels and Kathmandu meals, illustrating why normalized all-in comparisons matter."
+strengths:
+  - "Publishes explicit OCR registration (113188/070) and DoT License No. 1599 alongside Thamel street address"
+  - "Clear differentiation between express (10-day, ~$1,300) and acclimatized (14-day, $1,550) EBC options"
+  - "Discloses pulse oximeter checks, first aid kit, and optional gear loan on request"
+limitations:
+  - "Standard EBC package excludes Kathmandu hotel nights and Kathmandu meals — raises true all-in total"
+  - "Drinking water, hot showers, Wi-Fi, device charging, and tips are excluded"
+  - "OCR CAMIS registration and TAAN directory ID not publicly documented in audited pages"
+bestSuitedFor:
+  - "Trekkers who prefer booking their own Kathmandu hotels separately"
+  - "Mid-range travelers prioritizing a 14-day Namche + Dingboche acclimatization pace"
+notIdealFor:
+  - "Travelers expecting turnkey Kathmandu accommodation bundled inside the headline price"
+  - "Travelers needing UK ATOL / Western home-country bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: ocr
+    regNumber: "113188/070"
+    epistemicState: company_disclosed
+    sourceId: src-nea-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: "License No. 1599"
+    epistemicState: company_disclosed
+    sourceId: src-nea-site
+    verifiedAt: "2026-12-25"
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-nea-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-nea-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: ktm_hotel_exclusion
+    label: Kathmandu hotel & meals policy
+    valueText: "Explicitly excludes Kathmandu accommodation and meals in standard EBC package"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-nea-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: oximeter_medical
+    label: Oximeter & safety equipment
+    valueText: "Oximeter checks, first aid kit, and down jacket/sleeping bag loan on request disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-nea-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_ratio_insurance
+    label: Porter ratio & staff insurance
+    valueText: "1:2 porter ratio; staff salary, meals, lodging, and insurance disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-nea-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-nea-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://nepalecoadventure.com

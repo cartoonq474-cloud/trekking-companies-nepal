@@ -1,0 +1,102 @@
+isFictionalPrototype: false
+id: tcn:org:thamserku-trekking
+slug: thamserku-trekking
+brandName: Thamserku Trekking
+legalName: null
+aliasNames: ["Thamserku Expeditions"]
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Basundhara
+hqCountry: NP
+officeAddress: "Basundhara-3, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://thamserkutrekking.com
+budgetTier: luxury
+lodgeTier: true_luxury_lodge
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: quote_only
+completenessPct: 68
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Thamserku Trekking is a Kathmandu-based luxury trekking and expedition operator founded by pioneering Sherpa entrepreneurs. It launched Yeti Mountain Home, pioneering en-suite comfort lodges in the Khumbu region, and operates custom helicopter-supported EBC itineraries (typical market tier $3,500–$8,500+; exact pricing is quote-only)."
+strengths:
+  - "Direct pioneer behind Yeti Mountain Home true luxury lodges across the Everest/Khumbu trail"
+  - "Offers chartered helicopter returns and private high-comfort itineraries across Nepal"
+  - "Established Sherpa-led expedition heritage in Basundhara, Kathmandu"
+limitations:
+  - "Exact package pricing is quote-only (market luxury tier typically $3,500–$8,500+), excluded from EBC sticker index"
+  - "Public completeness below 70% TCEI v1.0 numerical scoring threshold — requires written verification"
+  - "DoT license number, OCR registration, and porter weight limit not publicly verified in desk audit"
+bestSuitedFor:
+  - "Luxury trekkers seeking true en-suite Khumbu lodges rather than upgraded basic teahouses"
+  - "Private clients requesting helicopter-supported Everest Base Camp itineraries"
+notIdealFor:
+  - "Budget or mid-range travelers comparing published sub-$2,000 EBC packages"
+  - "Travelers who need transparent fixed pricing without submitting an inquiry"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - luxury-trekking
+travelerSegments:
+  - luxury
+  - beginners
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-thamserku-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-thamserku-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-thamserku-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-thamserku-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: yeti_mountain_home
+    label: True luxury lodge network
+    valueText: "Launched Yeti Mountain Home luxury Khumbu lodges offering en-suite comfort rooms and hot showers"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-thamserku-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: quote_only_pricing
+    label: Pricing transparency
+    valueText: "Custom quote-only pricing (typical Khumbu luxury lodge market tier $3,500–$8,500+ USD)"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-thamserku-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-thamserku-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://thamserkutrekking.com

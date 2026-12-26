@@ -1,0 +1,103 @@
+isFictionalPrototype: false
+id: tcn:org:exodus-adventure-travels
+slug: exodus-adventure-travels
+brandName: Exodus Adventure Travels
+legalName: null
+aliasNames: ["Exodus Travels"]
+profileTier: tier2_audited
+operatorRole: intl_reseller_dmc
+foundedYear: null
+hqCity: London
+hqNeighborhood: null
+hqCountry: GB
+officeAddress: "London, United Kingdom (Global HQ)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.exodustravels.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: false
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 16
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_itemized
+completenessPct: 76
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Exodus Adventure Travels is a UK-headquartered adventure tour operator offering a 16-day Everest Base Camp Trek (land-only from ~£2,145 / $2,500 USD) backed by UK ATOL (flight-inclusive) and ABTA (non-flight) consumer financial protection. It discloses a 1:4 staff-to-traveler ratio, pulse oximeters, portable oxygen cylinders, and complimentary 4-season gear hire."
+strengths:
+  - "UK ATOL (flight-inclusive) and ABTA (land-only) financial protection schemes disclosed"
+  - "Strong disclosed safety kit: group medical kit, pulse oximeters, portable oxygen, and AMS cards"
+  - "Includes Manthali/Ramechhap transfers and free hire of 4-season sleeping bags and down jackets"
+limitations:
+  - "Higher price point (~$2,500 land-only) than direct Kathmandu operators ($1,275–$1,550)"
+  - "Trail meal plan varies by departure configuration — verify full-board status before booking"
+  - "Local Nepal DMC partner identity and Lukla weather-delay night limits not documented in desk audit"
+bestSuitedFor:
+  - "UK and European travelers prioritizing ATOL/ABTA financial protection and portable oxygen protocols"
+  - "Group trekkers wanting free down jacket and 4-season sleeping bag hire included"
+notIdealFor:
+  - "Budget trekkers seeking sub-$1,800 direct-local Everest Base Camp packages"
+  - "Travelers looking for custom private itineraries"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-exodus-site
+    verifiedAt: "2026-12-25"
+    notes: "ATOL financial protection disclosed for flight-inclusive UK packages."
+  - authorityId: abta
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-exodus-site
+    verifiedAt: "2026-12-25"
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-exodus-site
+    verifiedAt: "2026-12-25"
+    notes: "UK-headquartered international tour operator."
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-exodus-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: safety_oxygen_kit
+    label: Pulse oximeter & portable oxygen
+    valueText: "Group medical kit, pulse oximeters, portable oxygen cylinders, and AMS self-assessment cards disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-exodus-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: gear_hire_ratio
+    label: Staff ratio & free gear hire
+    valueText: "1:4 staff-to-traveler ratio; insured porters; free hire of 4-season sleeping bag and down jacket"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-exodus-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-exodus-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.exodustravels.com

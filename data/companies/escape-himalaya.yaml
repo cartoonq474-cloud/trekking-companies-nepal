@@ -1,0 +1,90 @@
+isFictionalPrototype: false
+id: tcn:org:escape-himalaya
+slug: escape-himalaya
+brandName: Escape Himalaya
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Nayabazar
+hqCountry: NP
+officeAddress: "Nayabazar, Kathmandu, Nepal (street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.escapehimalaya.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 73
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Escape Himalaya is a Nayabazar, Kathmandu-based direct Nepal trekking operator offering Everest Base Camp ($1,395–$1,650), Manaslu Circuit ($950–$1,250), and Langtang Valley ($600–$750), with a disclosed 10–25% advance deposit policy and balance payable in Kathmandu."
+strengths:
+  - "Clear multi-route coverage across EBC, Manaslu Circuit, and Langtang Valley"
+  - "Discloses 10–25% advance deposit terms with balance payable on arrival in Kathmandu"
+  - "Includes restricted-area permit processing on Manaslu Circuit"
+limitations:
+  - "Published rates are seasonal ranges — confirm final line-item exclusions before wiring deposit"
+  - "OCR CAMIS registration and TAAN directory ID not publicly documented in audited pages"
+  - "Weather-delay hotel coverage & porter weight limit not publicly documented"
+bestSuitedFor:
+  - "Mid-range value trekkers seeking direct Kathmandu execution on Manaslu, Langtang, and EBC"
+notIdealFor:
+  - "Travelers seeking true luxury Khumbu lodge networks or UK ATOL bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-escape-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-escape-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: deposit_terms
+    label: Deposit & balance payment
+    valueText: "10–25% advance deposit; remaining balance payable on arrival in Kathmandu"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-escape-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: multi_route_ranges
+    label: Published route price ranges
+    valueText: "EBC 14–16d $1,395–$1,650; Manaslu 14d $950–$1,250; Langtang 10d $600–$750 USD"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-escape-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-escape-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.escapehimalaya.com

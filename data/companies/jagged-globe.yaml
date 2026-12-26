@@ -1,0 +1,90 @@
+isFictionalPrototype: false
+id: tcn:org:jagged-globe
+slug: jagged-globe
+brandName: Jagged Globe
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: intl_reseller_dmc
+foundedYear: 1988
+hqCity: Sheffield
+hqNeighborhood: null
+hqCountry: GB
+officeAddress: "Sheffield, United Kingdom"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.jaggedglobe.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: false
+smallGroupAvailable: true
+groupSizeMin: 4
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 74
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Jagged Globe is a UK-based mountaineering and high-altitude trekking specialist founded in 1988 in Sheffield, running Everest Base Camp trips since 1993. It discloses UK CAA ATOL financial protection and ABTOT Membership No. 5174, offering extended 19–21 night acclimatization itineraries."
+strengths:
+  - "Founded 1988 with specialized mountaineering heritage and EBC trips operated since 1993"
+  - "Explicitly discloses ABTOT Membership No. 5174 alongside UK CAA ATOL financial protection"
+  - "Extended 19–21 night acclimatization schedules cater well to cautious high-altitude trekkers"
+limitations:
+  - "Multi-currency/flight-inclusive pricing varies by departure; no fixed standard USD EBC benchmark in reviewed snippets"
+  - "Premium UK expedition operator pricing exceeds direct Kathmandu agencies"
+  - "Named Nepal DMC ground partner and porter max weight (kg) not documented in reviewed pages"
+bestSuitedFor:
+  - "UK trekkers and aspiring mountaineers wanting ABTOT 5174 / ATOL protection and technical expedition leadership"
+  - "High-altitude travelers prioritizing extended 19–21 night acclimatization pacing"
+notIdealFor:
+  - "Budget trekkers seeking direct sub-$1,600 EBC itineraries"
+  - "Travelers looking for quick 12-day express treks"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+specializations:
+  - small-group
+  - expedition
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-jaggedglobe-site
+    verifiedAt: "2026-12-25"
+  - authorityId: abtot
+    regNumber: "ABTOT 5174"
+    epistemicState: company_disclosed
+    sourceId: src-jaggedglobe-site
+    verifiedAt: "2026-12-25"
+    notes: "ABTOT number 5174 disclosed on official website."
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-jaggedglobe-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: expedition_heritage
+    label: High-altitude expedition heritage
+    valueText: "Founded 1988 in Sheffield; running Everest Base Camp trips since 1993 with 19–21 night extended options"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-jaggedglobe-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-jaggedglobe-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.jaggedglobe.com

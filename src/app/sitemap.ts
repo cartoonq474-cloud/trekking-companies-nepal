@@ -1,0 +1,70 @@
+import type { MetadataRoute } from "next";
+import { loadDataset } from "@/lib/data/repository";
+import { BEST_HUBS } from "@/lib/data/hubs";
+import { CURATED_MATCHUPS } from "@/lib/data/matchups";
+import { getSiteUrl } from "@/lib/utils";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const siteUrl = getSiteUrl();
+  const dataset = loadDataset();
+  const today = "2026-12-25";
+
+  const staticPaths = [
+    "/",
+    "/companies/",
+    "/compare/",
+    "/research/",
+    "/research/everest-base-camp-price-index/",
+    "/research/local-vs-international-operators/",
+    "/verify/",
+    "/verify/how-to-verify/",
+    "/tools/cost-calculator/",
+    "/tools/booking-checklist/",
+    "/tools/company-finder/",
+    "/methodology/",
+    "/about/",
+    "/editorial/independence/",
+    "/editorial/corrections/",
+    "/editorial/privacy-terms/",
+    "/guides/",
+    "/guides/how-to-choose-trekking-company/",
+    "/guides/lukla-flight-delay-ramechhap-policy/",
+    "/guides/helicopter-rescue-scam-protection/",
+    "/guides/mandatory-guide-solo-manaslu-rules/",
+  ];
+
+  const companyPaths = dataset.companies
+    .filter((c) => c.indexable)
+    .map((c) => ({
+      url: `${siteUrl}/companies/${c.slug}/`,
+      lastModified: c.lastFullAuditAt,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    }));
+
+  const hubPaths = BEST_HUBS.map((h) => ({
+    url: `${siteUrl}/best/${h.slug}/`,
+    lastModified: today,
+    changeFrequency: "monthly" as const,
+    priority: 0.85,
+  }));
+
+  const matchupPaths = CURATED_MATCHUPS.map((m) => ({
+    url: `${siteUrl}/compare/${m.slug}/`,
+    lastModified: m.updatedAt,
+    changeFrequency: "monthly" as const,
+    priority: 0.8,
+  }));
+
+  return [
+    ...staticPaths.map((p) => ({
+      url: `${siteUrl}${p}`,
+      lastModified: today,
+      changeFrequency: "weekly" as const,
+      priority: p === "/" ? 1.0 : 0.7,
+    })),
+    ...hubPaths,
+    ...matchupPaths,
+    ...companyPaths,
+  ];
+}

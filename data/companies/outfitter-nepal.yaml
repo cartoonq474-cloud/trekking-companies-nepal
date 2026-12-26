@@ -1,0 +1,92 @@
+isFictionalPrototype: false
+id: tcn:org:outfitter-nepal
+slug: outfitter-nepal
+brandName: Outfitter Nepal
+legalName: null
+aliasNames: ["Outfitter Nepal Treks & Expedition"]
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Thamel, Kathmandu, Nepal (street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://outfitternepal.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: published_summary
+completenessPct: 74
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Outfitter Nepal Treks & Expedition is a Thamel, Kathmandu-based direct Nepal operator covering Everest Base Camp ($1,350–$1,600), Manaslu Circuit ($899–$1,150), and Langtang Valley ($595–$750), with luxury/helicopter EBC upgrades ($2,300–$3,100+) and a disclosed 10–25% advance deposit policy."
+strengths:
+  - "Competitive published pricing across EBC, Manaslu Circuit ($899–$1,150), and Langtang ($595–$750)"
+  - "Transparent 10–25% advance deposit policy with remaining balance payable on arrival in Kathmandu"
+  - "Offers helicopter-return EBC upgrades ($2,300–$3,100+)"
+limitations:
+  - "Exact sticker varies by group size & season — verify final line-item exclusions before deposit"
+  - "Independent OCR CAMIS, TAAN roster, and Thamel office verification pending"
+  - "Porter max load limit (kg) and weather-delay extra night coverage not publicly documented"
+bestSuitedFor:
+  - "Budget-to-value trekkers looking for competitive Manaslu and Langtang packages"
+  - "Travelers preferring low upfront deposits (10–25%) with balance paid in Kathmandu"
+notIdealFor:
+  - "Travelers requiring UK ATOL / Western home-country bonding"
+  - "Travelers seeking dedicated women-only group departures"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-outfitter-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-outfitter-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: deposit_terms
+    label: Deposit & balance payment
+    valueText: "10–25% advance deposit required; remaining balance settled upon arrival in Kathmandu"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-outfitter-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: multi_route_ranges
+    label: Published route price ranges
+    valueText: "EBC 14d $1,350–$1,600; Manaslu 12–14d $899–$1,150; Langtang 10d $595–$750 USD"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-outfitter-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-outfitter-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://outfitternepal.com

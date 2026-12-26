@@ -1,0 +1,80 @@
+{
+  "annapurna-circuit": {
+    "slot": "annapurna-circuit",
+    "src": "/images/routes/annapurna-circuit.jpg",
+    "width": 1200,
+    "height": 898,
+    "alt": "High mountain lake and peaks along the Annapurna Circuit in Nepal",
+    "title": "Manang Lake",
+    "author": "Liran Ben Yehuda",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manang_Lake.JPG",
+    "bytes": 445455
+  },
+  "manaslu-circuit": {
+    "slot": "manaslu-circuit",
+    "src": "/images/routes/manaslu-circuit.jpg",
+    "width": 1200,
+    "height": 560,
+    "alt": "Mount Manaslu rising above the upper Budhi Gandaki valley",
+    "title": "Larke La Manaslu Circuit 18",
+    "author": "Nabin K. Sapkota",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larke_La_Manaslu_Circuit_18.jpg",
+    "bytes": 226949
+  },
+  "langtang-valley": {
+    "slot": "langtang-valley",
+    "src": "/images/routes/langtang-valley.jpg",
+    "width": 1200,
+    "height": 800,
+    "alt": "Langtang Valley beneath snow-covered peaks in Langtang National Park",
+    "title": "Langtang DSC 0609 copy",
+    "author": "Supradai",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Langtang_DSC_0609_copy.jpg",
+    "bytes": 274082
+  },
+  "hero": {
+    "slot": "hero",
+    "src": "/images/hero-everest.jpg",
+    "width": 1280,
+    "height": 853,
+    "alt": "Himalayan peaks above the Khumbu Valley in Nepal",
+    "title": "Everest, Himalayas",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everest,_Himalayas.jpg",
+    "bytes": 347195
+  },
+  "everest-base-camp": {
+    "slot": "everest-base-camp",
+    "src": "/images/routes/everest-base-camp.jpg",
+    "width": 1200,
+    "height": 676,
+    "alt": "Everest Base Camp beside the Khumbu Glacier in Nepal",
+    "title": "Everest Base camp in Nepal, photographed on November 29, 2023",
+    "author": "Billjones94",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Everest_Base_camp_in_Nepal,_photographed_on_November_29,_2023.jpg",
+    "bytes": 347583
+  },
+  "annapurna-base-camp": {
+    "slot": "annapurna-base-camp",
+    "src": "/images/routes/annapurna-base-camp.jpg",
+    "width": 1200,
+    "height": 900,
+    "alt": "Annapurna Sanctuary surrounding Annapurna Base Camp in Nepal",
+    "title": "Annapurna I, south face",
+    "author": "KarimRi at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annapurna_I,_south_face.jpg",
+    "bytes": 316397
+  }
+}

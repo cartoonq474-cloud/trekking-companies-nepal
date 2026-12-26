@@ -1,0 +1,97 @@
+isFictionalPrototype: false
+id: tcn:org:magic-himalaya-treks
+slug: magic-himalaya-treks
+brandName: Magic Himalaya Treks
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Thamel
+hqCountry: NP
+officeAddress: "Thamel-29, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://magichimalayatreks.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 14
+heliSupportStatus: company_disclosed
+pricingTransparency: published_summary
+completenessPct: 71
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Magic Himalaya Treks is a Thamel-29, Kathmandu trekking agency publishing accessible standard rates across Everest Base Camp ($1,100–$1,500+ range) and Langtang Valley ($600–$900 range), alongside helicopter-return and group-joining helicopter tours. The company discloses TAAN, NMA, and NTB affiliations."
+strengths:
+  - "Accessible published pricing bands for EBC ($1,100–$1,500+) and overland Langtang Valley ($600–$900)"
+  - "Offers helicopter-assisted and group-joining helicopter tour options alongside standard teahouse treks"
+  - "Discloses Thamel-29 address plus TAAN, NMA, and NTB affiliations"
+limitations:
+  - "Founding year and OCR corporate registration ID are not listed in reviewed snippets"
+  - "Lukla weather-delay hotel liability and porter max weight (kg) are not publicly documented"
+  - "Check itemized quote carefully for Ramechhap transfer and trail extras inclusions"
+bestSuitedFor:
+  - "Budget trekkers exploring Langtang Valley or Everest Base Camp directly from Thamel"
+  - "Travelers considering optional group-joining helicopter return add-ons"
+notIdealFor:
+  - "Travelers requiring UK ATOL or foreign consumer financial protection"
+  - "Luxury lodge trekkers seeking boutique mountain accommodations"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-mht-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-mht-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-mht-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: heli_tours
+    label: Helicopter-assisted trek options
+    valueText: "Publishes EBC heli-return and group-joining helicopter tours ($950–$1,100+ range) alongside standard teahouse treks"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-mht-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mht-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages — confirm in writing prior to deposit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mht-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://magichimalayatreks.com

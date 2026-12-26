@@ -1,0 +1,71 @@
+name: TCN CI QA Gates
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-ssr-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate YAML dataset schemas
+        run: npm run data:validate
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Production build (offline self-hosted fonts)
+        run: npm run build
+
+      - name: Raw-SSR, SEO, JSON-LD & API QA gate
+        run: npm run qa:ssr
+
+      - name: Upload Next.js build output
+        uses: actions/upload-artifact@v4
+        with:
+          name: next-build
+          path: .next
+          retention-days: 1
+
+  playwright-e2e:
+    needs: build-and-ssr-qa
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Download Next.js build output
+        uses: actions/download-artifact@v4
+        with:
+          name: next-build
+          path: .next
+
+      - name: Install Playwright & Chromium
+        run: npx -y playwright@1.51.0 install --with-deps chromium
+
+      - name: Run Playwright CI QA spec
+        run: npx -y @playwright/test@1.51.0 test --config=playwright.config.ts

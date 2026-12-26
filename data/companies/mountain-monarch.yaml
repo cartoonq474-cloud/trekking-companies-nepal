@@ -1,0 +1,97 @@
+isFictionalPrototype: false
+id: tcn:org:mountain-monarch
+slug: mountain-monarch
+brandName: Mountain Monarch
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (public street address not listed in audited snippets)"
+officeVerifiedStatus: not_publicly_documented
+websiteUrl: https://www.mountainmonarch.com
+budgetTier: mid_range
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 2
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 71
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Mountain Monarch is a veteran Nepal-based trekking and adventure operator with over 24 years of disclosed Himalayan operating experience. It publishes 16-day Everest Base Camp (~$1,990+) and 16-day Manaslu Circuit (~$1,890+) packages emphasizing measured acclimatization pacing, and discloses TAAN, NMA, NTB, and KEEP affiliations."
+strengths:
+  - "Discloses 24+ years of Himalayan operating experience managed by local trekking and climbing specialists"
+  - "Extended 16-day EBC (~$1,990+) and 16-day Manaslu Circuit (~$1,890+) itineraries support steady acclimatization"
+  - "Discloses TAAN, NMA, NTB, and KEEP affiliations"
+limitations:
+  - "Exact founding year, OCR registration number, and street address are not listed in reviewed snippets"
+  - "Porter load limit (kg) and Lukla weather-delay hotel liability are not publicly documented"
+  - "Priced above entry-level Kathmandu operators"
+bestSuitedFor:
+  - "Trekkers prioritizing 16-day EBC or Manaslu Circuit acclimatization pacing with a veteran local operator"
+  - "High-altitude hikers combining trekking with peak-climbing ambitions"
+notIdealFor:
+  - "Travelers searching for the lowest sub-$1,400 EBC headline sticker price"
+  - "Travelers needing UK ATOL consumer financial bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-mm-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-mm-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-mm-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: operating_heritage
+    label: Operating experience
+    valueText: "24+ years of Himalayan trekking and mountaineering operations disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-mm-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mm-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages — confirm in writing prior to deposit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mm-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.mountainmonarch.com

@@ -1,0 +1,95 @@
+# Canonical Phase 1 Nepal trekking route baselines (2027-v1 reference data)
+- id: tcn:route:everest-base-camp
+  slug: everest-base-camp
+  name: Everest Base Camp Trek
+  shortName: Everest Base Camp
+  regionId: tcn:region:everest
+  regionName: Everest (Khumbu)
+  protectedAreaName: Sagarmatha National Park
+  permitAuthority: Sagarmatha NP & Khumbu Pasang Lhamu Rural Municipality
+  typicalDays: 14
+  maxAltitudeM: 5364
+  wmsMinDays: 12
+  wmsMinRestDays: 2
+  restrictedArea: false
+  soloRapAllowed: true
+  intlPermitUsd: 45
+  saarcPermitUsd: 35
+  baselineTrailExtrasUsd: 220
+  allowanceVersion: 2027-v1
+
+- id: tcn:route:annapurna-base-camp
+  slug: annapurna-base-camp
+  name: Annapurna Base Camp Trek
+  shortName: Annapurna Base Camp
+  regionId: tcn:region:annapurna
+  regionName: Annapurna
+  protectedAreaName: Annapurna Conservation Area (ACAP)
+  permitAuthority: NTNC / ACAP
+  typicalDays: 10
+  maxAltitudeM: 4130
+  wmsMinDays: 7
+  wmsMinRestDays: 0
+  restrictedArea: false
+  soloRapAllowed: true
+  intlPermitUsd: 38
+  saarcPermitUsd: 18
+  baselineTrailExtrasUsd: 130
+  allowanceVersion: 2027-v1
+
+- id: tcn:route:annapurna-circuit
+  slug: annapurna-circuit
+  name: Annapurna Circuit Trek
+  shortName: Annapurna Circuit
+  regionId: tcn:region:annapurna
+  regionName: Annapurna
+  protectedAreaName: Annapurna Conservation Area (ACAP)
+  permitAuthority: NTNC / ACAP
+  typicalDays: 14
+  maxAltitudeM: 5416
+  wmsMinDays: 12
+  wmsMinRestDays: 1
+  restrictedArea: false
+  soloRapAllowed: true
+  intlPermitUsd: 38
+  saarcPermitUsd: 18
+  baselineTrailExtrasUsd: 170
+  allowanceVersion: 2027-v1
+
+- id: tcn:route:manaslu-circuit
+  slug: manaslu-circuit
+  name: Manaslu Circuit Trek
+  shortName: Manaslu Circuit
+  regionId: tcn:region:manaslu
+  regionName: Manaslu
+  protectedAreaName: Manaslu Conservation Area (MCAP) & Restricted Area
+  permitAuthority: Dept. of Immigration (RAP) & NTNC (MCAP/ACAP)
+  typicalDays: 15
+  maxAltitudeM: 5106
+  wmsMinDays: 13
+  wmsMinRestDays: 1
+  restrictedArea: true
+  soloRapAllowed: true # Updated March 2026 policy; licensed guide still mandatory
+  intlPermitUsd: 140
+  saarcPermitUsd: 110
+  baselineTrailExtrasUsd: 185
+  allowanceVersion: 2027-v1
+
+- id: tcn:route:langtang-valley
+  slug: langtang-valley
+  name: Langtang Valley Trek
+  shortName: Langtang Valley
+  regionId: tcn:region:langtang
+  regionName: Langtang
+  protectedAreaName: Langtang National Park
+  permitAuthority: Dept. of National Parks & Wildlife Conservation
+  typicalDays: 9
+  maxAltitudeM: 4984
+  wmsMinDays: 7
+  wmsMinRestDays: 0
+  restrictedArea: false
+  soloRapAllowed: true
+  intlPermitUsd: 38
+  saarcPermitUsd: 20
+  baselineTrailExtrasUsd: 115
+  allowanceVersion: 2027-v1

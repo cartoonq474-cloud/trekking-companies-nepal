@@ -1,0 +1,102 @@
+isFictionalPrototype: false
+id: tcn:org:ke-adventure-travel
+slug: ke-adventure-travel
+brandName: KE Adventure Travel
+legalName: null
+aliasNames: ["Karakoram Experience"]
+profileTier: tier2_audited
+operatorRole: intl_reseller_dmc
+foundedYear: 1984
+hqCity: Keswick
+hqNeighborhood: null
+hqCountry: GB
+officeAddress: "Keswick, Lake District, United Kingdom"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.keadventure.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: false
+smallGroupAvailable: true
+groupSizeMin: 4
+groupSizeMax: 16
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 78
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "KE Adventure Travel is a pioneering UK-headquartered adventure operator founded in 1984 (originally Karakoram Experience), holding explicit UK CAA ATOL License 2808 and ABTA Membership W4341. It was among the earliest commercial operators permitted on the Manaslu Circuit in the early 1990s and runs 16-day EBC and 17-day Around Manaslu departures."
+strengths:
+  - "Explicitly publishes UK CAA ATOL License No. 2808 and ABTA Membership No. W4341"
+  - "Operating since 1984 — pioneering Manaslu Circuit operator since the early 1990s"
+  - "Structured 16-day EBC and 17-day Around Manaslu itineraries with acclimatization pacing"
+limitations:
+  - "Higher UK operator pricing (£1,500–£2,500+ / $2,000–$3,500+ range) vs. direct Kathmandu agencies"
+  - "Land-only vs. flight-inclusive pricing varies by departure currency and promotion"
+  - "Local Nepal DMC partner name and Lukla weather-delay night limits not documented in desk audit"
+bestSuitedFor:
+  - "UK travelers demanding explicitly numbered ATOL & ABTA financial protection"
+  - "Trekkers considering a classic 17-day Manaslu Circuit departure with a veteran international brand"
+notIdealFor:
+  - "Budget trekkers seeking sub-$1,600 direct Nepal packages"
+  - "Solo travelers wanting custom-paced private departures"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: uk-atol
+    regNumber: "ATOL 2808"
+    epistemicState: company_disclosed
+    sourceId: src-ke-site
+    verifiedAt: "2026-12-25"
+    notes: "Published license number; pending direct CAA lookup archival."
+  - authorityId: abta
+    regNumber: "ABTA W4341"
+    epistemicState: company_disclosed
+    sourceId: src-ke-site
+    verifiedAt: "2026-12-25"
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-ke-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-ke-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: manaslu_pioneer
+    label: Manaslu Circuit operating heritage
+    valueText: "Founded 1984; among the earliest commercial operators permitted on the Manaslu Circuit (17-day itinerary)"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-ke-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: financial_protection
+    label: Consumer financial bonding
+    valueText: "UK CAA ATOL 2808 (flight-inclusive) and ABTA W4341 (non-flight holidays)"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-ke-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-ke-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.keadventure.com

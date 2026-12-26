@@ -1,0 +1,78 @@
+isFictionalPrototype: false
+id: tcn:org:ammonite-adventure
+slug: ammonite-adventure
+brandName: Ammonite Adventure
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside, Pokhara, Nepal (street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://ammoniteadventure.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Ammonite Adventure is a Pokhara Lakeside-based direct Nepal trekking operator focusing primarily on Annapurna Base Camp, Annapurna Circuit, and Langtang itineraries. Currently below TCN's 70% TCEI v1.0 numerical scoring gate pending TAAN/OCR verification and operator policy replies."
+strengths:
+  - "Direct Pokhara Lakeside location close to Annapurna trailheads (reduces transit friction)"
+  - "Flexible private and small-group Annapurna itineraries"
+limitations:
+  - "Below 70% documentation completeness — excluded from numerical TCEI scoring pending reply"
+  - "Pricing is quote-only; TAAN/DoT/OCR IDs and staff insurance terms require independent verification"
+bestSuitedFor:
+  - "Value-focused trekkers meeting a Pokhara-based Annapurna agency in person before booking"
+notIdealFor:
+  - "Travelers requiring verified license IDs and published fixed pricing online before arrival"
+routeSlugs:
+  - annapurna-base-camp
+  - annapurna-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ammonite-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ammonite-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: quote_only_pricing
+    label: Pricing transparency
+    valueText: "Custom quote-only pricing; excluded from numerical route sticker averages"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-ammonite-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Delay & refund policy
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-ammonite-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://ammoniteadventure.com

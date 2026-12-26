@@ -1,0 +1,96 @@
+isFictionalPrototype: false
+id: tcn:org:explore-worldwide
+slug: explore-worldwide
+brandName: Explore Worldwide
+legalName: null
+aliasNames: ["Explore!"]
+profileTier: tier2_audited
+operatorRole: intl_reseller_dmc
+foundedYear: null
+hqCity: Farnborough
+hqNeighborhood: null
+hqCountry: GB
+officeAddress: "Farnborough, United Kingdom"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.exploreworldwide.com
+budgetTier: premium
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: false
+smallGroupAvailable: true
+groupSizeMin: 4
+groupSizeMax: 16
+heliSupportStatus: not_publicly_documented
+pricingTransparency: published_summary
+completenessPct: 76
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Explore Worldwide is a UK-headquartered Certified B Corporation small-group adventure operator offering UK ATOL/ABTA financial protection. In Nepal, it publishes land-only pricing around $2,000 USD for its 15-day Annapurna Sanctuary (ABC) trek alongside a 22-day Everest Base Camp itinerary designed for gradual acclimatization."
+strengths:
+  - "Certified B Corporation verifying audited social and environmental accountability"
+  - "UK ATOL and ABTA financial bonding disclosures protect UK package travelers"
+  - "Extended 22-day EBC itinerary option emphasizes conservative acclimatization and reduced reliance on Lukla flights"
+limitations:
+  - "EBC trek pricing is dynamic ('call for prices') rather than fixed publicly on summary pages"
+  - "Higher land-only pricing vs. direct local Kathmandu operators (~$2,000 ABC land-only vs. ~$700 local)"
+  - "Named Nepal DMC ground partner and porter max weight (kg) are not documented in reviewed pages"
+bestSuitedFor:
+  - "UK and international travelers seeking Certified B-Corp accountability and ATOL/ABTA bonding"
+  - "Trekkers wanting a conservative 22-day Everest Base Camp acclimatization schedule"
+notIdealFor:
+  - "Budget trekkers seeking direct sub-$1,000 ABC or sub-$1,600 EBC Nepal packages"
+  - "Travelers requesting bespoke private date-flexible departures"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - sustainable-tourism
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: b-corp
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-explore-site
+    verifiedAt: "2026-12-25"
+    notes: "Certified B Corporation disclosed and publicly listed."
+  - authorityId: uk-atol
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-explore-site
+    verifiedAt: "2026-12-25"
+  - authorityId: abta
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-explore-site
+    verifiedAt: "2026-12-25"
+  - authorityId: taan
+    regNumber: null
+    epistemicState: not_applicable
+    sourceId: src-explore-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: b_corp_status
+    label: Certified B Corporation status
+    valueText: "Certified B Corporation meeting verified social and environmental performance standards"
+    epistemicState: verified
+    confidenceLevel: high
+    sourceId: src-explore-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-explore-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.exploreworldwide.com

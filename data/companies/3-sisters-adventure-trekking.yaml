@@ -1,0 +1,114 @@
+isFictionalPrototype: false
+id: tcn:org:3-sisters-adventure-trekking
+slug: 3-sisters-adventure-trekking
+brandName: 3 Sisters Adventure Trekking
+legalName: "3 Sisters Adventure Trekking Pvt. Ltd."
+aliasNames: ["Three Sisters Adventure Trekking"]
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: 1994
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Pokhara-6, Lakeside, Pokhara, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.3sistersadventuretrek.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: verified
+womenLed: true
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 74
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "3 Sisters Adventure Trekking Pvt. Ltd. is a pioneering women-owned and women-run Pokhara operator founded in 1994. Listed in TAAN's public member directory and partnered with sister NGO Empowering Women of Nepal (EWN), it trains and employs licensed female trekking guides across Annapurna, Everest, Manaslu, and Langtang. Packages are priced by custom quote rather than standardized public rates."
+strengths:
+  - "Verified TAAN member and pioneering women-owned operator since 1994"
+  - "Trains and employs licensed female trekking guides via sister NGO Empowering Women of Nepal (EWN)"
+  - "Pokhara Lakeside HQ ideally positioned for Annapurna Base Camp and Annapurna Circuit logistics"
+limitations:
+  - "Package prices are quote-only rather than published fixed tables — cannot be included in sticker price index"
+  - "Porter weight cap, staff insurance wording, and Lukla weather-delay coverage require written confirmation"
+  - "OCR CAMIS corporate registration ID not publicly documented in audited pages"
+bestSuitedFor:
+  - "Solo female travelers prioritizing verified female guides and women-led accountability"
+  - "Trekkers starting Annapurna itineraries directly from Pokhara"
+notIdealFor:
+  - "Travelers who require instant published online package checkout pricing"
+  - "Travelers seeking true luxury lodge-to-lodge Khumbu accommodations"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+  - women-led
+travelerSegments:
+  - beginners
+  - solo-travelers
+  - women-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-25"
+    notes: "Active listing corroborated via taan.org.np public directory."
+  - authorityId: dot
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-3sisters-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-3sisters-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-3sisters-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: female_guide_program
+    label: Female guide training & employment
+    valueText: "Women-led operator working alongside sister NGO Empowering Women of Nepal (EWN) to train and employ female guides"
+    epistemicState: verified
+    confidenceLevel: high
+    sourceId: src-3sisters-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: quote_only_pricing
+    label: Pricing transparency
+    valueText: "Custom quote-only pricing; excluded from numerical EBC sticker price index"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-3sisters-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-3sisters-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Flight weather-delay liability
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-3sisters-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.3sistersadventuretrek.com
+  - label: "TAAN Directory"
+    url: https://www.taan.org.np

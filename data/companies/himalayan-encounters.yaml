@@ -1,0 +1,98 @@
+isFictionalPrototype: false
+id: tcn:org:himalayan-encounters
+slug: himalayan-encounters
+brandName: Himalayan Encounters
+legalName: "Himalayan Encounters Pvt. Ltd."
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: Lazimpat
+hqCountry: NP
+officeAddress: "Lazimpat, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://himalayanencounters.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 2
+groupSizeMax: 16
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 72
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Himalayan Encounters Pvt. Ltd. is a Lazimpat, Kathmandu-based ground-handling DMC and trekking operator verified in the official TAAN General Members directory (Member #249). It also serves as an established Nepal ground operator supporting international adventure brands such as Intrepid Travel alongside its own regional trips."
+strengths:
+  - "Listed in the official TAAN members directory (General Member #249) as Himalayan Encounters Pvt. Ltd."
+  - "Established Nepal DMC ground-handling infrastructure supporting major international adventure operators"
+  - "Physical Lazimpat, Kathmandu headquarters outside the busiest Thamel lane cluster"
+limitations:
+  - "Operates primarily on custom/partner quote basis without public itemized USD retail EBC price tables"
+  - "Founding year and porter max weight limit (kg) are not publicly documented in reviewed pages"
+  - "Direct retail travelers should confirm group-size and weather-delay clauses on their specific booking"
+bestSuitedFor:
+  - "Travelers curious to work directly with an established Kathmandu DMC that serves international operators"
+  - "Private or group organizers needing institutional Nepal ground-handling capacity"
+notIdealFor:
+  - "Travelers seeking instant published online checkout for budget EBC packages"
+  - "Travelers requiring UK ATOL or home-country foreign package bonding directly"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - small-group
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: "Member #249"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-25"
+    notes: "Verified General Member listing (#249) in TAAN directory."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-he-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-he-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: dmc_role
+    label: International partner DMC role
+    valueText: "Operates as a Nepal ground-handling partner for international brands including Intrepid Travel"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-he-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-he-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages — request terms with custom quote"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-he-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://himalayanencounters.com

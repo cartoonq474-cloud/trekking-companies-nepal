@@ -1,0 +1,99 @@
+isFictionalPrototype: false
+id: tcn:org:royal-mountain-travel
+slug: royal-mountain-travel
+brandName: Royal Mountain Travel
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: 2005
+hqCity: Kathmandu
+hqNeighborhood: Durbar Marg
+hqCountry: NP
+officeAddress: "Lal Durbar Marg, Kathmandu, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://royalmt.com.np
+budgetTier: luxury
+lodgeTier: true_luxury_lodge
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 72
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Royal Mountain Travel is a Kathmandu-headquartered sustainable tourism and trekking operator founded in 2005 on Lal Durbar Marg, listed on the official TAAN member directory as well as NATTA. It is widely recognized for pioneering Nepal's Community Homestay Network, women-empowerment initiatives, and plastic-reduction commitments across tailor-made and luxury journeys."
+strengths:
+  - "Listed in the official TAAN members directory alongside NATTA affiliation"
+  - "Founded 2005; recognized pioneer of sustainable tourism, Community Homestay Network, and women empowerment initiatives"
+  - "Strong fit for bespoke, comfort-focused, and culturally immersive Himalayan journeys"
+limitations:
+  - "Operates on custom quote-only pricing without instant public USD trek rate sheets"
+  - "Detailed Lukla weather-delay hotel liability and porter load limit (kg) not documented in reviewed pages"
+  - "Not positioned for bare-bones budget backpacker treks"
+bestSuitedFor:
+  - "Sustainability-minded and luxury travelers seeking bespoke community-impact Nepal itineraries"
+  - "Private groups blending classic trekking routes with cultural homestays and boutique lodges"
+notIdealFor:
+  - "Budget trekkers seeking published sub-$1,300 EBC packages"
+  - "Travelers demanding instant online checkout without custom quote consultation"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - luxury
+  - private-trekking
+  - sustainable-tourism
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-25"
+    notes: "Listed in TAAN public member directory."
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-rmt-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-rmt-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: sustainability_focus
+    label: Sustainable & community tourism model
+    valueText: "Supports Community Homestay Network, rural women entrepreneurship, plastic reduction, and clean-energy initiatives"
+    epistemicState: company_disclosed
+    confidenceLevel: high
+    sourceId: src-rmt-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-rmt-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in reviewed public pages — request terms in custom quote"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-rmt-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://royalmt.com.np

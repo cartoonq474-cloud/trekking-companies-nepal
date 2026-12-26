@@ -1,0 +1,79 @@
+isFictionalPrototype: false
+id: tcn:org:annapurna-foothills-treks
+slug: annapurna-foothills-treks
+brandName: Annapurna Foothills Treks
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside, Pokhara, Nepal (street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.annapurnafoothills.com
+budgetTier: mid_range
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 62
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Annapurna Foothills Treks is a Pokhara Lakeside-based direct Nepal trekking operator covering Annapurna Base Camp, Annapurna Circuit, Manaslu, and Langtang routes. Currently below TCN's 70% TCEI v1.0 completeness gate pending registry verification and operator disclosure reply."
+strengths:
+  - "Direct Pokhara Lakeside base specializing in Annapurna region logistics"
+  - "Offers private and small-group departures across ABC, Circuit, Manaslu, and Langtang"
+limitations:
+  - "Below 70% documentation completeness — excluded from numerical TCEI scoring pending reply"
+  - "Pricing is quote-only; TAAN/OCR registration numbers and porter policy pending verification"
+bestSuitedFor:
+  - "Trekkers starting in Pokhara who want to vet an Annapurna specialist in person"
+notIdealFor:
+  - "Travelers needing pre-verified license IDs and published online price tables"
+routeSlugs:
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-annapurnafoothills-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-annapurnafoothills-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: quote_only_pricing
+    label: Pricing transparency
+    valueText: "Custom quote-only pricing; excluded from numerical route sticker averages"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-annapurnafoothills-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Delay & refund policy
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-annapurnafoothills-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.annapurnafoothills.com

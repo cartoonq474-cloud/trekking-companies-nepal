@@ -1,0 +1,97 @@
+isFictionalPrototype: false
+id: tcn:org:mount-annapurna-treks
+slug: mount-annapurna-treks
+brandName: Mount Annapurna Treks & Expedition
+legalName: "Mount Annapurna Treks & Expedition P. Ltd."
+aliasNames: ["Mount Annapurna Treks"]
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Pokhara
+hqNeighborhood: Lakeside
+hqCountry: NP
+officeAddress: "Lakeside-6, Baidam, Pokhara, Nepal"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.annatreks.com
+budgetTier: budget
+lodgeTier: standard_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: not_publicly_documented
+pricingTransparency: quote_only
+completenessPct: 70
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Mount Annapurna Treks & Expedition P. Ltd. is a Lakeside-6, Pokhara-headquartered local trekking operator verified in the TAAN Gandaki (Pokhara Chapter) directory (Member ID 374). Focusing on Annapurna region treks out of Pokhara plus Manaslu and Langtang routes, it provides custom quote pricing rather than fixed online USD rate sheets."
+strengths:
+  - "Verified TAAN Gandaki (Pokhara Chapter) listing (Member ID 374) with Lakeside-6, Baidam headquarters"
+  - "Direct Pokhara trailhead base reduces transit friction for Annapurna Base Camp and Annapurna Circuit treks"
+  - "Offers private and small-group Annapurna, Manaslu, and Langtang departures"
+limitations:
+  - "Operates on custom quote-only basis without published itemized USD trek prices"
+  - "Founding year, OCR corporate registration ID, and porter load limit (kg) not documented in reviewed pages"
+  - "Limited Everest Base Camp focus relative to Kathmandu-based Khumbu specialists"
+bestSuitedFor:
+  - "Trekkers already starting in Pokhara seeking a TAAN-registered local Annapurna Base Camp or Circuit operator"
+  - "Budget and private travelers preferring custom local Pokhara quotes"
+notIdealFor:
+  - "Trekkers wanting instant published EBC pricing or UK ATOL financial bonding"
+  - "Luxury lodge travelers requiring high-end mountain lodges"
+routeSlugs:
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan-pokhara
+    regNumber: "TAAN ID 374"
+    epistemicState: verified
+    sourceId: src-taan-gandaki-directory
+    verifiedAt: "2026-12-25"
+    notes: "Listed in TAAN Gandaki (Pokhara) regional directory as Mount Annapurna Treks & Expedition P. Ltd. (Member ID 374)."
+  - authorityId: taan
+    regNumber: "374"
+    epistemicState: verified
+    sourceId: src-taan-directory
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-mat-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: pokhara_base
+    label: Regional Pokhara trailhead operations
+    valueText: "Lakeside-6, Baidam, Pokhara base focused on Annapurna Base Camp and Circuit departures"
+    epistemicState: verified
+    confidenceLevel: high
+    sourceId: src-taan-gandaki-directory
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in reviewed public pages"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mat-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Weather-delay & transport policy
+    valueText: "Not publicly documented in reviewed public pages — request terms with custom quote"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-mat-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.annatreks.com

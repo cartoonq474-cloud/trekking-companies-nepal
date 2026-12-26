@@ -1,0 +1,116 @@
+isFictionalPrototype: false
+id: tcn:org:nepal-hiking-team
+slug: nepal-hiking-team
+brandName: Nepal Hiking Team
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (public street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.nepalhikingteam.com
+budgetTier: mid_range
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 15
+heliSupportStatus: company_disclosed
+pricingTransparency: published_itemized
+completenessPct: 75
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Nepal Hiking Team is a Kathmandu-based direct Nepal trekking operator publishing tiered group pricing across 14-day and 16-day Everest Base Camp itineraries, alongside luxury lodge, overland EBC, and high-pass routes. The company discloses Department of Tourism License No. 1033 and TAAN/NMA affiliations; OCR CAMIS corporate registration ID and street address remain not publicly documented in audited pages."
+strengths:
+  - "Publishes transparent tiered group-size pricing on its 14-day EBC Short Trek ($1,525 solo down to $1,330 for 11–15 pax)"
+  - "Discloses Department of Tourism License No. 1033, TAAN, NMA, and KEEP affiliations"
+  - "Includes oximeter checks, medical kit, licensed guide, 1:2 porter ratio, and staff insurance"
+limitations:
+  - "Lukla/Ramechhap weather-delay extra hotel night liability is not clearly published in summary pages"
+  - "Porter maximum load limit in kg is not publicly documented in reviewed snippets"
+  - "OCR CAMIS corporate registration ID not publicly documented in audited pages"
+bestSuitedFor:
+  - "First-time and mid-range trekkers seeking transparent tiered direct-local EBC pricing"
+  - "Solo or small-group trekkers looking for 14-day vs 16-day pacing options"
+notIdealFor:
+  - "Travelers requiring UK ATOL or Western home-country package bonding"
+  - "Travelers needing independently verified female-guide policies before booking"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: dot
+    regNumber: "License No. 1033"
+    epistemicState: company_disclosed
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+    notes: "Published on official website; pending DoT/NTB corroboration."
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+    notes: "Affiliation disclosed on official website; pending TAAN directory lookup."
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nrb-fx
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: oximeter_medical
+    label: Pulse oximeter & medical kit
+    valueText: "Comprehensive medical kit and pulse oximeter monitoring by guide disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_ratio_insurance
+    label: Porter ratio & staff insurance
+    valueText: "1:2 porter-to-trekker ratio; staff insurance, meals, wages, and gear disclosed as covered"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: weather_delay_policy
+    label: Lukla weather-delay liability
+    valueText: "Not publicly documented in initial desk audit — confirm in writing prior to deposit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-nht-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.nepalhikingteam.com

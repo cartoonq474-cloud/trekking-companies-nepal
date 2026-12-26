@@ -1,0 +1,109 @@
+isFictionalPrototype: false
+id: tcn:org:ace-the-himalaya
+slug: ace-the-himalaya
+brandName: Ace the Himalaya
+legalName: null
+aliasNames: []
+profileTier: tier2_audited
+operatorRole: direct_nepal_operator
+foundedYear: null
+hqCity: Kathmandu
+hqNeighborhood: null
+hqCountry: NP
+officeAddress: "Kathmandu, Nepal (public street address not listed in audited pages)"
+officeVerifiedStatus: company_disclosed
+websiteUrl: https://www.acethehimalaya.com
+budgetTier: mid_range
+lodgeTier: upgraded_teahouse
+femaleGuideStatus: not_publicly_documented
+womenLed: false
+privateAvailable: true
+smallGroupAvailable: true
+groupSizeMin: 1
+groupSizeMax: 12
+heliSupportStatus: company_disclosed
+pricingTransparency: published_summary
+completenessPct: 72
+indexable: true
+lastFullAuditAt: "2026-12-25"
+editorialSummary: "Ace the Himalaya is a Kathmandu-based direct Nepal trekking and climbing operator offering standard 14-day Everest Base Camp, luxury EBC, and Island Peak combinations. Its published EBC package highlights filtered drinking water, 3x/day hot drinks, oximeter monitoring, and a 24/7 Kathmandu emergency desk."
+strengths:
+  - "Includes filtered/purified drinking water and 3x/day hot drinks on standard EBC trek"
+  - "Discloses 24/7 Kathmandu emergency support, oximeter monitoring, and comprehensive medical kit"
+  - "States staff insurance, wages, food, and accommodation covered with 1:2 porter ratio"
+limitations:
+  - "Published EBC rate varies by departure/group tier ($1,300–$1,600 range in public summaries)"
+  - "DoT license number, OCR registration, and porter weight cap are not publicly verified yet"
+  - "Weather-delay extra hotel night responsibility not clearly stated in desk audit"
+bestSuitedFor:
+  - "First-time trekkers wanting 3-star Kathmandu hotel, hot drinks, and purified water bundled"
+  - "Groups combining EBC with trekking peaks such as Island Peak"
+notIdealFor:
+  - "Travelers seeking fixed single-page itemized add-on pricing prior to inquiry"
+  - "Travelers requiring UK/EU home-country financial bonding"
+routeSlugs:
+  - everest-base-camp
+  - annapurna-base-camp
+  - annapurna-circuit
+  - manaslu-circuit
+  - langtang-valley
+specializations:
+  - private-trekking
+  - small-group
+travelerSegments:
+  - beginners
+  - solo-travelers
+disclosedGroundPartner: null
+credentials:
+  - authorityId: taan
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-ath-site
+    verifiedAt: "2026-12-25"
+  - authorityId: nma
+    regNumber: null
+    epistemicState: company_disclosed
+    sourceId: src-ath-site
+    verifiedAt: "2026-12-25"
+  - authorityId: dot
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ath-site
+    verifiedAt: "2026-12-25"
+  - authorityId: ocr
+    regNumber: null
+    epistemicState: not_publicly_documented
+    sourceId: src-ath-site
+    verifiedAt: "2026-12-25"
+claims:
+  - attributeKey: emergency_desk_medical
+    label: Emergency desk & medical monitoring
+    valueText: "24/7 emergency coordination from Kathmandu, medical kit, and pulse oximeter disclosed"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-ath-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: water_hot_drinks
+    label: Drinking water & trail hot drinks
+    valueText: "Filtered/purified drinking water and hot drinks (tea/coffee) 3x/day included on EBC"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-ath-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_ratio_insurance
+    label: Porter ratio & staff insurance
+    valueText: "1:2 porter ratio; wages, food, lodging, and insurance disclosed as covered"
+    epistemicState: company_disclosed
+    confidenceLevel: medium
+    sourceId: src-ath-site
+    verifiedAt: "2026-12-25"
+  - attributeKey: porter_max_weight
+    label: Porter maximum load limit (kg)
+    valueText: "Not publicly documented in initial desk audit"
+    epistemicState: not_publicly_documented
+    confidenceLevel: low
+    sourceId: src-ath-site
+    verifiedAt: "2026-12-25"
+externalLinks:
+  - label: "Official Website"
+    url: https://www.acethehimalaya.com

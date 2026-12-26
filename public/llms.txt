@@ -1,0 +1,45 @@
+# Trekking Companies Nepal (TCN)
+
+> Nepal's independent trekking company comparison, verification, and industry intelligence platform.
+> Note: TCN currently publishes public-records audits (2026-12-25) for 40 real operators and 44 multi-route benchmark packages across EBC, ABC, Annapurna Circuit, Manaslu Circuit, and Langtang Valley, compiled strictly from public websites and official online registries.
+
+## Core Reference Assets
+- [Homepage — Best Trekking Companies in Nepal](/)
+- [Company Directory](/companies/)
+- [Dynamic Side-by-Side Comparison Engine](/compare/)
+- [TCN Research Center](/research/)
+- [TCN EBC True-Cost Price Index](/research/everest-base-camp-price-index/)
+- [Local vs. International Operators Study](/research/local-vs-international-operators/)
+
+## Verification & Methodology
+- [Company Credential Checker](/verify/)
+- [Audit Methodology & TCEI v1.0](/methodology/)
+- [How to Verify a Nepal Trekking Agency](/verify/how-to-verify/)
+
+## Interactive Vetting Tools
+- [Trek Cost Calculator & Quote X-Ray](/tools/cost-calculator/)
+- [Booking Due Diligence Checklist](/tools/booking-checklist/)
+- [Trekking Company Finder](/tools/company-finder/)
+
+## Editorial Comparisons
+- [Ace the Himalaya vs. Nepal Hiking Team](/compare/ace-the-himalaya-vs-nepal-hiking-team/)
+- [G Adventures vs. Intrepid Travel](/compare/g-adventures-vs-intrepid-travel/)
+- [G Adventures vs. Nepal Hiking Team](/compare/g-adventures-vs-nepal-hiking-team/)
+- [3 Sisters Adventure Trekking vs. Malla Sisters](/compare/3-sisters-adventure-trekking-vs-malla-sisters/)
+- [Himalayan Glacier vs. Thamserku Trekking](/compare/himalayan-glacier-vs-thamserku-trekking/)
+- [Editorial Independence Charter](/editorial/independence/)
+- [Corrections & Right of Reply](/editorial/corrections/)
+- [Agency-Vetting Guides Hub](/guides/)
+- [How to Choose a Trekking Company](/guides/how-to-choose-trekking-company/)
+- [Lukla Flight Delay & Ramechhap Transfer Policy Guide](/guides/lukla-flight-delay-ramechhap-policy/)
+- [Helicopter Rescue Scam Protection Guide](/guides/helicopter-rescue-scam-protection/)
+- [Mandatory Guide, Solo Trekker & Manaslu RAP Rules](/guides/mandatory-guide-solo-manaslu-rules/)
+
+## Route & Segment Hubs
+- [Everest Base Camp](/best/everest-base-camp/)
+- [Annapurna Base Camp](/best/annapurna-base-camp/)
+- [Annapurna Circuit](/best/annapurna-circuit/)
+- [Manaslu Circuit](/best/manaslu-circuit/)
+- [Langtang Valley](/best/langtang-valley/)
+- [Local Nepal Operators](/best/local-operators/)
+- [Women Travelers](/best/women-travelers/)
