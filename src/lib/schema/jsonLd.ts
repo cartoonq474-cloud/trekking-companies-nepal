@@ -37,6 +37,12 @@ export function buildGlobalOrgGraph() {
         name: "Trekking Companies Nepal",
         alternateName: ["TCN", "TCN Research"],
         url: siteUrl,
+        logo: {
+          "@type": "ImageObject",
+          url: `${siteUrl}/images/tcn-logo.png`,
+          width: 979,
+          height: 281,
+        },
         description:
           "Nepal's independent trekking company comparison, verification and industry intelligence platform.",
         areaServed: { "@type": "Country", name: "Nepal" },

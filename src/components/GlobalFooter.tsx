@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Download, MessageSquarePlus, PlusCircle } from "lucide-react";
 
@@ -117,18 +118,17 @@ export function GlobalFooter({ stats = DEFAULT_STATS }: { stats?: FooterStats })
         <div className="py-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6">
           {/* Brand & dataset proof column */}
           <div className="sm:col-span-2 lg:col-span-4 space-y-4 lg:pr-6">
-            <Link href="/" className="inline-flex items-center gap-2.5 group">
-              <span className="w-8 h-8 rounded-lg bg-white text-[#121314] font-heading font-bold text-xs flex items-center justify-center tracking-tight shrink-0">
-                TCN
-              </span>
-              <div className="leading-tight">
-                <span className="block font-heading font-bold text-sm text-white group-hover:text-[#86EFAC] transition-colors">
-                  Trekking Companies Nepal
-                </span>
-                <span className="block text-[11px] text-zinc-400">
-                  Independent Comparison &amp; Verification
-                </span>
-              </div>
+            <Link
+              href="/"
+              className="inline-flex items-center bg-white rounded-xl px-3.5 py-2 shadow-sm hover:opacity-95 transition-opacity focus:outline-none focus-visible:ring-2 focus-visible:ring-[#86EFAC]"
+            >
+              <Image
+                src="/images/tcn-logo.png"
+                alt="Trekking Companies Nepal"
+                width={979}
+                height={281}
+                className="h-9 sm:h-10 w-auto object-contain"
+              />
             </Link>
 
             <p className="text-sm leading-relaxed text-zinc-300 max-w-sm">

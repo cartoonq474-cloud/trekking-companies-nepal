@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { ChevronDown, Menu, Scale, X } from "lucide-react";
 import { GlobalSearch, type SearchItem } from "./GlobalSearch";
@@ -85,18 +86,18 @@ export function GlobalHeader({ searchItems }: { searchItems: SearchItem[] }) {
       style={{ minHeight: "var(--header-height)" }}
     >
       <div className="tcn-container h-[68px] flex items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2.5 shrink-0 group">
-          <span className="w-8 h-8 rounded-lg bg-slateBrand text-white font-heading font-bold text-xs flex items-center justify-center tracking-tight">
-            TCN
-          </span>
-          <div className="leading-tight">
-            <span className="block font-heading font-bold text-sm sm:text-[15px] text-slateBrand tracking-tight">
-              Trekking Companies Nepal
-            </span>
-            <span className="hidden sm:block text-[11px] text-inkMuted">
-              Independent Comparison &amp; Verification
-            </span>
-          </div>
+        <Link
+          href="/"
+          className="flex items-center shrink-0 group rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-tealBrand"
+        >
+          <Image
+            src="/images/tcn-logo.png"
+            alt="Trekking Companies Nepal"
+            width={979}
+            height={281}
+            priority
+            className="h-9 sm:h-10 lg:h-11 w-auto object-contain"
+          />
         </Link>
 
         {/* Desktop 5-bucket navigation */}

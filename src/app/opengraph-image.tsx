@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 
 export const size = {
@@ -8,6 +10,9 @@ export const size = {
 export const contentType = "image/png";
 export const alt =
   "Trekking Companies Nepal — Independent Comparison, Verification & Intelligence";
+
+const logoBuffer = readFileSync(path.join(process.cwd(), "public/images/tcn-logo.png"));
+const logoDataUri = `data:image/png;base64,${logoBuffer.toString("base64")}`;
 
 export default function OpenGraphImage() {
   return new ImageResponse(
@@ -33,31 +38,27 @@ export default function OpenGraphImage() {
             justifyContent: "space-between",
           }}
         >
-          <div style={{ display: "flex", alignItems: "center", gap: "18px" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
             <div
               style={{
-                width: "56px",
-                height: "56px",
-                borderRadius: "12px",
-                backgroundColor: "#0D6E6E",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
-                fontSize: "20px",
-                fontWeight: 800,
-                letterSpacing: "1px",
+                backgroundColor: "#FFFFFF",
+                borderRadius: "16px",
+                padding: "12px 22px",
               }}
             >
-              TCN
+              <img
+                src={logoDataUri}
+                width={202}
+                height={58}
+                alt="Trekking Companies Nepal"
+              />
             </div>
-            <div style={{ display: "flex", flexDirection: "column" }}>
-              <span style={{ fontSize: "24px", fontWeight: 700, color: "#FFFFFF" }}>
-                Trekking Companies Nepal
-              </span>
-              <span style={{ fontSize: "15px", color: "#99F6E4" }}>
-                Discover · Research · Compare · Choose
-              </span>
-            </div>
+            <span style={{ fontSize: "16px", color: "#99F6E4", fontWeight: 600 }}>
+              Discover · Research · Compare · Choose
+            </span>
           </div>
 
           <div
