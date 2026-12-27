@@ -17,6 +17,7 @@ interface GlobalSearchProps {
   placeholder?: string;
   variant?: "header" | "hero";
   pill?: boolean;
+  accentTheme?: "default" | "kohl";
 }
 
 export function GlobalSearch({
@@ -24,7 +25,9 @@ export function GlobalSearch({
   placeholder = "Search companies, routes, or hubs...",
   variant = "header",
   pill = false,
+  accentTheme = "default",
 }: GlobalSearchProps) {
+  const isKohl = accentTheme === "kohl";
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -61,9 +64,13 @@ export function GlobalSearch({
   };
 
   const GroupIcon = ({ group }: { group: SearchItem["group"] }) => {
-    if (group === "Companies") return <Building2 className="w-3.5 h-3.5 text-tealBrand" />;
-    if (group === "Research") return <BarChart3 className="w-3.5 h-3.5 text-ochreData" />;
-    return <Compass className="w-3.5 h-3.5 text-slateBrand" />;
+    if (group === "Companies") {
+      return <Building2 className={`w-3.5 h-3.5 ${isKohl ? "text-[#157A42]" : "text-tealBrand"}`} />;
+    }
+    if (group === "Research") {
+      return <BarChart3 className={`w-3.5 h-3.5 ${isKohl ? "text-[#C41417]" : "text-ochreData"}`} />;
+    }
+    return <Compass className={`w-3.5 h-3.5 ${isKohl ? "text-[#121314]" : "text-slateBrand"}`} />;
   };
 
   return (
@@ -92,8 +99,12 @@ export function GlobalSearch({
           className={
             variant === "hero"
               ? pill
-                ? "w-full pl-11 pr-24 sm:pl-12 sm:pr-32 py-4 text-base bg-white border border-white/80 rounded-full shadow-lg focus:border-tealBrand focus:outline-none text-inkPrimary placeholder:text-slate-500"
-                : "w-full pl-12 pr-28 py-4 text-base bg-white border border-slate-300 rounded-xl shadow-card focus:border-tealBrand focus:outline-none text-inkPrimary placeholder:text-inkMuted"
+                ? `w-full pl-11 pr-24 sm:pl-12 sm:pr-32 py-4 text-base bg-white border border-white/80 rounded-full shadow-lg ${
+                    isKohl ? "focus:border-[#2FB463]" : "focus:border-tealBrand"
+                  } focus:outline-none text-inkPrimary placeholder:text-slate-500`
+                : `w-full pl-12 pr-28 py-4 text-base bg-white border border-slate-300 rounded-xl shadow-card ${
+                    isKohl ? "focus:border-[#2FB463]" : "focus:border-tealBrand"
+                  } focus:outline-none text-inkPrimary placeholder:text-inkMuted`
               : "w-full pl-9 pr-3 py-2 text-sm bg-slate-50 border border-subtleBorder rounded-lg focus:bg-white focus:border-tealBrand focus:outline-none text-inkPrimary placeholder:text-inkMuted"
           }
         />
@@ -102,8 +113,12 @@ export function GlobalSearch({
             type="submit"
             className={
               pill
-                ? "absolute right-2 bg-tealBrand hover:bg-tealHover text-white font-semibold text-sm px-4 sm:px-6 py-2.5 rounded-full transition-colors min-h-[42px]"
-                : "absolute right-2 bg-tealBrand hover:bg-tealHover text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors min-h-[40px]"
+                ? isKohl
+                  ? "absolute right-2 bg-[#2FB463] hover:bg-[#27A157] text-[#121314] font-semibold text-sm px-4 sm:px-6 py-2.5 rounded-full transition-colors min-h-[42px]"
+                  : "absolute right-2 bg-tealBrand hover:bg-tealHover text-white font-semibold text-sm px-4 sm:px-6 py-2.5 rounded-full transition-colors min-h-[42px]"
+                : isKohl
+                  ? "absolute right-2 bg-[#2FB463] hover:bg-[#27A157] text-[#121314] font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors min-h-[40px]"
+                  : "absolute right-2 bg-tealBrand hover:bg-tealHover text-white font-semibold text-sm px-5 py-2.5 rounded-lg transition-colors min-h-[40px]"
             }
           >
             Search
@@ -121,7 +136,7 @@ export function GlobalSearch({
               No matches for &ldquo;{query}&rdquo;.{" "}
               <Link
                 href={`/companies/?q=${encodeURIComponent(query)}`}
-                className="text-tealBrand font-medium underline"
+                className={`${isKohl ? "text-[#157A42]" : "text-tealBrand"} font-medium underline`}
               >
                 Search directory
               </Link>
