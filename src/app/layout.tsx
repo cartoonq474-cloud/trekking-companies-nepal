@@ -59,6 +59,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const dataset = loadDataset();
   const searchItems = buildGlobalSearchItems(dataset.companies);
+  const footerStats = {
+    companies: dataset.companies.length,
+    packages: dataset.companies.reduce((sum, c) => sum + c.packages.length, 0),
+    routes: dataset.routes.length,
+  };
   const globalJsonLd = buildGlobalOrgGraph();
 
   return (
@@ -75,7 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <PrototypeBanner />
           <GlobalHeader searchItems={searchItems} />
           <main className="flex-1">{children}</main>
-          <GlobalFooter />
+          <GlobalFooter stats={footerStats} />
           <CompareTray />
         </CompareProvider>
       </body>
