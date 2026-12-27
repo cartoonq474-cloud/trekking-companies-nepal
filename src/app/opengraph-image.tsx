@@ -11,10 +11,20 @@ export const contentType = "image/png";
 export const alt =
   "Trekking Companies Nepal — Independent Comparison, Verification & Intelligence";
 
-const logoBuffer = readFileSync(path.join(process.cwd(), "public/images/tcn-logo.png"));
-const logoDataUri = `data:image/png;base64,${logoBuffer.toString("base64")}`;
+function loadLogoDataUri(): string | null {
+  try {
+    const logoBuffer = readFileSync(
+      path.join(process.cwd(), "public", "images", "tcn-logo.png")
+    );
+    return `data:image/png;base64,${logoBuffer.toString("base64")}`;
+  } catch {
+    return null;
+  }
+}
 
 export default function OpenGraphImage() {
+  const logoDataUri = loadLogoDataUri();
+
   return new ImageResponse(
     (
       <div
@@ -39,23 +49,48 @@ export default function OpenGraphImage() {
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: "20px" }}>
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                backgroundColor: "#FFFFFF",
-                borderRadius: "16px",
-                padding: "12px 22px",
-              }}
-            >
-              <img
-                src={logoDataUri}
-                width={202}
-                height={58}
-                alt="Trekking Companies Nepal"
-              />
-            </div>
+            {logoDataUri ? (
+              <div
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  backgroundColor: "#FFFFFF",
+                  borderRadius: "16px",
+                  padding: "12px 22px",
+                }}
+              >
+                <img
+                  src={logoDataUri}
+                  width={202}
+                  height={58}
+                  alt="Trekking Companies Nepal"
+                />
+              </div>
+            ) : (
+              <div style={{ display: "flex", alignItems: "center", gap: "16px" }}>
+                <div
+                  style={{
+                    width: "56px",
+                    height: "56px",
+                    borderRadius: "12px",
+                    backgroundColor: "#0D6E6E",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    fontSize: "20px",
+                    fontWeight: 800,
+                    letterSpacing: "1px",
+                    color: "#FFFFFF",
+                  }}
+                >
+                  TCN
+                </div>
+                <span style={{ fontSize: "24px", fontWeight: 700, color: "#FFFFFF" }}>
+                  Trekking Companies Nepal
+                </span>
+              </div>
+            )}
             <span style={{ fontSize: "16px", color: "#99F6E4", fontWeight: 600 }}>
               Discover · Research · Compare · Choose
             </span>
