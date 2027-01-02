@@ -63,7 +63,7 @@ export default async function BestSegmentHubPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {/* 1. Hero Band (Wikimedia photo for route hubs, dark navy gradient otherwise) */}
+      {/* 1. Hero Band (Route photo for route hubs, dark navy gradient otherwise) */}
       {routePhoto ? (
         <header className="relative min-h-[340px] sm:min-h-[380px] flex items-end overflow-hidden bg-[#0C1E2E] text-white">
           <Image
@@ -71,7 +71,6 @@ export default async function BestSegmentHubPage({
             alt={routePhoto.alt}
             fill
             priority
-            unoptimized
             sizes="100vw"
             className="object-cover object-center"
           />
@@ -129,15 +128,6 @@ export default async function BestSegmentHubPage({
               </div>
             )}
           </div>
-
-          <a
-            href={routePhoto.sourceUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden sm:inline-block absolute bottom-16 right-4 z-10 text-[11px] text-white/90 hover:text-white bg-[#0C1E2E]/65 backdrop-blur-sm px-2.5 py-1 rounded-full underline decoration-white/30"
-          >
-            Photo: {routePhoto.author}, {routePhoto.license}
-          </a>
         </header>
       ) : (
         <header
@@ -215,7 +205,7 @@ export default async function BestSegmentHubPage({
                 How companies qualify for this list
               </h2>
               <span className="text-xs text-slate-500">
-                Checked 26 December 2026 from public sources · Nobody pays to be listed or ranked
+                Checked 2 January 2027 from public sources · Nobody pays to be listed or ranked
               </span>
             </div>
             <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 text-sm text-slate-700 leading-relaxed">
@@ -559,31 +549,8 @@ export default async function BestSegmentHubPage({
           </section>
         )}
 
-        {/* 7. Bottom Photo Credit & Logo Trademark Notice */}
-        <footer className="pt-6 border-t border-stone-200 text-xs text-slate-500 space-y-2">
-          {routePhoto && (
-            <p>
-              <span className="font-semibold text-[#0C1E2E]">Photo credit: </span>
-              <a
-                href={routePhoto.sourceUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-[#0D6E6E] underline decoration-stone-300"
-              >
-                {routePhoto.title}
-              </a>{" "}
-              by {routePhoto.author} (
-              <a
-                href={routePhoto.licenseUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-[#0D6E6E] underline decoration-stone-300"
-              >
-                {routePhoto.license}
-              </a>
-              ).
-            </p>
-          )}
+        {/* 7. Bottom Logo Trademark Notice */}
+        <footer className="pt-6 border-t border-stone-200 text-xs text-slate-500">
           <p>
             Company logos displayed for identification belong to their respective owners and do not
             imply endorsement or partnership. Nobody pays to be listed or ranked on Trekking

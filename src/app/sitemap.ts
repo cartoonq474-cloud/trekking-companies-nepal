@@ -12,7 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const siteUrl = getSiteUrl();
   const dataset = await loadDatasetWithApprovedCompanies();
   const blogPosts = await getPublishedBlogPosts();
-  const today = "2026-12-26";
+  const today = "2027-01-02";
 
   const staticPaths = [
     "/",

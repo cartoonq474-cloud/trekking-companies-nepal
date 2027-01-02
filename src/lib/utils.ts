@@ -14,6 +14,6 @@ export function formatUsd(value: number): string {
 }
 
 export function getSiteUrl(): string {
-  const url = process.env.NEXT_PUBLIC_SITE_URL ?? "https://trekkingcompaniesnepal.com";
+  const url = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.trekkingcompaniesnepal.com";
   return url.replace(/\/$/, "");
 }

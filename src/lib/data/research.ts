@@ -1,7 +1,7 @@
 import type { EnrichedCompany, EnrichedPackage, LoadedDataset } from "./repository";
 
-export const RESEARCH_UPDATED_DATE = "2026-12-26";
-export const RESEARCH_UPDATED_LABEL = "26 December 2026";
+export const RESEARCH_UPDATED_DATE = "2027-01-02";
+export const RESEARCH_UPDATED_LABEL = "2 January 2027";
 
 export type ResearchSlug =
   | "everest-base-camp-price-index"

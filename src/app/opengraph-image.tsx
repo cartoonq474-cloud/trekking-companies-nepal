@@ -132,8 +132,8 @@ export default function OpenGraphImage() {
           }}
         >
           <div style={{ display: "flex", gap: "36px", fontSize: "20px", fontWeight: 700 }}>
-            <span style={{ color: "#5EEAD4" }}>40 Audited Operators</span>
-            <span style={{ color: "#FFFFFF" }}>44 Multi-Route Packages</span>
+            <span style={{ color: "#5EEAD4" }}>106 Audited Operators</span>
+            <span style={{ color: "#FFFFFF" }}>131 Multi-Route Packages</span>
             <span style={{ color: "#FDBA74" }}>Formula 2027-v1</span>
           </div>
           <div

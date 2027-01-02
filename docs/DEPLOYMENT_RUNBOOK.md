@@ -8,7 +8,7 @@ Configure these values in Vercel Project Settings (keep secrets out of Git):
 
 | Variable | Staging | Production | Purpose |
 | --- | --- | --- | --- |
-| `NEXT_PUBLIC_SITE_URL` | `https://staging.trekkingcompaniesnepal.com` (or preview URL) | `https://trekkingcompaniesnepal.com` | Canonical URLs, `sitemap.xml`, `robots.txt`, JSON-LD `@id`s |
+| `NEXT_PUBLIC_SITE_URL` | `https://staging.trekkingcompaniesnepal.com` (or preview URL) | `https://www.trekkingcompaniesnepal.com` | Canonical URLs, `sitemap.xml`, `robots.txt`, JSON-LD `@id`s |
 | `TCN_STAGING` | `true` | `false` (or unset) | Enforces `X-Robots-Tag: noindex, nofollow` and `robots.txt: Disallow: /` |
 | `DATABASE_URL` | Neon staging branch pooled URL | Neon production pooled URL | Persists synced entities and `/api/corrections/` submissions |
 | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` | Optional test sitekey | Production sitekey | Cloudflare Turnstile widget on `/editorial/corrections/` |
@@ -50,13 +50,13 @@ Verify row counts match `data:validate` (routes, authorities, sources, companies
 
 1. Ensure GitHub Actions `TCN CI QA Gates` (`build-and-ssr-qa` + `playwright-e2e`) passes on `main`.
 2. Confirm `TCN_STAGING` is `false` (unset) and `VERCEL_ENV=production`.
-3. Verify production `/robots.txt` allows `Googlebot`, `bingbot`, `OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Claude-SearchBot`, and lists `Sitemap: https://trekkingcompaniesnepal.com/sitemap.xml`.
+3. Verify production `/robots.txt` allows `Googlebot`, `bingbot`, `OAI-SearchBot`, `ChatGPT-User`, `PerplexityBot`, `Claude-SearchBot`, and lists `Sitemap: https://www.trekkingcompaniesnepal.com/sitemap.xml`.
 4. Confirm `X-Robots-Tag` is absent on production responses and clean `/companies/` and `/compare/` are indexable while parameterized query URLs emit `noindex, follow`.
 5. Confirm `POST /api/corrections/` writes to Neon `correction_requests` table (`persisted: true` in `201` response) and verify Turnstile token enforcement once secret is set.
 6. Confirm zero `AggregateRating` or `Review` schema appears in raw HTML.
 
 ## 5. Multi-Engine Indexing (Decision #51)
 
-1. **Google Search Console:** Verify domain property via DNS TXT, submit `https://trekkingcompaniesnepal.com/sitemap.xml`, inspect `/` and 2–3 key hubs/guides.
-2. **Bing Webmaster Tools:** Verify domain (or import from GSC) and submit `https://trekkingcompaniesnepal.com/sitemap.xml`.
+1. **Google Search Console:** Verify domain property via DNS TXT, submit `https://www.trekkingcompaniesnepal.com/sitemap.xml`, inspect `/` and 2–3 key hubs/guides.
+2. **Bing Webmaster Tools:** Verify domain (or import from GSC) and submit `https://www.trekkingcompaniesnepal.com/sitemap.xml`.
 3. **IndexNow:** Place your IndexNow key file under `public/<key>.txt` and ping updated URLs after each semi-annual (Jan & Jul) cohort/price-index refresh.

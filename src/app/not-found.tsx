@@ -19,7 +19,7 @@ export default function NotFound() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left pt-2">
         {[
-          { label: "Company Directory", desc: "Browse 40 audited operators", href: "/companies/", Icon: Compass },
+          { label: "Company Directory", desc: "Browse 106 audited operators", href: "/companies/", Icon: Compass },
           { label: "Comparison Engine", desc: "Side-by-side matrix", href: "/compare/", Icon: Scale },
           { label: "Credential Checker", desc: "Verify TAAN, ATOL & B-Corp", href: "/verify/", Icon: ShieldCheck },
           { label: "Trek Cost Calculator", desc: "X-ray any quoted price", href: "/tools/cost-calculator/", Icon: Calculator },

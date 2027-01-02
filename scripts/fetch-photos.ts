@@ -7,7 +7,7 @@ import fs from "fs";
 import path from "path";
 
 const USER_AGENT =
-  "TrekkingCompaniesNepal/0.1 (https://trekkingcompaniesnepal.com; editorial use)";
+  "TrekkingCompaniesNepal/0.1 (https://www.trekkingcompaniesnepal.com; editorial use)";
 
 interface SlotConfig {
   key: string;

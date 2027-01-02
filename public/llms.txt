@@ -1,7 +1,7 @@
 # Trekking Companies Nepal (TCN)
 
 > Nepal's independent trekking company comparison, verification, and industry intelligence platform.
-> Note: TCN publishes public-records audits (2026-12-26) for 106 real operators, 131 multi-route benchmark packages across 7 canonical Nepal routes (EBC, ABC, Annapurna Circuit, Manaslu Circuit, Langtang Valley, Upper Mustang, and Kanchenjunga), 20 curated matchups, and 5 original research studies compiled strictly from public websites and official online registries.
+> Note: TCN publishes public-records audits (2027-01-02) for 106 real operators, 131 multi-route benchmark packages across 7 canonical Nepal routes (EBC, ABC, Annapurna Circuit, Manaslu Circuit, Langtang Valley, Upper Mustang, and Kanchenjunga), 20 curated matchups, and 5 original research studies compiled strictly from public websites and official online registries.
 
 ## Core Reference Assets
 - [Homepage — Best Trekking Companies in Nepal](/)

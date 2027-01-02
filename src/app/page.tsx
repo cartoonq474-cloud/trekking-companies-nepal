@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Calculator, ClipboardCheck, ShieldCheck } from "lucide-react";
@@ -15,7 +16,7 @@ import {
   getStartingPoints,
   type EbcSummary,
 } from "@/lib/data/homepage";
-import { ALL_CREDITED_PHOTOS, HERO_PHOTO, ROUTE_PHOTOS } from "@/lib/data/photos";
+import { HERO_PHOTO, ROUTE_PHOTOS } from "@/lib/data/photos";
 import { buildBestHubGraph } from "@/lib/schema/jsonLd";
 import { formatUsd } from "@/lib/utils";
 
@@ -135,6 +136,10 @@ function ToolIcon({ kind }: { kind: "shield" | "calculator" | "checklist" }) {
   return <ShieldCheck className="w-5 h-5 text-[#157A42]" aria-hidden="true" />;
 }
 
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+};
+
 export default function HomePage() {
   const dataset = loadDataset();
   const searchItems = buildGlobalSearchItems(dataset.companies);
@@ -199,7 +204,6 @@ export default function HomePage() {
           alt={HERO_PHOTO.alt}
           fill
           priority
-          unoptimized
           sizes="100vw"
           className="object-cover object-center"
         />
@@ -266,15 +270,6 @@ export default function HomePage() {
             </p>
           </div>
         </div>
-
-        <a
-          href={HERO_PHOTO.sourceUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hidden sm:inline-block absolute bottom-16 right-4 z-10 text-[11px] text-white/90 hover:text-white bg-[#121314]/70 backdrop-blur-sm px-2.5 py-1 rounded-full underline decoration-white/30"
-        >
-          Photo: {HERO_PHOTO.author}, {HERO_PHOTO.license}
-        </a>
       </section>
 
       {/* 2. Overlapping 4-column KPI strip */}
@@ -304,7 +299,7 @@ export default function HomePage() {
           </div>
         </div>
         <p className="text-xs text-zinc-500 mt-3 text-center sm:text-right">
-          Last checked 26 December 2026 from public sources ·{" "}
+          Last checked 2 January 2027 from public sources ·{" "}
           <Link href="/methodology/" className="text-[#157A42] hover:underline">
             How we check
           </Link>
@@ -349,7 +344,6 @@ export default function HomePage() {
                     src={photo.src}
                     alt={photo.alt}
                     fill
-                    unoptimized
                     sizes={isHeroTile ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 640px) 100vw, 25vw"}
                     className="object-cover object-center transition-transform duration-500 group-hover:scale-[1.03]"
                   />
@@ -880,35 +874,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 10. Credits & notices */}
-      <section className="tcn-container pt-8 pb-12 border-t border-stone-200 text-xs text-zinc-600 space-y-3">
-        <div>
-          <span className="font-semibold text-[#121314]">Photo credits: </span>
-          {ALL_CREDITED_PHOTOS.map((photo, idx) => (
-            <span key={photo.src}>
-              {idx > 0 && " · "}
-              <a
-                href={photo.sourceUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-[#157A42] underline decoration-stone-300"
-              >
-                {photo.title}
-              </a>{" "}
-              by {photo.author} (
-              <a
-                href={photo.licenseUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-[#157A42] underline decoration-stone-300"
-              >
-                {photo.license}
-              </a>
-              )
-            </span>
-          ))}
-          .
-        </div>
+      {/* 10. Logo & trademark notice */}
+      <section className="tcn-container pt-8 pb-12 border-t border-stone-200 text-xs text-zinc-600">
         <p className="text-zinc-500">
           Company logos displayed for identification belong to their respective owners and do not
           imply endorsement or partnership.{" "}

@@ -193,7 +193,7 @@ export function GlobalFooter({ stats = DEFAULT_STATS }: { stats?: FooterStats })
             </a>
           </div>
           <span className="text-zinc-400">
-            Public records checked 26 December 2026 · Zero affiliate commissions
+            Public records checked 2 January 2027 · Zero affiliate commissions
           </span>
         </div>
 

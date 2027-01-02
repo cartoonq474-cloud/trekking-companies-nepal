@@ -75,7 +75,7 @@ export default async function CompaniesDirectoryPage({
             <span>
               <strong className="text-teal-300 font-semibold">0</strong> paid placements
             </span>
-            <span className="text-slate-400 sm:ml-auto">Last checked 26 December 2026</span>
+            <span className="text-slate-400 sm:ml-auto">Last checked 2 January 2027</span>
           </div>
         </div>
       </header>
