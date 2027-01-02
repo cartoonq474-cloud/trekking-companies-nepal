@@ -138,6 +138,9 @@ function ToolIcon({ kind }: { kind: "shield" | "calculator" | "checklist" }) {
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
+  verification: {
+    google: "0Ix55K-qSe1JIM_U4zk1RKZqyz0mfMaGRVCJ7HZ0zkE",
+  },
 };
 
 export default function HomePage() {
